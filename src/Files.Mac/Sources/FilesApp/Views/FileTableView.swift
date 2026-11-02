@@ -177,7 +177,7 @@ struct FileTableView: NSViewRepresentable {
             switch id.rawValue {
             case "name":
                 (cell.textField as? RenameableTextField)?.configure(display: item.displayName, item: item, paneID: parent.pane.id)
-                cell.imageView?.image = item.isBrowsable && !item.hasCustomIcon ? FilesArtwork.image("FilesFolder") : item.url.isFileURL ? NSWorkspace.shared.icon(forFile: item.url.path) : NSWorkspace.shared.icon(for: UTType(filenameExtension: (item.name as NSString).pathExtension) ?? .data)
+                cell.imageView?.image = NativeFileIcons.image(for: item)
                 cell.imageView?.contentTintColor = nil
             case "modified": cell.textField?.stringValue = item.modified.map { FileDisplayFormat.date($0) } ?? "—"
             case "created": cell.textField?.stringValue = item.created.map { FileDisplayFormat.date($0) } ?? "—"

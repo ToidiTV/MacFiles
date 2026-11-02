@@ -87,14 +87,13 @@ final class ExplorerIconItem: NSCollectionViewItem {
         checkbox.setAccessibilityLabel(L10n.text("Select") + " " + item.displayName)
         arrange(layout)
         representedURL = item.url; (textField as? RenameableTextField)?.configure(display: layout == .tiles ? "\(item.displayName)\n\(item.localizedKind) · \(item.sizeLabel)" : item.displayName, item: item, paneID: paneID); view.toolTip = item.url.path
-        imageView?.image = item.isBrowsable && !item.hasCustomIcon ? FilesArtwork.image("FilesFolder") : item.url.isFileURL ? NSWorkspace.shared.icon(forFile: item.url.path) : NSWorkspace.shared.icon(for: UTType(filenameExtension: (item.name as NSString).pathExtension) ?? .data)
-        if !item.isDirectory && UTType(filenameExtension: item.url.pathExtension)?.conforms(to: .plainText) == true { imageView?.image = FilesArtwork.documentImage }
+        imageView?.image = NativeFileIcons.image(for: item)
         imageView?.contentTintColor = nil
         view.alphaValue = item.isHidden ? 0.55 : 1
         cloudBadge.image = item.cloud.isCloud ? NSImage(systemSymbolName: item.cloud.availability.symbol, accessibilityDescription: L10n.text(item.cloud.availability.label)) : nil
         cloudBadge.toolTip = L10n.text(item.cloud.detail)
         updateSelection()
-        guard UTType(filenameExtension: item.url.pathExtension)?.conforms(to: .plainText) != true, SettingsService.shared.preferences.showThumbnails, item.url.isFileURL, !item.isBrowsable, !item.hasCustomIcon, item.cloud.canPreview else { return }
+        guard SettingsService.shared.preferences.showThumbnails, item.url.isFileURL, !item.isBrowsable, !item.hasCustomIcon, item.cloud.canPreview else { return }
         let key = "\(item.url.path):\(item.modified?.timeIntervalSince1970 ?? 0):\(layout.iconSize)" as NSString
         if let image = ThumbnailCache.shared.image(for: key) { imageView?.image = image; return }
         let request = QLThumbnailGenerator.Request(fileAt: item.url, size: NSSize(width: max(140, layout.iconSize), height: max(140, layout.iconSize)), scale: 2, representationTypes: .all)

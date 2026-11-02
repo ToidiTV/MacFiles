@@ -194,3 +194,11 @@ Extraction now offers the ten most recent successful destinations. All newly use
 Added interactive SceneKit previews to the shared preview component and right Details sidebar: OBJ/FBX/STL/PLY/USD/USDZ/DAE/SCN routing, orbit/zoom, camera reset, wireframe, and triangle count. Details is visible by default and remembers dismissal. FBX uses pinned MIT-licensed ufbx, including ASCII/binary formats, transformed instances, normals and diffuse colors. FBX animation and texture maps are not rendered. Other formats use native importers and vary by asset features. Virtual previews materialize the selected file; companion material/texture files are not automatically staged.
 
 Preview files are limited to 128 MiB; FBX allocations and output triangles are bounded. Three tests cover ASCII/binary FBX cubes, OBJ, invalid FBX rejection, actual rendered pixels, wireframe and camera reset.
+
+## Native icon rules (build 17)
+
+File and folder identity comes from NSWorkspace.icon(forFile:) for local entries. This preserves Finder custom icons, application bundles, document associations, and special macOS folders. Virtual entries use UTType icons; virtual directories use the native folder icon. Details, grid/list/tiles, Columns, Gallery and the information pane share this policy. Quick Look thumbnails replace base icons when enabled and available; custom user icons take priority. The plain-text replacement artwork is no longer forced over the system icon.
+
+Toolbar/navigation symbols use SF Symbols with consistent sizing and tint. Folder artwork uses the native folder image; interface actions use symbols rather than document icons. Keep the standalone MacFiles app logo separate from the functional icon system. Do not install copied Apple icon images as bundled branding assets: query system icons at runtime. Unknown file types retain the macOS generic document icon. OBJ/FBX use their native association/type icon, with the existing interactive mesh preview available in Details. Preview capability is independent of icon appearance.
+
+Reference: https://developer.apple.com/documentation/appkit/nsworkspace/icon(forfile:)

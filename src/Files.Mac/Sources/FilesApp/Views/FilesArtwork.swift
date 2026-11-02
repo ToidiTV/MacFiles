@@ -35,8 +35,8 @@ struct FilesArtwork: View {
         }
     }
     var body: some View {
-        if let resource, let image = Self.image(resource) {
-            Image(nsImage: image).resizable().aspectRatio(contentMode: .fit)
+        if symbol == "folder" || symbol == "folder.fill" {
+            Image(nsImage: NativeFileIcons.folder).resizable().aspectRatio(contentMode: .fit)
         } else {
             Image(systemName: symbol).resizable().scaledToFit().foregroundStyle(color)
         }

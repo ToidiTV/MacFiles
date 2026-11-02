@@ -64,12 +64,8 @@ struct FileIcon: View {
     @State private var thumbnail: NSImage?
     var body: some View {
         Group {
-            if item.isBrowsable && !item.hasCustomIcon {
-                Image(systemName: "folder.fill").resizable().scaledToFit().foregroundStyle(Palette.folder.gradient)
-                    .padding(size > 30 ? 4 : 0)
-            } else {
-                Image(nsImage: item.hasCustomIcon ? NSWorkspace.shared.icon(forFile: item.url.path) : (settings.preferences.showThumbnails ? thumbnail : nil) ?? (item.url.isFileURL ? NSWorkspace.shared.icon(forFile: item.url.path) : NSWorkspace.shared.icon(for: UTType(filenameExtension: (item.name as NSString).pathExtension) ?? .data))).resizable().scaledToFit()
-            }
+            Image(nsImage: item.hasCustomIcon ? NativeFileIcons.image(for: item) : (settings.preferences.showThumbnails ? thumbnail : nil) ?? NativeFileIcons.image(for: item))
+                .resizable().scaledToFit()
         }
         .frame(width: size, height: size)
         .overlay(alignment: .bottomLeading) {
@@ -79,6 +75,7 @@ struct FileIcon: View {
             if item.cloud.isCloud && size > 30 { Image(systemName: item.cloud.availability.symbol).font(ExplorerFont.font(size: 14)).foregroundStyle(Palette.accent).padding(2).background(.background, in: Circle()).help(L10n.text(item.cloud.detail)) }
         }
         .task(id: "\(item.url.path)-\(item.modified?.timeIntervalSince1970 ?? 0)-\(size)-\(settings.preferences.showThumbnails)") {
+            thumbnail = nil
             guard SettingsService.shared.preferences.showThumbnails, item.url.isFileURL, size > 30, !item.isBrowsable, !item.hasCustomIcon, item.cloud.canPreview else { return }
             let key = "\(item.url.path):\(item.modified?.timeIntervalSince1970 ?? 0)" as NSString
             if let cached = ThumbnailCache.shared.image(for: key) { thumbnail = cached; return }
