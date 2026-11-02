@@ -9,8 +9,9 @@ let package = Package(
     targets: [
         .target(name: "CArchive", publicHeadersPath: "include", linkerSettings: [.linkedLibrary("archive")]),
         .target(name: "FilesShared"),
+        .target(name: "CFBX", publicHeadersPath: "include"),
         .target(name: "FilesStorage", dependencies: ["FilesShared", "CArchive"]),
-        .executableTarget(name: "FilesApp", dependencies: ["FilesShared", "FilesStorage"],
+        .executableTarget(name: "FilesApp", dependencies: ["FilesShared", "FilesStorage", "CFBX"],
                           resources: [.process("Resources")]),
         .testTarget(name: "FilesStorageTests", dependencies: ["FilesShared", "FilesStorage", "FilesApp"], resources: [.copy("Fixtures")])
     ],

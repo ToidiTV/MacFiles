@@ -41,7 +41,7 @@ shutil.copy2(binary_dir / "MacFiles", macos / "MacFiles")
 for bundle in binary_dir.glob("MacFiles_*.bundle"):
     if bundle.name.endswith("Tests.bundle"): continue
     shutil.copytree(bundle, resources / bundle.name)
-for license_name in ["LICENSE-MIT", "LICENSE-MPL", "LICENSE-libarchive", "LICENSE-7zip", "LICENSE-LGPL-2.1"]:
+for license_name in ["LICENSE-MIT", "LICENSE-MPL", "LICENSE-libarchive", "LICENSE-7zip", "LICENSE-LGPL-2.1", "LICENSE-ufbx"]:
     shutil.copy2(ROOT / "Notices" / license_name, resources / license_name)
 shutil.copytree(ROOT / "Tools", resources / "Tools")
 shutil.copy2(ROOT / "PORTING.md", resources / "PORTING.md")
@@ -60,7 +60,7 @@ for localization in (ROOT / "Sources" / "FilesApp" / "Resources").glob("*.lproj"
 info = {
     "CFBundleName": "MacFiles", "CFBundleDisplayName": "MacFiles", "CFBundleExecutable": "MacFiles",
     "CFBundleIdentifier": args.bundle_id, "CFBundlePackageType": "APPL",
-    "CFBundleShortVersionString": "0.7.4", "CFBundleVersion": "14", "CFBundleIconFile": "MacFiles",
+    "CFBundleShortVersionString": "0.8.0", "CFBundleVersion": "15", "CFBundleIconFile": "MacFiles",
     "CFBundleDevelopmentRegion": "en",
     "LSMinimumSystemVersion": "14.0", "NSHighResolutionCapable": True,
     "NSPrincipalClass": "NSApplication", "NSSupportsAutomaticTermination": False,

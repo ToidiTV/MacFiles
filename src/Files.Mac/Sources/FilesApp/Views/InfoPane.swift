@@ -23,7 +23,7 @@ struct InfoPane: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 18) {
                         if !item.isBrowsable && item.cloud.canPreview && pane.selection.count <= 1 {
-                            FilePreview(item: item, pane: pane).frame(height: 190).clipShape(RoundedRectangle(cornerRadius: 7))
+                            FilePreview(item: item, pane: pane).frame(height: MeshPreviewLoader.supports(item.url) ? 300 : 190).clipShape(RoundedRectangle(cornerRadius: 7))
                         } else {
                             HStack { Spacer(); FileIcon(item: item, size: 78); Spacer() }.padding(.vertical, 22)
                         }

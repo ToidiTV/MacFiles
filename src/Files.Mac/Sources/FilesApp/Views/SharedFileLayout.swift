@@ -25,7 +25,10 @@ struct FilePreview: View {
     @State private var error: String?
     var body: some View {
         Group {
-            if let url { QuickLookView(url: url) }
+            if let url {
+                if MeshPreviewLoader.supports(url) { MeshPreviewView(url: url).id(url) }
+                else { QuickLookView(url: url) }
+            }
             else if let error { Text(L10n.text(error)).font(.caption).foregroundStyle(.secondary).padding() }
             else { ProgressView() }
         }.task(id: item.url) {

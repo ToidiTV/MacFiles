@@ -188,3 +188,9 @@ Compared CreateArchiveDialog.xaml with CompressView. Added compression levels (N
 Extraction now offers the ten most recent successful destinations. All newly used dialog label keys exist in all 49 locale resources. Existing machine-translation quality limitations remain.
 
 116 tests pass without skips. Added ZIP/7z byte-for-byte round trips with explicit advanced settings, compression-versus-stored size comparison, invalid-option rejection, and existing-archive preservation. Rendered the actual dialog at 1100 × 760 and 860 × 560. No external click-through or Windows pixel-diff certification is claimed. Builds continue to replace the sole repository-root app.
+
+## Build 15 mesh previews
+
+Added interactive SceneKit previews to the shared preview component and right Details sidebar: OBJ/FBX/STL/PLY/USD/USDZ/DAE/SCN routing, orbit/zoom, camera reset, wireframe, and triangle count. Details is visible by default and remembers dismissal. FBX uses pinned MIT-licensed ufbx, including ASCII/binary formats, transformed instances, normals and diffuse colors. FBX animation and texture maps are not rendered. Other formats use native importers and vary by asset features. Virtual previews materialize the selected file; companion material/texture files are not automatically staged.
+
+Preview files are limited to 128 MiB; FBX allocations and output triangles are bounded. Three tests cover ASCII/binary FBX cubes, OBJ, invalid FBX rejection, actual rendered pixels, wireframe and camera reset.
