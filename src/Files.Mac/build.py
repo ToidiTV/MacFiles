@@ -60,7 +60,7 @@ for localization in (ROOT / "Sources" / "FilesApp" / "Resources").glob("*.lproj"
 info = {
     "CFBundleName": "MacFiles", "CFBundleDisplayName": "MacFiles", "CFBundleExecutable": "MacFiles",
     "CFBundleIdentifier": args.bundle_id, "CFBundlePackageType": "APPL",
-    "CFBundleShortVersionString": "0.8.0", "CFBundleVersion": "15", "CFBundleIconFile": "MacFiles",
+    "CFBundleShortVersionString": "0.8.1", "CFBundleVersion": "16", "CFBundleIconFile": "MacFiles",
     "CFBundleDevelopmentRegion": "en",
     "LSMinimumSystemVersion": "14.0", "NSHighResolutionCapable": True,
     "NSPrincipalClass": "NSApplication", "NSSupportsAutomaticTermination": False,

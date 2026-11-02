@@ -22,6 +22,7 @@ import FilesStorage
     @Published var activePaneID = UUID()
     @Published var showInfo = UserDefaults.standard.object(forKey: "detailsPaneVisible") as? Bool ?? true { didSet { UserDefaults.standard.set(showInfo, forKey: "detailsPaneVisible") } }
     @Published var showSettings = false
+    @Published var showAccessSetup = false
     @Published var tool: ToolRequest?
     @Published var focusAddress = 0
     @Published var focusSearch = 0

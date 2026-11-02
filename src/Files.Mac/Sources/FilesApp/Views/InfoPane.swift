@@ -188,6 +188,9 @@ struct SettingsView: View {
                     Button(L10n.text("Reset pinned folders")) { settings.favorites = SettingsService.standardFavorites }
                 }
                 }
+                if category == "General" && search.isEmpty {
+                    Section("File access") { Button("File access setup…") { model.showAccessSetup = true } }
+                }
                 AdditionalSettings(search: search, category: category)
                 if search.isEmpty && category == "Actions" {
                     Section(L10n.text("Actions")) {

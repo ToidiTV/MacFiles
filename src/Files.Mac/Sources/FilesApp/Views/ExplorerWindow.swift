@@ -16,8 +16,9 @@ struct ExplorerWindow: View {
             .environment(\.locale, Locale(identifier: language))
             .environment(\.layoutDirection, ["ar", "fa", "he"].contains(String(language.prefix(2))) ? .rightToLeft : .leftToRight)
             .focusedSceneObject(model)
+            .sheet(isPresented: $model.showAccessSetup) { AccessSetupView() }
             .background(WindowRegistration { window in delegate.register(window, model: model) })
-            .onAppear { SettingsService.shared.applyAppearance(); delegate.installKeyboardMonitor(); delegate.openFolderWindow = { openWindow(id: "folder", value: $0) } }
+            .onAppear { if AccessSetupSession.claim() { model.showAccessSetup = true }; SettingsService.shared.applyAppearance(); delegate.installKeyboardMonitor(); delegate.openFolderWindow = { openWindow(id: "folder", value: $0) } }
     }
 }
 
