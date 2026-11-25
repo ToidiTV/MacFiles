@@ -7,6 +7,19 @@ import UniformTypeIdentifiers
 final class ExplorerTable: NSTableView {
     var makeMenu: ((Int) -> NSMenu)?
     var activate: (() -> Void)?
+    let touchGestures = FileTouchGestures()
+    var touchRowItem: ((Int) -> ListedItem?)?
+
+    func isTouchSelectionBackground(_ point: NSPoint) -> Bool {
+        let row = row(at: point), column = column(at: point)
+        guard row >= 0, column >= 0, touchRowItem?(row) != nil else { return true }
+        guard tableColumns[column].identifier.rawValue == "name",
+              let cell = view(atColumn: column, row: row, makeIfNecessary: false) as? NSTableCellView,
+              let label = cell.textField else { return false }
+        let local = label.convert(point, from: self)
+        let textWidth = min(label.bounds.width, label.intrinsicContentSize.width + 8)
+        return label.userInterfaceLayoutDirection == .rightToLeft ? local.x < label.bounds.maxX - textWidth : local.x > label.bounds.minX + textWidth
+    }
     var goUp: (() -> Void)?
     let hover = HoverSelection()
     override func updateTrackingAreas() { super.updateTrackingAreas(); hover.track(self) }
@@ -52,6 +65,22 @@ struct FileTableView: NSViewRepresentable {
         }
         table.delegate = context.coordinator; table.dataSource = context.coordinator
         table.target = context.coordinator; table.action = #selector(Coordinator.singleClickItem); table.doubleAction = #selector(Coordinator.openItem)
+        if #available(macOS 27, *) {
+            table.touchRowItem = { [weak coordinator = context.coordinator] in coordinator?.rowItem($0) }
+            table.touchGestures.install(on: table) { [weak coordinator = context.coordinator, weak table] point in
+                guard let table, table.isEnabled, let coordinator else { return nil }
+                let row = table.row(at: point)
+                guard let item = coordinator.rowItem(row) else { return nil }
+                let pane = coordinator.parent.pane
+                return FileTouchTarget(item: item, pane: pane, select: {
+                    coordinator.activate()
+                    table.selectRowIndexes(IndexSet(integer: row), byExtendingSelection: false)
+                }, open: { coordinator.parent.model.open(item, pane: pane) }, menu: {
+                    coordinator.activate()
+                    return coordinator.menu(row)
+                })
+            }
+        }
         table.registerForDraggedTypes(FileDrag.types); table.setDraggingSourceOperationMask([.copy, .move], forLocal: false)
         table.setDraggingSourceOperationMask([.copy, .move], forLocal: true)
         table.makeMenu = { [weak coordinator = context.coordinator] row in coordinator?.menu(row) ?? NSMenu() }
@@ -72,8 +101,9 @@ struct FileTableView: NSViewRepresentable {
         table.columnAutoresizingStyle = .noColumnAutoresizing
         table.rowHeight = SettingsService.shared.compactRows ? 26 : LayoutSizing.rowHeight(LayoutSizing.level(.details, sizes: SettingsService.shared.layoutSizes))
         coordinator.updating = true
-        if coordinator.displayed != items || coordinator.group != pane.group || coordinator.groupAscending != pane.groupAscending || coordinator.groupDateUnit != pane.groupDateUnit || coordinator.iconRevision != model.iconRevision {
+        if coordinator.groupingDay != Calendar.current.startOfDay(for: Date()) || coordinator.displayed != items || coordinator.group != pane.group || coordinator.groupAscending != pane.groupAscending || coordinator.groupDateUnit != pane.groupDateUnit || coordinator.iconRevision != model.iconRevision {
             coordinator.iconRevision = model.iconRevision
+            coordinator.groupingDay = Calendar.current.startOfDay(for: Date())
             coordinator.displayed = items; coordinator.group = pane.group; coordinator.groupAscending = pane.groupAscending; coordinator.groupDateUnit = pane.groupDateUnit; coordinator.rebuildRows(); table.hover.cancel(); table.reloadData()
             if SettingsService.shared.autoFitColumns { coordinator.fitColumns() }
         }
@@ -100,6 +130,7 @@ struct FileTableView: NSViewRepresentable {
         var iconRevision = -1
         var groupAscending = true
         var groupDateUnit: GroupDateUnit = .relative
+        var groupingDay = Date.distantPast
         var group: GroupField = .none
         var rows: [(title: String?, item: ListedItem?)] = []
         func rebuildRows() {
@@ -234,7 +265,8 @@ struct FileTableView: NSViewRepresentable {
             if operation != .on || rowItem(row)?.isBrowsable != true {
                 tableView.setDropRow(-1, dropOperation: .on)
             }
-            return FileDrag.operation(info.draggingPasteboard, mask: info.draggingSourceOperationMask)
+            let destination = operation == .on && rowItem(row)?.isBrowsable == true ? rowItem(row)?.url : parent.pane.operationDirectory
+            return FileDrag.operation(info.draggingPasteboard, mask: info.draggingSourceOperationMask, destination: destination)
         }
         func tableView(_ tableView: NSTableView, acceptDrop info: NSDraggingInfo, row: Int, dropOperation: NSTableView.DropOperation) -> Bool {
             let destination = dropOperation == .on && rowItem(row)?.isBrowsable == true ? rowItem(row)?.url : parent.pane.operationDirectory
@@ -257,7 +289,7 @@ struct FileTableView: NSViewRepresentable {
                     add(parent.pane.actionTitle(action), enabled: model.canExecute(action, in: parent.pane)) { model.execute(action) }
                 }
                 menu.addItem(.separator()); add("New folder…", enabled: model.canExecute(.new)) { model.create(directory: true) }
-                add("Refresh") { self.parent.pane.refresh() }; return menu
+                add("Refresh") { self.parent.pane.refresh() }; return ExplorerContextMenu.prepare(menu, model: model, pane: parent.pane, selected: row >= 0)
             }
             if let item = rows.isEmpty ? (displayed.indices.contains(row) ? displayed[row] : nil) : rowItem(row) {
                 add("Open") { model.openSelection() }
@@ -307,7 +339,7 @@ struct FileTableView: NSViewRepresentable {
                 menu.addItem(.separator()); add("Open in Terminal") { model.terminal() }
                 add("Refresh") { self.parent.pane.refresh() }
             }
-            return menu
+            return ExplorerContextMenu.prepare(menu, model: model, pane: parent.pane, selected: rowItem(row) != nil || rows.isEmpty && displayed.indices.contains(row))
         }
         @objc func menuAction(_ sender: NSMenuItem) { if menuActions.indices.contains(sender.tag) { menuActions[sender.tag]() } }
     }

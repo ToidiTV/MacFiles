@@ -24,7 +24,14 @@ public struct ListedItem: Identifiable, Hashable, Sendable {
     public var isBrowsable: Bool { isDirectory && !isPackage }
     public var localizedKind: String { isBrowsable ? NativeLocalization.text("Folder") : kind == "File" ? NativeLocalization.text("File") : kind }
     public var displayName: String {
-        guard UserDefaults.standard.object(forKey: "showExtensions") as? Bool == false, !isDirectory, !name.hasPrefix(".") else { return name }
+        let defaults = UserDefaults.standard
+        return displayName(showExtensions: defaults.object(forKey: "showExtensions") as? Bool ?? true,
+                           overrides: defaults.dictionary(forKey: "extensionVisibility") as? [String: Bool] ?? [:])
+    }
+    public func displayName(showExtensions: Bool, overrides: [String: Bool]) -> String {
+        guard !isBrowsable, !name.hasPrefix(".") else { return name }
+        let ext = (name as NSString).pathExtension.lowercased()
+        guard !ext.isEmpty, !(overrides[ext] ?? (isDirectory || showExtensions)) else { return name }
         let stem = (name as NSString).deletingPathExtension
         return stem.isEmpty ? name : stem
     }

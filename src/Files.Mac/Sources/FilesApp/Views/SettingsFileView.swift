@@ -18,6 +18,11 @@ struct SettingsDocument: Codable {
     var language: String
     var showHidden: Bool
     var showDotfiles: Bool
+    var scrollEmptySpace: Bool?
+    var dragSelectedOnly: Bool?
+    var touchHold: TouchHold?
+    var keepTouchDragSelection: Bool?
+    var extensionVisibility: [String: Bool]?
     var showExtensions: Bool
     var foldersFirst: Bool
     var filesFirst: Bool
@@ -50,6 +55,11 @@ struct SettingsDocument: Codable {
         language = settings.language
         showHidden = settings.showHidden
         showDotfiles = settings.showDotfiles
+        scrollEmptySpace = settings.scrollEmptySpace
+        dragSelectedOnly = settings.dragSelectedOnly
+        touchHold = settings.touchHold
+        keepTouchDragSelection = settings.keepTouchDragSelection
+        extensionVisibility = settings.extensionVisibility
         showExtensions = settings.showExtensions
         foldersFirst = settings.foldersFirst
         filesFirst = settings.filesFirst
@@ -98,6 +108,11 @@ struct SettingsDocument: Codable {
         settings.language = language
         settings.showHidden = showHidden
         settings.showDotfiles = showDotfiles
+        settings.scrollEmptySpace = scrollEmptySpace ?? false
+        settings.dragSelectedOnly = dragSelectedOnly ?? false
+        settings.touchHold = touchHold ?? .system
+        settings.keepTouchDragSelection = keepTouchDragSelection ?? false
+        settings.extensionVisibility = extensionVisibility ?? [:]
         settings.showExtensions = showExtensions
         settings.foldersFirst = foldersFirst
         settings.filesFirst = filesFirst

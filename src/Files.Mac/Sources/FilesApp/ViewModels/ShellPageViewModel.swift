@@ -101,6 +101,9 @@ import UniformTypeIdentifiers
         history = NavigationHistory(initial: location)
         layout = SettingsService.shared.defaultLayout
         virtualSubscriptions = [archiveSession.objectWillChange.sink { [weak self] in self?.objectWillChange.send() }, networkSession.objectWillChange.sink { [weak self] in self?.objectWillChange.send() }]
+        virtualSubscriptions.append(NotificationCenter.default.publisher(for: .NSCalendarDayChanged)
+            .merge(with: NotificationCenter.default.publisher(for: NSApplication.didBecomeActiveNotification))
+            .sink { [weak self] _ in self?.objectWillChange.send() })
         restorePresentation()
         refresh()
     }

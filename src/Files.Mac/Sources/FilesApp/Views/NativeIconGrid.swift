@@ -20,6 +20,8 @@ final class ExplorerCollection: NSCollectionView, NSGestureRecognizerDelegate {
               NSEvent.modifierFlags.intersection([.command, .shift, .option, .control]).isEmpty else { return }
         singleOpen?(index)
     }
+    let touchGestures = FileTouchGestures()
+    var touchGridItem: ((IndexPath) -> ListedItem?)?
     let hover = HoverSelection()
     override func updateTrackingAreas() { super.updateTrackingAreas(); hover.track(self) }
     override func mouseMoved(with event: NSEvent) {
@@ -139,6 +141,22 @@ struct NativeIconGrid: NSViewRepresentable {
         click.delegate = collection
         click.numberOfClicksRequired = 1; click.delaysPrimaryMouseButtonEvents = false
         collection.addGestureRecognizer(click)
+        if #available(macOS 27, *) {
+            click.allowedTouchTypes = []
+            collection.touchGridItem = { [weak coordinator = context.coordinator] in coordinator?.item(at: $0) }
+            collection.touchGestures.install(on: collection) { [weak coordinator = context.coordinator, weak collection] point in
+                guard let collection, collection.isSelectable, let coordinator,
+                      let index = collection.indexPathForItem(at: point), let item = coordinator.item(at: index) else { return nil }
+                let pane = coordinator.parent.pane
+                return FileTouchTarget(item: item, pane: pane, select: {
+                    collection.selectionIndexPaths = [index]
+                    collection.hoverItem?(index)
+                }, open: { collection.openItem?(index) }, menu: {
+                    collection.activate?()
+                    return coordinator.menu(index)
+                })
+            }
+        }
         collection.isSelectable = true; collection.allowsMultipleSelection = true
         collection.delegate = context.coordinator; collection.dataSource = context.coordinator
         collection.setDraggingSourceOperationMask([.copy, .move], forLocal: false)
@@ -171,7 +189,8 @@ struct NativeIconGrid: NSViewRepresentable {
         let coordinator = context.coordinator; coordinator.parent = self
         guard coordinator.collection?.dragged != true else { return }
         coordinator.updating = true
-        if coordinator.displayed != items || coordinator.iconRevision != model.iconRevision || coordinator.group != pane.group || coordinator.groupAscending != pane.groupAscending || coordinator.groupDateUnit != pane.groupDateUnit || coordinator.layout != pane.effectiveLayout {
+        if coordinator.groupingDay != Calendar.current.startOfDay(for: Date()) || coordinator.displayed != items || coordinator.iconRevision != model.iconRevision || coordinator.group != pane.group || coordinator.groupAscending != pane.groupAscending || coordinator.groupDateUnit != pane.groupDateUnit || coordinator.layout != pane.effectiveLayout {
+            coordinator.groupingDay = Calendar.current.startOfDay(for: Date())
             coordinator.iconRevision = model.iconRevision; coordinator.displayed = items; coordinator.group = pane.group; coordinator.groupAscending = pane.groupAscending; coordinator.groupDateUnit = pane.groupDateUnit; coordinator.layout = pane.effectiveLayout
             coordinator.groups = ItemGrouping.groups(items, by: pane.group, ascending: pane.groupAscending, dateUnit: pane.groupDateUnit)
             if let flow = coordinator.collection?.collectionViewLayout as? NSCollectionViewFlowLayout {
@@ -192,6 +211,7 @@ struct NativeIconGrid: NSViewRepresentable {
         var groups: [ItemGroup] = []
         var groupAscending = true
         var groupDateUnit: GroupDateUnit = .relative
+        var groupingDay = Date.distantPast
         var group = GroupField.none
         var layout = LayoutMode.icons
         weak var collection: ExplorerCollection?
@@ -261,7 +281,8 @@ struct NativeIconGrid: NSViewRepresentable {
             if let target = collectionView.indexPathForItem(at: point), item(at: target)?.isBrowsable == true {
                 proposedIndexPath.pointee = target as NSIndexPath; dropOperation.pointee = .on
             } else { dropOperation.pointee = .before }
-            return FileDrag.operation(draggingInfo.draggingPasteboard, mask: draggingInfo.draggingSourceOperationMask)
+            let destination = dropOperation.pointee == .on ? item(at: proposedIndexPath.pointee as IndexPath)?.url : parent.pane.operationDirectory
+            return FileDrag.operation(draggingInfo.draggingPasteboard, mask: draggingInfo.draggingSourceOperationMask, destination: destination)
         }
         func collectionView(_ collectionView: NSCollectionView, acceptDrop draggingInfo: NSDraggingInfo, indexPath: IndexPath, dropOperation: NSCollectionView.DropOperation) -> Bool {
             let item = item(at: indexPath)

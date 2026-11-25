@@ -4,6 +4,7 @@ import FilesShared
 import FilesStorage
 
 struct GalleryLayout: View {
+    static let filmstripHeight: CGFloat = 125
     @ObservedObject var model: MainPageViewModel
     @ObservedObject var pane: ShellPageViewModel
     private var current: ListedItem? { pane.selectedItems.first ?? pane.visibleItems.first }
@@ -13,28 +14,28 @@ struct GalleryLayout: View {
                 if current.isBrowsable {
                     VStack(spacing: 18) {
                         FileIcon(item: current, size: 110)
-                        Text(current.name).font(.title2)
+                        Text(current.displayName).font(.title2)
                         Button(L10n.text("Open folder")) { model.open(current, pane: pane) }
                     }.frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else if !current.cloud.canPreview {
                     VStack { Label(L10n.text(current.cloud.availability.label), systemImage: current.cloud.availability.symbol); Button(L10n.text("Download")) { pane.selection = [current.url]; model.activePaneID = pane.id; model.downloadCloudSelection() } }.frame(maxWidth: .infinity, maxHeight: .infinity)
                 } else { FilePreview(item: current, pane: pane).frame(maxWidth: .infinity, maxHeight: .infinity) }
-                HStack { Text(current.name).font(.headline); Spacer(); Text(current.kind).foregroundStyle(.secondary); Text(current.sizeLabel).foregroundStyle(.secondary) }.padding(14)
+                HStack { Text(current.displayName).font(.headline); Spacer(); Text(current.kind).foregroundStyle(.secondary); Text(current.sizeLabel).foregroundStyle(.secondary) }.padding(14)
                 Divider()
             }
             ScrollView(.horizontal) {
                 LazyHStack(spacing: 10) {
                     ForEach(pane.visibleItems) { item in
-                        FileItemInteraction(item: item, pane: pane, model: model, select: {
+                        FileItemInteraction(item: item, pane: pane, model: model, select: { _ in
                             if NSEvent.modifierFlags.contains(.command) { if pane.selection.contains(item.url) { pane.selection.remove(item.url) } else { pane.selection.insert(item.url) } }
                             else { pane.selection = [item.url] }; model.activePaneID = pane.id
                         }) {
                             VStack(spacing: 6) { FileIcon(item: item, size: 65); InlineFileName(item: item, pane: pane).frame(width: 106, height: 20) }.padding(8)
-                                .background(current?.id == item.id ? Palette.accent.opacity(0.12) : .clear, in: RoundedRectangle(cornerRadius: 6))
+                                .background(pane.selection.contains(item.url) ? Palette.accent.opacity(0.12) : .clear, in: RoundedRectangle(cornerRadius: 6))
                         }.frame(width: 122, height: 106)
                     }
                 }.padding(10)
-            }.frame(height: 125)
+            }.frame(height: Self.filmstripHeight)
         }
     }
 }
@@ -58,12 +59,12 @@ struct ColumnsLayout: View {
                         ScrollView {
                             LazyVStack(spacing: 1) {
                                 ForEach(items) { item in
-                                    FileItemInteraction(item: item, pane: pane, model: model, select: { select(item, column: index) }) {
+                                    FileItemInteraction(item: item, pane: pane, model: model, select: { select(item, column: index, expandFolder: $0) }) {
                                         HStack(spacing: 8) {
                                             FileIcon(item: item); InlineFileName(item: item, pane: pane).frame(height: 20); Spacer(minLength: 0)
                                             if item.isBrowsable { Image(systemName: "chevron.right").font(ExplorerFont.font(size: 9)).foregroundStyle(.secondary) }
                                         }.padding(.horizontal, 10).frame(height: rowHeight)
-                                            .background(choices.indices.contains(index) && choices[index] == item.url ? Palette.accent.opacity(0.15) : .clear, in: RoundedRectangle(cornerRadius: 4))
+                                            .background((pane.selection.contains(item.url) || (index < descendants.count && choices.indices.contains(index) && choices[index] == item.url)) ? Palette.accent.opacity(0.15) : .clear, in: RoundedRectangle(cornerRadius: 4))
                                     }.frame(height: rowHeight)
                                 }
                             }.padding(5)
@@ -107,14 +108,14 @@ struct ColumnsLayout: View {
             } catch { if !Task.isCancelled { errors = error.localizedDescription } }
         }
     }
-    private func select(_ item: ListedItem, column: Int) {
+    private func select(_ item: ListedItem, column: Int, expandFolder: Bool?) {
         model.activePaneID = pane.id
         choices = Array(choices.prefix(column)); choices.append(item.url)
         descendants = Array(descendants.prefix(column))
         pane.columnItems = columns[column]; pane.columnDirectory = item.url.deletingLastPathComponent()
         pane.selection = [item.url]
         errors = nil
-        guard item.isBrowsable, SettingsService.shared.preferences.singleClickColumns || (NSApp.currentEvent?.clickCount ?? 0) >= 2 else { return }
+        guard item.isBrowsable, expandFolder ?? (SettingsService.shared.preferences.singleClickColumns || (NSApp.currentEvent?.clickCount ?? 0) >= 2) else { return }
         Task {
             do {
                 let listing = try await pane.children(item)

@@ -11,7 +11,7 @@ struct BreadcrumbFolders: View {
     var body: some View {
         Button { showing.toggle() } label: {
             Image(systemName: "chevron.right").font(ExplorerFont.font(size: 9)).foregroundStyle(.secondary)
-                .frame(width: 16, height: 24).contentShape(Rectangle())
+                .frame(width: 22, height: 30).contentShape(Rectangle())
         }.buttonStyle(.plain).help(L10n.text("Folders"))
             .popover(isPresented: $showing, arrowEdge: .bottom) {
                 VStack(alignment: .leading, spacing: 4) {

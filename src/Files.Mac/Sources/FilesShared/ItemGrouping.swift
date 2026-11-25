@@ -47,12 +47,22 @@ public enum ItemGrouping {
                     formatter.dateFormat = dateUnit == .year ? "yyyy" : dateUnit == .month ? "yyyy-MM" : "yyyy-MM-dd"
                     return formatter.string(from: modified)
                 }
-                let days = calendar.dateComponents([.day], from: calendar.startOfDay(for: modified), to: calendar.startOfDay(for: now)).day ?? 0
-                if days <= 0 { return "Today" }; if days == 1 { return "Yesterday" }; if days < 7 { return "Last 7 days" }; if days < 30 { return "Last 30 days" }; return "Older"
+                let day = calendar.startOfDay(for: modified)
+                let today = calendar.startOfDay(for: now)
+                if day > today { return "Future" }
+                if day == today { return "Today" }
+                if day == calendar.date(byAdding: .day, value: -1, to: today) { return "Yesterday" }
+                if calendar.isDate(modified, equalTo: now, toGranularity: .weekOfYear) { return "Earlier this week" }
+                if let lastWeek = calendar.date(byAdding: .weekOfYear, value: -1, to: now), calendar.isDate(modified, equalTo: lastWeek, toGranularity: .weekOfYear) { return "Last week" }
+                if calendar.isDate(modified, equalTo: now, toGranularity: .month) { return "Earlier this month" }
+                if let lastMonth = calendar.date(byAdding: .month, value: -1, to: now), calendar.isDate(modified, equalTo: lastMonth, toGranularity: .month) { return "Last month" }
+                if calendar.isDate(modified, equalTo: now, toGranularity: .year) { return "Earlier this year" }
+                if let lastYear = calendar.date(byAdding: .year, value: -1, to: now), calendar.isDate(modified, equalTo: lastYear, toGranularity: .year) { return "Last year" }
+                return String(calendar.component(.year, from: modified))
             }
         }
         let grouped = Dictionary(grouping: items, by: key)
-        let order = [GroupField.modified, .created, .deleted].contains(field) && dateUnit == .relative ? ["Today", "Yesterday", "Last 7 days", "Last 30 days", "Older", "Unknown"] : field == .size ? ["Folders", "Empty", "Under 1 MB", "1–100 MB", "100 MB–1 GB", "Over 1 GB"] : []
+        let order = [GroupField.modified, .created, .deleted].contains(field) && dateUnit == .relative ? ["Future", "Today", "Yesterday", "Earlier this week", "Last week", "Earlier this month", "Last month", "Earlier this year", "Last year"] + grouped.keys.filter { Int($0) != nil }.sorted { (Int($0) ?? 0) > (Int($1) ?? 0) } + ["Unknown"] : field == .size ? ["Folders", "Empty", "Under 1 MB", "1–100 MB", "100 MB–1 GB", "Over 1 GB"] : []
         let keys = grouped.keys.sorted { a, b in
             if !order.isEmpty { return (order.firstIndex(of: a) ?? 99) < (order.firstIndex(of: b) ?? 99) }
             return a.localizedStandardCompare(b) == .orderedAscending

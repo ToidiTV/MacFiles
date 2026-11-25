@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f2">
+  <meta name="description" content="Explore MacFiles, a native macOS file explorer inspired by Files. Browse in tabs, compare folders side by side, and preview your work.">
+  <title>MacFiles — A native file explorer for Mac</title>
+  <link rel="icon" href="assets/macfiles.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="#main"><img src="assets/macfiles.webp" alt="" width="40" height="40">MacFiles</a>
+    <nav aria-label="Main navigation"><a href="#explorer">Explorer</a><a href="#features">Features</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div><p class="eyebrow"><span class="folder" aria-hidden="true"></span> File explorer for macOS</p>
+        <h1>Your files.<br><em>Your layout.</em></h1>
+      </div>
+      <div class="intro"><p>Bring the familiar feel of Windows File Explorer to your Mac. Open folders side by side, switch views, and preview files as you browse.</p>
+        <a class="action" href="#explorer">Explore MacFiles <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section id="explorer" aria-labelledby="explorer-title">
+      <div class="preview-head"><h2 id="explorer-title">Inside the explorer</h2>
+        <div class="controls" role="group" aria-label="Preview layout" hidden>
+          <button data-mode="grid" aria-pressed="true">Icons</button><button data-mode="details" aria-pressed="false">Details</button>
+        </div>
+      </div>
+      <figure class="stage">
+        <div class="frame"><div class="titlebar"><i aria-hidden="true"></i><span>Studio &nbsp; / &nbsp; Atlas</span></div>
+        <img id="capture" src="assets/grid.webp" width="1000" height="404" alt="MacFiles icon view of the sample Atlas project with a mountain illustration selected in the details pane."></div>
+        <figcaption>Atlas project <span>Sample workspace</span></figcaption>
+      </figure>
+    </section>
+    <section id="features" class="features" aria-label="Explorer features">
+      <article><h2>Room for two folders.</h2><p>Split a tab into two panes to compare folders and drag files between them.</p></article>
+      <article><h2>Look inside a file.</h2><p>Select an image or a supported 3D model to see its preview alongside the folder contents.</p></article>
+      <article><h2>Pick your controls.</h2><p>Customize the toolbar, switch window controls, and choose how a finger drag selects files.</p></article>
+    </section>
+  </main>
+  <footer><span>MacFiles for macOS</span><a href="https://github.com/files-community/Files">Based on Files Community ↗</a></footer>
+  <script src="preview.js"></script>
+</body>
+</html>

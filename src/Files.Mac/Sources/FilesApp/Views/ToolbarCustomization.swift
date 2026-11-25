@@ -57,6 +57,7 @@ extension MainPageViewModel {
 }
 
 struct CustomCommandBar: View {
+    static let height: CGFloat = 48
     @ObservedObject var model: MainPageViewModel
     @ObservedObject var pane: ShellPageViewModel
     @ObservedObject private var settings = SettingsService.shared
@@ -75,9 +76,9 @@ struct CustomCommandBar: View {
                             if entry.id == entries.first(where: { $0.action == .sort })?.id { Spacer(minLength: 24) }
                             control(entry)
                         }
-                    }.frame(minWidth: geometry.size.width).frame(height: 32)
+                    }.frame(minWidth: geometry.size.width).frame(height: 34)
                 }
-            }.frame(height: 32)
+            }.frame(height: 34)
             Menu {
                 if pane.archiveURL != nil {
                     Button(L10n.text("Extract all…")) { pane.virtualAction?("extractAll") }.disabled(model.busy)
@@ -103,8 +104,8 @@ struct CustomCommandBar: View {
                 Divider()
                 Button(L10n.text("Operations…")) { model.present(.operations) }
                 Button(L10n.text("Customize toolbar…")) { model.activePaneID = pane.id; model.present(.toolbar) }
-            } label: { Image(systemName: "ellipsis") }.menuStyle(.borderlessButton).menuIndicator(.hidden).frame(width: 28).help(L10n.text("More actions"))
-        }.tint(.primary).padding(.horizontal, 8).padding(.vertical, 7).background(Palette.surface.opacity(0.7), in: RoundedRectangle(cornerRadius: 8))
+            } label: { Image(systemName: "ellipsis").frame(width: 36, height: 34).contentShape(Rectangle()) }.menuStyle(.borderlessButton).menuIndicator(.hidden).help(L10n.text("More actions"))
+        }.tint(.primary).padding(.horizontal, 8).frame(height: Self.height).background(Palette.surface.opacity(0.7), in: RoundedRectangle(cornerRadius: 8))
             .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(Palette.line))
             .contextMenu { Button(L10n.text("Customize toolbar…")) { model.present(.toolbar) } }
     }
@@ -116,7 +117,7 @@ struct CustomCommandBar: View {
         HStack(spacing: 5) {
             if entry.showIcon { Image(systemName: entry.action.symbol) }
             if entry.showLabel { Text(L10n.text(pane.actionTitle(entry.action))) }
-        }.font(ExplorerFont.font(size: 12)).padding(.horizontal, 6).frame(minWidth: 28, minHeight: 29)
+        }.font(ExplorerFont.font(size: 12)).padding(.horizontal, 6).frame(minWidth: 36, minHeight: 34).contentShape(Rectangle())
     }
     @ViewBuilder private func control(_ entry: ToolbarEntry) -> some View {
         switch entry.action {

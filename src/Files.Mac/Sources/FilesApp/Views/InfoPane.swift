@@ -10,14 +10,15 @@ struct InfoPane: View {
     @State private var folderSize = ""
     @State private var calculating = false
     @State private var sizeTask: Task<Void, Never>?
-    private var item: ListedItem? { pane.selectedItems.first ?? pane.location.flatMap { try? ListedItem(url: $0) } }
+    @State private var locationItem: ListedItem?
+    private var item: ListedItem? { pane.selectedItems.first ?? (locationItem?.url == pane.location ? locationItem : nil) }
     var body: some View {
         VStack(spacing: 0) {
             HStack {
                 Text(L10n.text("Details")).font(ExplorerFont.font(size: 13, weight: .semibold))
                 Spacer()
                 ToolButton(symbol: "xmark", help: "Close details") { model.showInfo = false }
-            }.padding(10)
+            }.padding(.horizontal, 10).frame(height: CustomCommandBar.height)
             Divider()
             if let item {
                 ScrollView {
@@ -53,7 +54,14 @@ struct InfoPane: View {
                 }
             } else { Spacer(); Text(L10n.text("Select an item to see its details.")).foregroundStyle(.secondary).padding(); Spacer() }
         }.onChange(of: item?.url) { sizeTask?.cancel(); folderSize = ""; calculating = false }.onDisappear { sizeTask?.cancel() }
-        .background(Palette.surface).clipShape(RoundedRectangle(cornerRadius: 8)).padding(.top, 6)
+        .task(id: pane.location) {
+            locationItem = nil
+            guard let url = pane.location else { return }
+            let value = await Task.detached { try? ListedItem(url: url) }.value
+            guard !Task.isCancelled, pane.location == url else { return }
+            locationItem = value
+        }
+        .background(Palette.surface).clipShape(RoundedRectangle(cornerRadius: 8))
     }
     private func calculateSize(_ url: URL) {
         calculating = true
@@ -78,6 +86,7 @@ struct InfoPane: View {
 struct SettingsView: View {
     @ObservedObject var model: MainPageViewModel
     var onClose: () -> Void
+    @State private var preferMacFiles = RevealViewerPreference.shared.viewer == RevealViewerPreference.shared.appID
     @State private var category = "General"
     @State private var search = ""
     private func matches(_ keys: [String]) -> Bool { search.isEmpty ? SettingsCategory.contains(keys.first ?? "", in: category) : keys.contains { L10n.text($0).localizedStandardContains(search) } }
@@ -87,7 +96,7 @@ struct SettingsView: View {
         HStack(spacing: 0) {
             VStack(alignment: .leading, spacing: 4) {
                 HStack {
-                    Button { onClose() } label: { Image(systemName: "arrow.left") }.buttonStyle(.plain).help(L10n.text("Back"))
+                    ToolButton(symbol: "arrow.left", help: "Back") { onClose() }
                     Text(L10n.text("Settings")).font(.system(size: 20, weight: .semibold))
                 }.padding(.horizontal, 12).padding(.vertical, 16)
                 TextField(L10n.text("Search settings"), text: $search).textFieldStyle(.roundedBorder).padding(.horizontal, 12).padding(.bottom, 12)
@@ -103,8 +112,9 @@ struct SettingsView: View {
             } else {
             Form {
                 if !SettingsSearchIndex.hasMatch(search) { Text(L10n.text("No settings match your search.")).foregroundStyle(.secondary) }
-                if matches(["Appearance", "Theme", "System", "Light", "Dark", "Default folder layout"]) {
+                if matches(["Appearance", "Theme", "System", "Light", "Dark", "Default folder layout", "Window controls", "macOS traffic lights", "App icon", "Dock icon", "Finder", "Spotlight", "Apply everywhere and restart", "Blue", "Clear light", "Clear dark", "Tinted light", "Tinted dark"]) {
                 Section(L10n.text("Appearance")) {
+                    WindowAppearanceSettings()
                     Picker(L10n.text("Theme"), selection: $settings.appearance) {
                         Text(L10n.text("System")).tag("System"); Text(L10n.text("Light")).tag("Light"); Text(L10n.text("Dark")).tag("Dark")
                     }
@@ -161,11 +171,44 @@ struct SettingsView: View {
                     Toggle(L10n.text("List folders before files"), isOn: $settings.foldersFirst)
                 }
                 }
-                if matches(["macOS integration", "Use MacFiles for folder URLs…", "Restore previous folder viewer", "Finder's desktop and other apps' Open/Save dialogs remain managed by macOS."]) {
+                if matches(["Touch selection", "Drag on empty space", "Drag files from", "Context menu hold duration", "Keep previous selection between finger drags"]) {
+                    Section(L10n.text("Touch selection")) {
+                        Picker(L10n.text("Drag on empty space"), selection: $settings.scrollEmptySpace) {
+                            Text(L10n.text("Draw a selection box")).tag(false)
+                            Text(L10n.text("Scroll")).tag(true)
+                        }
+                        Picker(L10n.text("Drag files from"), selection: $settings.dragSelectedOnly) {
+                            Text(L10n.text("Any file")).tag(false)
+                            Text(L10n.text("Selected files only")).tag(true)
+                        }
+                        Picker(L10n.text("Context menu hold duration"), selection: $settings.touchHold) {
+                            Text(L10n.text("Short")).tag(TouchHold.short)
+                            Text(L10n.text("System")).tag(TouchHold.system)
+                            Text(L10n.text("Long")).tag(TouchHold.long)
+                        }
+                        Toggle(L10n.text("Keep previous selection between finger drags"), isOn: $settings.keepTouchDragSelection)
+                    }
+                }
+                if matches(["Filename extensions", "Show .app", "Add extension", "ShowFileExtensions"]) {
+                    ExtensionVisibilitySettings()
+                }
+                if matches(["macOS integration", "Copy MacFiles folder link", "Use MacFiles for Show in Finder", "Restore previous folder viewer", "Finder's desktop and other apps' Open/Save dialogs remain managed by macOS."]) {
                 Section(L10n.text("macOS integration")) {
-                    Button(L10n.text("Use MacFiles for folder URLs…")) { FolderHandler.useMacFiles() }
-                    Button(L10n.text("Restore previous folder viewer")) { FolderHandler.restore() }
-                    Text(L10n.text("Finder's desktop and other apps' Open/Save dialogs remain managed by macOS.")).font(.caption).foregroundStyle(.secondary)
+                    Button(L10n.text("Copy MacFiles folder link")) {
+                        guard let folder = model.activePane.operationDirectory, let link = FolderHandler.link(for: folder) else { return }
+                        NSPasteboard.general.clearContents()
+                        NSPasteboard.general.setString(link.absoluteString, forType: .string)
+                    }.disabled(model.activePane.isVirtual || model.activePane.operationDirectory == nil)
+                    Toggle(L10n.text("Use MacFiles for Show in Finder"), isOn: Binding(get: { preferMacFiles }, set: { enabled in
+                        let preference = RevealViewerPreference.shared
+                        let saved = preference.setEnabled(enabled)
+                        preferMacFiles = preference.viewer == preference.appID
+                        if !saved { model.alert("Couldn’t change the folder viewer", L10n.text("macOS could not save the file viewer preference.")) }
+                    })).onAppear { preferMacFiles = RevealViewerPreference.shared.viewer == RevealViewerPreference.shared.appID }
+                    Text(L10n.text("Applies to apps that consult the macOS file viewer preference. Reopen those apps after changing it. For a folder in Finder, choose Services → Open in MacFiles.")).font(.caption).foregroundStyle(.secondary)
+                    if FolderHandler.hasLegacyAssociation {
+                        Button(L10n.text("Restore previous folder viewer")) { FolderHandler.restore() }
+                    }
                 }
                 }
                 if matches(["File operations", "When names conflict, choose Keep both, Replace, or Skip. Replaced versions and deleted items go to the macOS Trash. Undo and redo are retained across launches and shared by open windows."]) {

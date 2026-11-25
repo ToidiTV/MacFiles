@@ -202,3 +202,27 @@ File and folder identity comes from NSWorkspace.icon(forFile:) for local entries
 Toolbar/navigation symbols use SF Symbols with consistent sizing and tint. Folder artwork uses the native folder image; interface actions use symbols rather than document icons. Keep the standalone MacFiles app logo separate from the functional icon system. Do not install copied Apple icon images as bundled branding assets: query system icons at runtime. Unknown file types retain the macOS generic document icon. OBJ/FBX use their native association/type icon, with the existing interactive mesh preview available in Details. Preview capability is independent of icon appearance.
 
 Reference: https://developer.apple.com/documentation/appkit/nsworkspace/icon(forfile:)
+
+## Downloads date groups (build 18)
+
+Downloads defaults to newest-first modified-date groups, using the original Files calendar buckets: Today, Yesterday, Earlier this week, Last week, Earlier this month, Last month, Earlier this year, Last year and older years. Future and unknown dates have separate groups. Existing non-date group choices and synchronized folder preferences are respected; subsequent per-folder choices remain saved. Table and icon groups refresh on calendar-day change and app activation. Two regression tests cover ordering and the year boundary. The default Icon Composer export is the packaged app icon; all six supplied exports are retained under Packaging/IconComposerExports.
+
+Details-pane folder metadata now loads asynchronously, avoiding a launch freeze when macOS extended-attribute reads stall.
+
+## Windows 11 style context menu (build 19)
+
+File context menus share a compact Cut/Copy/Paste/Rename/Share/Trash row across table, icons, columns and gallery, retaining accessibility labels and existing command availability. Advanced commands remain available under Show more options. Background context menus provide View, Sort by, Group by and New submenus. Native macOS menu tracking, dismissal and rendering are retained. UI verified inline rename from the row, layout switching from the background menu, and the icon-view action row. The full 121-test suite passed (one existing skipped test). Real Downloads loaded and its date headers were verified.
+
+The icon resource now has a fresh filename, packaging registers the bundle with Launch Services, and launch explicitly sets the Dock icon from the bundle resource. The macOS NSWorkspace icon lookup was visually verified to return the new signature icon.
+
+## Window controls and icon customization (build 20)
+
+Settings > Appearance offers Windows caption buttons or real macOS traffic lights, applied immediately across open explorer windows. The tab strip reserves space for native controls. Six Icon Composer variants have preview selectors; the choice persists and updates the Dock. The selector deliberately leaves the signed Finder bundle icon unchanged. Invalid saved choices fall back to Windows controls and the blue icon. Tests cover all bundled choices and native control toggling.
+
+## Finder and Spotlight icon choice (build 21)
+
+The App icon selector previews changes in the Dock immediately. Apply everywhere and restart stages a helper outside the bundle, waits for MacFiles to exit, updates the bundled ICNS reference, re-signs the existing local ad-hoc app, verifies its signature, refreshes Launch Services and requests Spotlight import, then relaunches the same app path. No second app bundle is created. Only the local ad-hoc build is supported; Developer ID signatures are never replaced. Info.plist, the executable signature and resource seal have file-level rollback backups for signing failures. Finder custom-icon attributes are not used.
+
+## Icon-button hit areas (build 22)
+
+Shared ToolButton labels explicitly use a 36×34-point rectangular content shape. Address-bar Home, Search, Clear and Edit controls use full 30×30-point targets, breadcrumb chevrons use 22×30 points, and toolbar labels use a minimum 36×34-point content shape. Hover feedback follows the button region. Packaging preserves the existing applied icon choice when replacing the root app.

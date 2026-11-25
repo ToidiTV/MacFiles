@@ -1,5 +1,6 @@
 import SwiftUI
 import AppKit
+import AVKit
 import Quartz
 import QuickLookThumbnailing
 import FilesShared
@@ -35,7 +36,8 @@ struct ToolButton: View {
         Button(action: action) {
             Image(systemName: symbol).font(ExplorerFont.font(size: 14, weight: .regular))
                 .foregroundStyle(active ? Palette.accent : Color.primary.opacity(enabled ? 0.8 : 0.25))
-                .frame(width: 31, height: 30)
+                .frame(width: 36, height: 34)
+                .contentShape(Rectangle())
                 .background(active ? Palette.accent.opacity(0.1) : hover ? Color.primary.opacity(0.055) : .clear, in: RoundedRectangle(cornerRadius: 6))
         }
         .buttonStyle(.plain).disabled(!enabled).help(L10n.text(help)).accessibilityLabel(L10n.text(help))
@@ -89,45 +91,98 @@ struct FileIcon: View {
 
 struct QuickLookView: NSViewRepresentable {
     let url: URL
-    func makeNSView(context: Context) -> QLPreviewView { QLPreviewView(frame: .zero, style: .normal)! }
+    func makeNSView(context: Context) -> QLPreviewView {
+        let view = QLPreviewView(frame: .zero, style: .normal)!
+        // SwiftUI owns teardown, including when the hosting window has already closed.
+        view.shouldCloseWithWindow = false
+        return view
+    }
     func updateNSView(_ view: QLPreviewView, context: Context) {
         if (view.previewItem as? NSURL) != url as NSURL { view.previewItem = url as NSURL }
     }
     static func dismantleNSView(_ view: QLPreviewView, coordinator: ()) { view.close() }
 }
 
-@MainActor final class PreviewController {
+@MainActor final class PreviewController: NSObject, ObservableObject, NSWindowDelegate {
     static let shared = PreviewController()
     private var window: NSWindow?
+    private(set) var urls: [URL] = []
+    @Published private(set) var index = 0
+    private(set) var player: AVPlayer?
+
+    func select(_ index: Int) {
+        guard urls.indices.contains(index) else { return }
+        let url = urls[index]
+        let type = (try? url.resourceValues(forKeys: [.contentTypeKey]))?.contentType
+        player?.pause()
+        player = type?.conforms(to: .movie) == true || type?.conforms(to: .video) == true ? AVPlayer(url: url) : nil
+        player?.play()
+        self.index = index
+    }
+
+    func handleSpace(_ event: NSEvent) -> Bool {
+        guard let window, window.isKeyWindow, event.keyCode == 49,
+              event.modifierFlags.intersection([.shift, .control, .option, .command]).isEmpty else { return false }
+        guard !event.isARepeat else { return true }
+        if let player {
+            if player.timeControlStatus == .paused {
+                if player.currentItem?.currentTime() == player.currentItem?.duration { player.seek(to: .zero) }
+                player.play()
+            } else { player.pause() }
+        } else { window.performClose(nil) }
+        return true
+    }
+
+    func windowWillClose(_ notification: Notification) {
+        player?.pause()
+        window?.contentView = nil
+        player = nil
+    }
+
     func show(_ urls: [URL]) {
+        guard !urls.isEmpty else { return }
+        self.urls = urls
+        select(0)
         if window == nil {
             let panel = NSPanel(contentRect: NSRect(x: 0, y: 0, width: 780, height: 580),
                 styleMask: [.titled, .closable, .resizable, .utilityWindow], backing: .buffered, defer: false)
-            panel.isReleasedWhenClosed = false; panel.center(); window = panel
+            panel.delegate = self; panel.isReleasedWhenClosed = false; panel.center(); window = panel
         }
         window?.title = L10n.text("Quick Look")
-        window?.contentView = NSHostingView(rootView: PreviewGallery(urls: urls))
+        window?.contentView = NSHostingView(rootView: PreviewGallery(controller: self))
         window?.makeKeyAndOrderFront(nil)
     }
 }
 
+private struct MoviePreview: NSViewRepresentable {
+    let player: AVPlayer
+
+    func makeNSView(context: Context) -> AVPlayerView { AVPlayerView() }
+
+    func updateNSView(_ view: AVPlayerView, context: Context) {
+        if view.player !== player { view.player = player }
+    }
+}
+
 struct PreviewGallery: View {
-    let urls: [URL]
-    @State private var index = 0
+    @ObservedObject var controller: PreviewController
+    private var urls: [URL] { controller.urls }
+    private var index: Int { controller.index }
     var body: some View {
         VStack(spacing: 0) {
             HStack {
                 Text(urls[index].lastPathComponent).font(.headline)
                 Spacer()
                 if urls.count > 1 {
-                    Button { index = max(0, index - 1) } label: { Image(systemName: "chevron.left") }.disabled(index == 0)
+                    Button { controller.select(index - 1) } label: { Image(systemName: "chevron.left") }.disabled(index == 0)
                     Text(L10n.text("\(index + 1) / \(urls.count)")).foregroundStyle(.secondary)
-                    Button { index = min(urls.count - 1, index + 1) } label: { Image(systemName: "chevron.right") }.disabled(index == urls.count - 1)
+                    Button { controller.select(index + 1) } label: { Image(systemName: "chevron.right") }.disabled(index == urls.count - 1)
                 }
                 Button(L10n.text("Open")) { NSWorkspace.shared.open(urls[index]) }
             }.padding(12)
             Divider()
-            QuickLookView(url: urls[index])
+            if let player = controller.player { MoviePreview(player: player) }
+            else { QuickLookView(url: urls[index]) }
         }.frame(minWidth: 450, minHeight: 320)
     }
 }

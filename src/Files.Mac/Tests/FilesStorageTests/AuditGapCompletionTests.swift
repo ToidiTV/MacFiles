@@ -95,10 +95,19 @@ final class AuditGapCompletionTests: XCTestCase {
         XCTAssertTrue(FileDrag.operation(board, mask: [], modifiers: []).isEmpty)
         let model = MainPageViewModel(initialLocation: root)
         defer { model.tabs.forEach { $0.primary.shutdown(); $0.secondary?.shutdown() } }
+        XCTAssertEqual(FileDrag.operation(board, mask: [.copy, .move], destination: root, modifiers: []), [])
+        XCTAssertFalse(FileDrag.receive(board, model: model, pane: model.activePane, destination: root))
+        XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: root.path).sorted(), ["source.txt", "target"])
+        XCTAssertEqual(FileDrag.operation(board, mask: [.copy, .move], destination: root, modifiers: [.option]), .copy)
+        XCTAssertEqual(FileDrag.operation(board, mask: [.copy, .move], destination: destination, modifiers: []), .move)
         XCTAssertTrue(FileDrag.receive(board, model: model, pane: model.activePane, destination: destination))
         for _ in 0..<200 { if !model.busy { break }; try await Task.sleep(for: .milliseconds(20)) }
         XCTAssertEqual(try Data(contentsOf: destination.appendingPathComponent("source.txt")), Data("drag payload".utf8))
         XCTAssertTrue(FileManager.default.fileExists(atPath: source.path))
+        XCTAssertTrue(FileDrag.receive(board, model: model, pane: model.activePane, destination: destination, operation: .move))
+        for _ in 0..<200 { if !model.busy { break }; try await Task.sleep(for: .milliseconds(20)) }
+        XCTAssertFalse(FileManager.default.fileExists(atPath: source.path))
+        XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: destination.path).count, 2)
     }
     func testGitHubCredentialValidationRejectsProtocolInjectionBeforeKeychainWrite() {
         XCTAssertThrowsError(try GitHubCredentials.save(username: "name\npassword=injected", token: "placeholder"))

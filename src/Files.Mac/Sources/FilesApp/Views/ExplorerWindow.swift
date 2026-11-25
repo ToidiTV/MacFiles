@@ -17,22 +17,28 @@ struct ExplorerWindow: View {
             .environment(\.layoutDirection, ["ar", "fa", "he"].contains(String(language.prefix(2))) ? .rightToLeft : .leftToRight)
             .focusedSceneObject(model)
             .sheet(isPresented: $model.showAccessSetup) { AccessSetupView() }
-            .background(WindowRegistration { window in delegate.register(window, model: model) })
+            .background(WindowRegistration(showTrafficLights: settings.windowControlStyle == .macOS) { window in delegate.register(window, model: model) })
             .onAppear { if AccessSetupSession.claim() { model.showAccessSetup = true }; SettingsService.shared.applyAppearance(); delegate.installKeyboardMonitor(); delegate.openFolderWindow = { openWindow(id: "folder", value: $0) } }
     }
 }
 
 struct WindowRegistration: NSViewRepresentable {
+    var showTrafficLights = false
     let register: (NSWindow) -> Void
     func makeNSView(context: Context) -> RegistrationView {
-        let view = RegistrationView(); view.register = register; return view
+        let view = RegistrationView(); view.register = register; view.showTrafficLights = showTrafficLights; return view
     }
-    func updateNSView(_ view: RegistrationView, context: Context) { view.register = register }
+    func updateNSView(_ view: RegistrationView, context: Context) { view.register = register; view.showTrafficLights = showTrafficLights; view.applyControls() }
     final class RegistrationView: NSView {
         var register: ((NSWindow) -> Void)?
+        var showTrafficLights = false
+        func applyControls() {
+            guard let window else { return }
+            for button in [NSWindow.ButtonType.closeButton, .miniaturizeButton, .zoomButton] { window.standardWindowButton(button)?.isHidden = !showTrafficLights }
+        }
         override func viewDidMoveToWindow() { super.viewDidMoveToWindow(); if let window {
             window.titleVisibility = .hidden; window.titlebarAppearsTransparent = true; window.isMovableByWindowBackground = true
-            for button in [NSWindow.ButtonType.closeButton, .miniaturizeButton, .zoomButton] { window.standardWindowButton(button)?.isHidden = true }
+            applyControls()
             register?(window)
         } }
     }

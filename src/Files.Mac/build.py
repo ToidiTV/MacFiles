@@ -3,6 +3,7 @@
 import argparse
 import pathlib
 import plistlib
+import platform
 import shutil
 import subprocess
 
@@ -26,12 +27,32 @@ architectures = ["--arch", "arm64", "--arch", "x86_64"] if args.universal else [
 clang_architectures = ["-arch", "arm64", "-arch", "x86_64"] if args.universal else []
 subprocess.run(["xcrun", "clang"] + clang_architectures + ["-O2", "-mmacosx-version-min=14.0", str(ROOT / "Tools/macfiles-askpass.c"), "-o", str(ROOT / "Tools/macfiles-askpass")], check=True)
 subprocess.run(["xcrun", "clang"] + clang_architectures + ["-O2", "-mmacosx-version-min=14.0", "-framework", "Security", "-framework", "CoreFoundation", str(ROOT / "Tools/macfiles-git-credential.c"), "-o", str(ROOT / "Tools/macfiles-git-credential")], check=True)
+helper = ROOT / "Tools/macfiles-icon-helper"
+if args.universal:
+    helper_parts = []
+    for arch in ["arm64", "x86_64"]:
+        part = ROOT / "work" / ("icon-helper-" + arch)
+        part.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["xcrun", "swiftc", "-target", arch + "-apple-macos14.0", str(ROOT / "Tools/macfiles-icon-helper.swift"), "-o", str(part)], check=True)
+        helper_parts.append(str(part))
+    subprocess.run(["xcrun", "lipo", "-create"] + helper_parts + ["-output", str(helper)], check=True)
+else:
+    subprocess.run(["xcrun", "swiftc", "-target", platform.machine() + "-apple-macos14.0", str(ROOT / "Tools/macfiles-icon-helper.swift"), "-o", str(helper)], check=True)
 if not args.skip_build:
     subprocess.run(["swift", "build", "-c", args.configuration] + architectures, cwd=ROOT, check=True)
 binary_dir = pathlib.Path(subprocess.check_output(
     ["swift", "build", "-c", args.configuration, "--show-bin-path"] + architectures, cwd=ROOT, text=True).strip())
 app = args.output.resolve() / "MacFiles.app"
+selected_icon = "Default"
 if app.exists():
+    try:
+        with (app / "Contents/Info.plist").open("rb") as previous:
+            prior = plistlib.load(previous)
+        choice = prior.get("MacFilesIconChoice", "Default")
+        if prior.get("CFBundleIdentifier") == args.bundle_id and choice in ["Default", "Dark", "ClearLight", "ClearDark", "TintedLight", "TintedDark"]:
+            selected_icon = choice
+    except (OSError, ValueError, plistlib.InvalidFileException):
+        pass
     shutil.rmtree(app)
 macos = app / "Contents" / "MacOS"
 resources = app / "Contents" / "Resources"
@@ -54,13 +75,22 @@ for size in [16, 32, 128, 256, 512]:
         target = iconset / f"icon_{size}x{size}{'@2x' if scale == 2 else ''}.png"
         subprocess.run(["sips", "-z", str(size * scale), str(size * scale), str(icon_source), "--out", str(target)],
                        check=True, stdout=subprocess.DEVNULL)
-subprocess.run(["iconutil", "-c", "icns", str(iconset), "-o", str(resources / "MacFiles.icns")], check=True)
+subprocess.run(["iconutil", "-c", "icns", str(iconset), "-o", str(resources / "MacFiles-Signature-19.icns")], check=True)
+icon_choices = resources
+for choice in ["Default", "Dark", "ClearLight", "ClearDark", "TintedLight", "TintedDark"]:
+    source = ROOT / "Packaging" / "IconComposerExports" / ("Icon-iOS-" + choice + "-1024@1x.png")
+    for size in [16, 32, 128, 256, 512]:
+        for scale in [1, 2]:
+            target = iconset / f"icon_{size}x{size}{'@2x' if scale == 2 else ''}.png"
+            subprocess.run(["sips", "-z", str(size * scale), str(size * scale), str(source), "--out", str(target)], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run(["iconutil", "-c", "icns", str(iconset), "-o", str(icon_choices / ("MacFiles-" + choice + ".icns"))], check=True)
 for localization in (ROOT / "Sources" / "FilesApp" / "Resources").glob("*.lproj"):
     shutil.copytree(localization, resources / localization.name)
 info = {
     "CFBundleName": "MacFiles", "CFBundleDisplayName": "MacFiles", "CFBundleExecutable": "MacFiles",
     "CFBundleIdentifier": args.bundle_id, "CFBundlePackageType": "APPL",
-    "CFBundleShortVersionString": "0.8.2", "CFBundleVersion": "17", "CFBundleIconFile": "MacFiles",
+    "CFBundleShortVersionString": "0.8.17", "CFBundleVersion": "32", "CFBundleIconFile": "MacFiles-" + selected_icon + ".icns",
+    "MacFilesIconChoice": selected_icon,
     "CFBundleDevelopmentRegion": "en",
     "LSMinimumSystemVersion": "14.0", "NSHighResolutionCapable": True,
     "NSPrincipalClass": "NSApplication", "NSSupportsAutomaticTermination": False,
@@ -73,6 +103,8 @@ info = {
     "NSNetworkVolumesUsageDescription": "MacFiles browses and manages files on mounted network drives.",
     "NSServices": [{"NSMenuItem": {"default": "Open in MacFiles"}, "NSMessage": "openInMacFiles",
                     "NSPortName": "MacFiles", "NSSendTypes": ["public.file-url", "NSFilenamesPboardType"]}],
+    "CFBundleURLTypes": [{"CFBundleURLName": args.bundle_id + ".folder-link", "CFBundleTypeRole": "Viewer",
+                          "CFBundleURLSchemes": ["macfiles"]}],
     "CFBundleDocumentTypes": [{"CFBundleTypeName": "Folder", "CFBundleTypeRole": "Viewer",
                                "LSHandlerRank": "Alternate", "LSItemContentTypes": ["public.folder"]}],
 }
@@ -80,4 +112,8 @@ with (app / "Contents" / "Info.plist").open("wb") as file:
     plistlib.dump(info, file)
 subprocess.run(["codesign", "--force", "--deep", "--sign", "-", str(app)], check=True)
 subprocess.run(["codesign", "--verify", "--deep", "--strict", str(app)], check=True)
+registration = pathlib.Path("/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister")
+if registration.exists():
+    subprocess.run([str(registration), "-f", str(app)], check=True)
+app.touch()
 print(app)

@@ -46,6 +46,7 @@ struct ShellView: View {
             }
             }
         }
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
         .background {
             if let image = NSImage(contentsOfFile: settings.backgroundImagePath) {
                 ExplorerBackground(image: image, preferences: settings.preferences).opacity(settings.backgroundImageOpacity)
@@ -72,6 +73,7 @@ struct ShellView: View {
         .onChange(of: settings.layoutSizes) { model.iconRevision += 1 }
         .onChange(of: settings.visibleColumns) { model.iconRevision += 1 }
         .onChange(of: settings.autoFitColumns) { model.iconRevision += 1 }
+        .onChange(of: settings.extensionVisibility) { model.iconRevision += 1 }
         .onChange(of: settings.showExtensions) { model.iconRevision += 1 }
         .onChange(of: settings.showDotfiles) { model.refreshAll() }
         .onChange(of: settings.showHidden) { model.refreshAll() }
@@ -82,6 +84,7 @@ struct ShellView: View {
 
 struct TabBar: View {
     @ObservedObject var model: MainPageViewModel
+    @ObservedObject private var settings = SettingsService.shared
     var body: some View {
         HStack(spacing: 4) {
 
@@ -125,8 +128,8 @@ struct TabBar: View {
             if SettingsService.shared.preferences.showShelfButton { ToolButton(symbol: "tray", help: "Shelf") { model.present(.shelf) } }
             ToolButton(symbol: "plus", help: "New tab · ⌘T") { model.newTab() }
             Spacer(minLength: 6)
-            FilesWindowButtons()
-        }.padding(.top, 4).padding(.leading, 8).background(TabWheelRegion { delta in
+            if settings.windowControlStyle == .windows { FilesWindowButtons() }
+        }.padding(.top, 4).padding(.leading, settings.windowControlStyle == .macOS ? 84 : 8).background(TabWheelRegion { delta in
             guard let index = model.tabs.firstIndex(where: { $0.id == model.selectedTab }) else { return }
             let forward = (delta > 0) != SettingsService.shared.preferences.reverseTabScroll
             let next = index + (forward ? 1 : -1)
@@ -193,6 +196,7 @@ struct ExplorerPane: View {
                     }
                 }
             }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
             .background(Palette.surface)
             .clipShape(RoundedRectangle(cornerRadius: 8))
             .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(model.currentTab.secondary != nil && active ? Palette.accent.opacity(0.65) : Palette.line, lineWidth: 1))
@@ -226,13 +230,13 @@ struct NavigationBar: View {
                 ToolButton(symbol: "arrow.up", help: "Up one level · ⌘↑", enabled: pane.archiveURL != nil || (pane.isVirtual ? pane.navigationPath != "/" : pane.location != nil)) { pane.up() }
                 ToolButton(symbol: "arrow.clockwise", help: "Refresh · ⌘R") { pane.refresh() }
                 HStack(spacing: 5) {
-                    Button { pane.navigate(nil) } label: { FilesArtwork(symbol: "house").frame(width: 18, height: 18) }.buttonStyle(.plain).help(L10n.text("Home"))
+                    Button { pane.navigate(nil) } label: { FilesArtwork(symbol: "house").frame(width: 18, height: 18).frame(width: 30, height: 30).contentShape(Rectangle()) }.buttonStyle(.plain).help(L10n.text("Home"))
                     if searching || !pane.query.isEmpty {
                         TextField(L10n.text("Search \(pane.title)"), text: $pane.query)
                             .textFieldStyle(.plain).focused($searchFocused)
                             .onSubmit { if !pane.query.isEmpty { pane.refresh(search: true) } }
                             .onExitCommand { pane.query = ""; searching = false; searchFocused = false; pane.refresh() }
-                        Button { pane.query = ""; searching = false; searchFocused = false; pane.refresh() } label: { Image(systemName: "xmark") }.buttonStyle(.plain).help(L10n.text("Clear"))
+                        Button { pane.query = ""; searching = false; searchFocused = false; pane.refresh() } label: { Image(systemName: "xmark").frame(width: 30, height: 30).contentShape(Rectangle()) }.buttonStyle(.plain).help(L10n.text("Clear"))
                     } else if editing {
                         TextField(L10n.text("Folder path"), text: $path).textFieldStyle(.plain).focused($addressFocused)
                             .onSubmit { if pane.isVirtual { if !pane.navigateVirtualPath(path) { model.alert("Couldn’t open this location", path) } } else { model.openPath(path, pane: pane) }; editing = false }
@@ -248,12 +252,12 @@ struct NavigationBar: View {
                                 }
                             }.font(ExplorerFont.font(size: 12)).fixedSize()
                         }
-                        Button { beginEditing() } label: { Image(systemName: "chevron.right.to.line").font(ExplorerFont.font(size: 12)).foregroundStyle(.tertiary) }
+                        Button { beginEditing() } label: { Image(systemName: "chevron.right.to.line").font(ExplorerFont.font(size: 12)).foregroundStyle(.tertiary).frame(width: 30, height: 30).contentShape(Rectangle()) }
                             .buttonStyle(.plain).help(L10n.text("Edit address · ⌘L"))
                     }
                     if !searching && pane.query.isEmpty {
                         Divider().frame(height: 20)
-                        Button { beginSearch() } label: { Image(systemName: "magnifyingglass").frame(width: 28, height: 28) }.buttonStyle(.plain).help(L10n.text("Search folder"))
+                        Button { beginSearch() } label: { Image(systemName: "magnifyingglass").frame(width: 30, height: 30).contentShape(Rectangle()) }.buttonStyle(.plain).help(L10n.text("Search folder"))
                     }
                 }
                 .padding(.horizontal, 11).frame(height: 36)

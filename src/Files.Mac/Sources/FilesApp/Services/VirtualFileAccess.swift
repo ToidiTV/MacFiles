@@ -158,19 +158,57 @@ private final class VirtualPromiseWriter: NSObject, NSFilePromiseProviderDelegat
         let promise = NSFilePromiseProvider(fileType: type.identifier, delegate: writer); promise.userInfo = writer; return promise
     }
     static var types: [NSPasteboard.PasteboardType] { [NSPasteboard.PasteboardType.fileURL] + NSFilePromiseReceiver.readableDraggedTypes.map { NSPasteboard.PasteboardType(rawValue: $0) } }
-    static func operation(_ board: NSPasteboard, mask: NSDragOperation, modifiers: NSEvent.ModifierFlags = NSEvent.modifierFlags) -> NSDragOperation {
-        let urls = board.readObjects(forClasses: [NSURL.self], options: [.urlReadingFileURLsOnly: true]) as? [URL] ?? []
-        if modifiers.contains(.command), !modifiers.contains(.option), mask.contains(.move), !urls.isEmpty, !urls.contains(where: ClipboardStaging.contains) { return .move }
+    private static func incomingURLs(_ board: NSPasteboard) -> [URL] {
+        board.readObjects(forClasses: [NSURL.self], options: [.urlReadingFileURLsOnly: true]) as? [URL] ?? []
+    }
+
+    private static func localSources(_ urls: [URL], to folder: URL?, explicitCopy: Bool) -> [URL] {
+        guard let folder, folder.isFileURL else { return urls }
+        var target = stat()
+        guard stat(folder.path, &target) == 0 else { return [] }
+        return urls.filter { source in
+            var parent = stat()
+            if !explicitCopy, stat(source.deletingLastPathComponent().path, &parent) == 0,
+               parent.st_dev == target.st_dev, parent.st_ino == target.st_ino { return false }
+            var entry = stat()
+            return lstat(source.path, &entry) == 0 && !(entry.st_dev == target.st_dev && entry.st_ino == target.st_ino)
+        }
+    }
+
+    static func operation(_ board: NSPasteboard, mask: NSDragOperation, destination: URL? = nil, modifiers: NSEvent.ModifierFlags = NSEvent.modifierFlags) -> NSDragOperation {
+        let urls = incomingURLs(board)
+        let explicitCopy = modifiers.contains(.option)
+        let eligible = localSources(urls, to: destination, explicitCopy: explicitCopy)
+        if !urls.isEmpty && eligible.isEmpty { return [] }
+        if !explicitCopy, mask.contains(.move), !eligible.isEmpty, !eligible.contains(where: ClipboardStaging.contains) {
+            if modifiers.contains(.command) { return .move }
+            if let destination, destination.isFileURL {
+                var target = stat()
+                if stat(destination.path, &target) == 0 && eligible.allSatisfy({ source in
+                    var entry = stat()
+                    return lstat(source.path, &entry) == 0 && entry.st_dev == target.st_dev
+                }) { return .move }
+            }
+        }
         return mask.contains(.copy) ? .copy : []
     }
+
     static func accept(_ sender: NSDraggingInfo, model: MainPageViewModel, pane: ShellPageViewModel, destination: URL?) -> Bool {
-        let operation = operation(sender.draggingPasteboard, mask: sender.draggingSourceOperationMask)
-        guard !operation.isEmpty, !model.busy, !pane.isVirtual || pane.virtualPaste != nil else { return false }
-        return receive(sender.draggingPasteboard, model: model, pane: pane, destination: destination, operation: operation)
+        let target = destination ?? pane.operationDirectory
+        let modifiers = NSEvent.modifierFlags
+        let operation = operation(sender.draggingPasteboard, mask: sender.draggingSourceOperationMask, destination: target, modifiers: modifiers)
+        guard !operation.isEmpty else { return false }
+        return receive(sender.draggingPasteboard, model: model, pane: pane, destination: target, operation: operation, explicitCopy: modifiers.contains(.option))
     }
-    static func receive(_ board: NSPasteboard, model: MainPageViewModel, pane: ShellPageViewModel, destination: URL?, operation: NSDragOperation = .copy) -> Bool {
+    static func receive(_ board: NSPasteboard, model: MainPageViewModel, pane: ShellPageViewModel, destination: URL?, operation: NSDragOperation = .copy, explicitCopy: Bool = false) -> Bool {
         guard !model.busy, !pane.isVirtual || pane.virtualPaste != nil else { return false }
-        if let urls = board.readObjects(forClasses: [NSURL.self], options: [.urlReadingFileURLsOnly: true]) as? [URL], !urls.isEmpty { model.receiveFiles(urls, pane: pane, destination: destination, moveSources: operation == .move); return true }
+        let urls = incomingURLs(board)
+        if !urls.isEmpty {
+            let eligible = localSources(urls, to: destination ?? pane.operationDirectory, explicitCopy: explicitCopy && operation == .copy)
+            guard !eligible.isEmpty else { return false }
+            model.receiveFiles(eligible, pane: pane, destination: destination, moveSources: operation == .move)
+            return true
+        }
         guard let promises = board.readObjects(forClasses: [NSFilePromiseReceiver.self], options: nil) as? [NSFilePromiseReceiver], !promises.isEmpty else { return false }
         let virtual = pane.isVirtual; let archive = pane.archiveURL; let provider = pane.networkSession.provider
         let target = destination ?? pane.operationDirectory ?? pane.columnDirectory ?? (virtual ? pane.virtualURL(archive == nil ? pane.networkSession.path : pane.archiveSession.prefix) : nil)
@@ -195,6 +233,11 @@ private final class VirtualPromiseWriter: NSObject, NSFilePromiseProviderDelegat
         let target = destination ?? pane.operationDirectory ?? pane.columnDirectory ?? (virtual ? pane.virtualURL(archive == nil ? pane.networkSession.path : pane.archiveSession.prefix) : nil)
         run(cut == nil && !moveSources ? "Copying files" : "Moving files") {
             if virtual && (!pane.isVirtual || pane.archiveURL != archive || pane.networkSession.provider !== provider) { throw CommandFailure("The destination connection changed. Paste the files again.") }
+            if moveSources, cut == nil, !virtual, let folder {
+                let result = await self.storage.perform(.move, sources: urls, destination: folder, conflict: conflict)
+                self.refreshAll()
+                return result
+            }
             var cut = cut
             if moveSources && cut == nil {
                 let references = try urls.map { VirtualFileReference(item: try ListedItem(url: $0), origin: .local($0)) }

@@ -1,5 +1,4 @@
 import AppKit
-import CoreServices
 import UniformTypeIdentifiers
 import FilesStorage
 
@@ -65,24 +64,93 @@ extension MainPageViewModel {
 }
 
 @MainActor enum FolderHandler {
-    static func useMacFiles() {
-        let prompt = NSAlert(); prompt.messageText = L10n.text("Use MacFiles for folder URLs?")
-        prompt.informativeText = L10n.text("This changes the registered folder viewer. Finder still manages the desktop and macOS file dialogs. You can restore the previous viewer here.")
-        prompt.addButton(withTitle: L10n.text("Use MacFiles")); prompt.addButton(withTitle: L10n.text("Cancel"))
-        guard prompt.runModal() == .alertFirstButtonReturn else { return }
-        if UserDefaults.standard.string(forKey: "previousFolderHandler") == nil,
-           let previous = LSCopyDefaultRoleHandlerForContentType("public.folder" as CFString, .viewer)?.takeRetainedValue() {
-            UserDefaults.standard.set(previous as String, forKey: "previousFolderHandler")
-        }
-        let status = LSSetDefaultRoleHandlerForContentType("public.folder" as CFString, .viewer, "com.toidi.macfiles" as CFString)
-        if status != noErr { showError(status) }
+    static func link(for folder: URL) -> URL? {
+        guard folder.isFileURL else { return nil }
+        var parts = URLComponents()
+        parts.scheme = "macfiles"
+        parts.host = ""
+        parts.path = folder.path
+        return parts.url
     }
+
+    static func folder(from link: URL) -> URL? {
+        guard let parts = URLComponents(url: link, resolvingAgainstBaseURL: false),
+              parts.scheme?.lowercased() == "macfiles", (parts.host ?? "").isEmpty,
+              parts.user == nil, parts.password == nil, parts.port == nil, parts.query == nil,
+              parts.fragment == nil, parts.path.hasPrefix("/"), !parts.path.utf8.contains(0) else { return nil }
+        let folder = URL(fileURLWithPath: parts.path, isDirectory: true)
+        var directory: ObjCBool = false
+        guard FileManager.default.fileExists(atPath: folder.path, isDirectory: &directory), directory.boolValue else { return nil }
+        return folder
+    }
+
+    static var hasLegacyAssociation: Bool {
+        guard let id = Bundle.main.bundleIdentifier else { return false }
+        return NSWorkspace.shared.urlForApplication(toOpen: .folder).flatMap { Bundle(url: $0)?.bundleIdentifier } == id
+    }
+
     static func restore() {
         let previous = UserDefaults.standard.string(forKey: "previousFolderHandler") ?? "com.apple.finder"
-        let status = LSSetDefaultRoleHandlerForContentType("public.folder" as CFString, .viewer, previous as CFString)
-        if status == noErr { UserDefaults.standard.removeObject(forKey: "previousFolderHandler") } else { showError(status) }
+        guard let app = NSWorkspace.shared.urlForApplication(withBundleIdentifier: previous) else {
+            showError(L10n.text("The previous folder viewer is no longer installed."))
+            return
+        }
+        change(to: app) { UserDefaults.standard.removeObject(forKey: "previousFolderHandler") }
     }
-    private static func showError(_ status: OSStatus) {
-        let alert = NSAlert(); alert.messageText = L10n.text("Couldn’t change the folder viewer"); alert.informativeText = L10n.text("macOS returned \(status)."); alert.runModal()
+
+    private static var changing = false
+    private static func change(to app: URL, onSuccess: @escaping @MainActor () -> Void) {
+        guard !changing else { return }
+        changing = true
+        Task { @MainActor in
+            defer { changing = false }
+            do {
+                try await NSWorkspace.shared.setDefaultApplication(at: app, toOpen: .folder)
+                onSuccess()
+            } catch {
+                let failure = error as NSError
+                if (failure.domain == NSCocoaErrorDomain && failure.code == NSUserCancelledError) ||
+                    (failure.domain == NSOSStatusErrorDomain && failure.code == -128) { return }
+                showError(L10n.text("macOS declined the folder viewer change. Use Copy MacFiles folder link in Settings to open this folder directly in MacFiles.") + "\n\n" + "\(failure.domain) (\(failure.code))")
+            }
+        }
+    }
+
+    private static func showError(_ message: String) {
+        let alert = NSAlert()
+        alert.messageText = L10n.text("Couldn’t change the folder viewer")
+        alert.informativeText = message
+        alert.runModal()
+    }
+}
+
+@MainActor struct RevealViewerPreference {
+    static let shared = RevealViewerPreference(domain: kCFPreferencesAnyApplication, defaults: .standard,
+                                               appID: Bundle.main.bundleIdentifier ?? "com.toidi.macfiles")
+    let domain: CFString
+    let defaults: UserDefaults
+    let appID: String
+    private let key = "NSFileViewer" as CFString
+    private let backup = "previousRevealViewer"
+
+    var viewer: String? {
+        CFPreferencesCopyValue(key, domain, kCFPreferencesCurrentUser, kCFPreferencesAnyHost) as? String
+    }
+
+    func setEnabled(_ enabled: Bool) -> Bool {
+        let current = viewer
+        guard enabled != (current == appID) else { return true }
+        let target: String?
+        if enabled {
+            defaults.set(current, forKey: backup)
+            target = appID
+        } else {
+            target = defaults.string(forKey: backup)
+        }
+        CFPreferencesSetValue(key, target as CFString?, domain, kCFPreferencesCurrentUser, kCFPreferencesAnyHost)
+        guard CFPreferencesSynchronize(domain, kCFPreferencesCurrentUser, kCFPreferencesAnyHost),
+              viewer == target else { return false }
+        if !enabled { defaults.removeObject(forKey: backup) }
+        return true
     }
 }

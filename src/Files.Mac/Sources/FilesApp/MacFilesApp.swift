@@ -45,6 +45,13 @@ import FilesShared
     private var keyboardMonitor: Any?
     private var pendingURLs: [URL] = []
     func applicationDidFinishLaunching(_ notification: Notification) {
+        if AppIconService.image(SettingsService.shared.appIconChoice) != nil {
+            AppIconService.apply(SettingsService.shared.appIconChoice)
+        } else if let name = Bundle.main.object(forInfoDictionaryKey: "CFBundleIconFile") as? String,
+           let resources = Bundle.main.resourceURL,
+           let icon = NSImage(contentsOf: resources.appendingPathComponent(name)) {
+            NSApp.applicationIconImage = icon
+        }
         WallpaperSlideshow.shared.resumeIfEnabled()
         NSApp.setActivationPolicy(.regular); NSApp.servicesProvider = self; NSApp.activate(ignoringOtherApps: true)
     }
@@ -62,7 +69,11 @@ import FilesShared
     }
     func application(_ application: NSApplication, open urls: [URL]) {
         guard model != nil else { pendingURLs += urls; return }
-        for url in urls {
+        for incoming in urls {
+            let url: URL
+            if incoming.isFileURL { url = incoming }
+            else if let folder = FolderHandler.folder(from: incoming) { url = folder }
+            else { continue }
             var directory: ObjCBool = false
             let target = FileManager.default.fileExists(atPath: url.path, isDirectory: &directory) && directory.boolValue ? url : url.deletingLastPathComponent()
             if SettingsService.shared.preferences.openExternalInNewWindow, let openFolderWindow { openFolderWindow(target) }
@@ -73,9 +84,13 @@ import FilesShared
         guard keyboardMonitor == nil else { return }
         keyboardMonitor = NSEvent.addLocalMonitorForEvents(matching: [.keyDown, .scrollWheel]) { [weak self] event in
             if event.type == .scrollWheel { return !SettingsService.shared.preferences.smoothScrolling && !event.momentumPhase.isEmpty ? nil : event }
+            if PreviewController.shared.handleSpace(event) { return nil }
             guard let model = self?.model, NSApp.modalWindow == nil, !model.showSettings, model.tool == nil,
                   !(NSApp.keyWindow?.firstResponder is NSTextView), NSApp.keyWindow?.title == "MacFiles" else { return event }
-            if let chord = KeyChord(event: event), let id = SettingsService.shared.shortcuts.action(for: chord) { model.executeShortcut(id); return nil }
+            if let chord = KeyChord(event: event), let id = SettingsService.shared.shortcuts.action(for: chord) {
+                if id != "quickLook" || !event.isARepeat { model.executeShortcut(id) }
+                return nil
+            }
             return event
         }
     }
