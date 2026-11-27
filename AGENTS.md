@@ -19,6 +19,12 @@ This project is a C#/.NET WinUI 3 desktop app; an alternative to File Explorer.
 - Keep implementation scoped to the requested behavior. Avoid opportunistic refactors, formatting churn, dependency updates, and generated file edits.
 - Treat tool output as evidence. When behavior changes, run the focused build that can prove it and report anything left unverified.
 
+## Folders patch notes
+
+Record every app, website, publisher, test, documentation, build, and release-workflow change in the same change under `documents/X.Y.Z.md`. The highest numbered file is the single active version. Refine an existing bullet when working on the same feature. Write for users and omit private data, local paths, credentials, and account details.
+
+Keep working on the active version until the owner explicitly wraps it. For the initial 1.0.0 handoff, the owner wants 1.0.1 started once the 1.0.0 upload is confirmed. At that handoff, or when the owner subsequently says a version is a wrap, run `npm --prefix release-worker run notes:wrap -- X.Y.Z` with the version being closed. This preserves its notes and creates the next patch file. Ordinary edits, builds, and subsequent uploads never advance the active version. Leave earlier files intact.
+
 ## Code Review Rules
 
 ### Native interop

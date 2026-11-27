@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Güncelleştirilmiş";
 "AbortMergeAndSwitch" = "Birleştirmeyi iptal et ve '{0}' ye geçiş yap";
 "About" = "Hakkında";
-"About MacFiles" = "Hakkında MacFiles";
+"About Folders" = "Hakkında Folders";
 "Accent color (hex)" = "Aksent Renk ( hex )";
 "Access" = "Erişim";
 "Access Denied" = "Erişim Engellendi";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Mülkiyeti / Grubu...";
 "Apply this action to all conflicting items" = "Bu eylemi tüm çakışan öğelere uygula";
 "ApplyToAllConflictingItems" = "Bu eylemi tüm çakışan öğelere uygula";
-"Approve MacFiles in Login Items in System Settings." = "Onaylama MacFiles Sistem ayarlarında Login öğeleri.";
+"Approve Folders in Login Items in System Settings." = "Onaylama Folders Sistem ayarlarında Login öğeleri.";
 "Archive" = "Arşiv";
 "Archive attempts to write through a link or file: %1$@" = "Arşiv, bir bağlantı veya dosya aracılığıyla yazmaya çalışır: %1$@";
 "Archive contains an unsafe path: %1$@" = "Arşiv güvenli olmayan bir yol içerir: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Arka plan resmi";
 "Background image and status" = "Arka plan görüntüsü ve durumu";
 "Background image opacity" = "Görüntüleme arka plan opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Arka plan modu, menü çubuğu simgesini mevcut tutar, böylece yeniden açabilirsiniz. MacFiles ya da bırakın.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Arka plan modu, menü çubuğu simgesini mevcut tutar, böylece yeniden açabilirsiniz. Folders ya da bırakın.";
 "Background preset" = "arka plan öncesi";
 "BackgroundColor" = "Arkaplan rengi";
 "BackgroundImage" = "Arka plan resmi";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Bu dosyayı açamıyorum";
 "Couldn’t open this location" = "Bu yer açılamazdı";
 "Couldn’t resolve alias" = "Aliya'yı çözemedi";
-"Couldn’t restart MacFiles" = "yeniden başlatılamaz MacFiles";
+"Couldn’t restart Folders" = "yeniden başlatılamaz Folders";
 "Create" = "Oluştur";
 "Create 7z archive" = "7z arşivi oluştur";
 "Create Library" = "Kütüphane oluştur";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Ayarlar dosyasını varsayılan düzenleyici içinde aç";
 "EditTags" = "Dosya etiketlerini düzenle";
 "EditTagsGroupDescription" = "Dosya etiketlerini ekle veya kaldır";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Bu madde için düzenlemeler yalnızca geçerlidir. mülkiyet değişiklikleri mevcut sistem izni gerektirir; MacFiles Kendini yükseltmiyor.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Bu madde için düzenlemeler yalnızca geçerlidir. mülkiyet değişiklikleri mevcut sistem izni gerektirir; Folders Kendini yükseltmiyor.";
 "Eject" = "Çıkar";
 "EjectNotificationBody" = "Bu aygıt artık bilgisayardan güvenle kaldırılabilir.";
 "EjectNotificationErrorDialogBody" = "Bu aygıt kullanılıyor. Bu aygıtı kullanan uygulama, pencere ya da sekmeyi kapatıp yeniden deneyin.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Azalan sıraya göre grupla";
 "GroupItemsCount_Plural" = "{0} öğe";
 "GroupItemsCount_Singular" = "{0} öğe";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git İşlemler, GitHub erişim tokenini kullanabilir macOS Keychain. Token oluştururken depoları ve izinleri seçin. mevcut Git Doğrulama kullanılmazsa devam eder. MacFiles Hesabı kurtarıldı";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git İşlemler, GitHub erişim tokenini kullanabilir macOS Keychain. Token oluştururken depoları ve izinleri seçin. mevcut Git Doğrulama kullanılmazsa devam eder. Folders Hesabı kurtarıldı";
 "Hard Link" = "Sert bağlantı";
 "Hash value" = "Hash Değeri";
 "HashValue" = "Hash Değeri";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Sabitlenen öğeler";
 "JumpListRecentGroupHeader" = "Son kullanılan";
 "KB" = "KB";
-"Keep MacFiles open" = "tutun MacFiles Aç";
+"Keep Folders open" = "tutun Folders Aç";
 "Keep both" = "İkisi de tut";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Her ikisini de sayılan isimler oluşturur. değiştirme önceki sürümleri Trash'a taşıyor ve Undo'yu destekliyor.";
 "Keep running after closing windows" = "pencereleri kapattıktan sonra çalışmaya devam edin";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Çoklu seçim";
 "Music" = "Müzik";
 "Mute" = "Sessiz";
-"My MacFiles theme" = "Benim MacFiles Tema";
+"My Folders theme" = "Benim Folders Tema";
 "My library" = "Kütüphanem";
 "My search" = "Arama Benim";
 "Name" = "İsim:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Dosya Gezgini özellikleri penceresi";
 "Open Files on Windows startup" = "Windows başlatıldığında Files'ı aç";
 "Open Login Items settings" = "Open Login öğeleri ayarları";
-"Open MacFiles" = "Aç MacFiles";
+"Open Folders" = "Aç Folders";
 "Open Release Notes" = "Sürüm Notlarını aç";
 "Open Storage Sense" = "Akıllı Depolama'yı aç";
 "Open System Settings for iCloud" = "Open System Settings için iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Oryantasyon";
 "Original folder" = "Orjinal klasör";
 "Original location" = "Orijinal Konumu";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Orijinal yerler silinmiş öğeler için hatırlanır MacFilesAyrıca başlangıçlarda da dahil.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Orijinal yerler silinmiş öğeler için hatırlanır FoldersAyrıca başlangıçlarda da dahil.";
 "Original name" = "Orijinal Adı";
 "Original path" = "Asıl yol";
 "Original path column" = "Orijinal yol sütunu";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Hızlı erişim";
 "QuickAccess" = "Hızlı erişim";
 "Quit" = "Çık";
-"Quit MacFiles" = "Çık MacFiles";
+"Quit Folders" = "Çık Folders";
 "RAM Disk Drive" = "RAM Disk Sürücüsü";
 "Rate us" = "Bizi değerlendirin";
 "RateUs" = "Bizi değerlendirin";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Yeniden adlandır";
 "Renaming" = "Yeniden Yapılandırma";
 "Renaming items" = "Yeniden Yapılandırma Ürünleri";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "kaydedilen etiket güncelleştirme dosyalarını yeniden düzenlemek veya silmek SpotlightIndeksiz veya erişilemez dosyalar eski etiketini koruyabilir. Finder Kullanmak için macOS palet; özelleştirilmiş renkler ve istikrarlı kimlikler MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "kaydedilen etiket güncelleştirme dosyalarını yeniden düzenlemek veya silmek SpotlightIndeksiz veya erişilemez dosyalar eski etiketini koruyabilir. Finder Kullanmak için macOS palet; özelleştirilmiş renkler ve istikrarlı kimlikler Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "kaydedilen etiket güncelleştirme dosyalarını yeniden düzenlemek veya silmek Spotlightindekslenmemiş veya erişilemez dosyalar eski etiketini saklayabilir. macOS Palet için.";
 "Reopen closed tab" = "Kapatılan tab yeniden açılır";
 "Reopen recently closed tab" = "Son kapatılan sekmeyi yeniden aç";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Varsayılanları sıfırla";
 "Resize columns to fit their content" = "Sütunları içeriğine sığacak şekilde yeniden boyutlandır";
 "Restart" = "Yeniden Başlat";
-"Restart MacFiles" = "Yeniden Başlat MacFiles";
+"Restart Folders" = "Yeniden Başlat Folders";
 "RestartNotificationText.Text" = "Bu ayarların uygulanabilmesi için uygulamanın yeniden başlatılması gerekiyor, uygulamayı yeniden başlatmak ister misiniz?";
 "Restore" = "Geri yükle";
 "Restore All Items" = "Tüm Öğeleri Geri Yükle";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Sunucu güvenli veya desteklenmemiş bir dosya adı iade etti.";
 "The server returned an unsupported directory listing. No transfer was started." = "Sunucu desteklenmemiş bir dizin listesini iade etti. transfer başlatılmadı.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Kısaltma işareti gösterecek %1$@Hedef dosyası değiştirilmemiştir.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow, masaüstü duvar kağıdı değiştirirken MacFiles Yürüyüş yapılır. etkin olduğunda yeniden başlatılır. macOS Kilit ekran duvar kağıdı ayrı kontrol eder.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow, masaüstü duvar kağıdı değiştirirken Folders Yürüyüş yapılır. etkin olduğunda yeniden başlatılır. macOS Kilit ekran duvar kağıdı ayrı kontrol eder.";
 "The specified item name is invalid" = "Belirtilen öğe adı geçersiz";
 "The system script could not be compiled." = "Sistem senaryosunu hazırlamak mümkün değildi.";
 "The system script could not be created." = "Sistem senaryosu oluşturulamazdı.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Arşiv içeriğini aktarmak için Kopyalama veya Ekstrakt kullanın.";
 "Use DPI settings of the main monitor" = "Ana monitörün DPI ayarlarını kullan";
 "Use Files as Open File Dialog" = "Dosyaları Dosya Aç İletişim Kutusu Olarak Kullan";
-"Use MacFiles" = "Kullanım MacFiles";
-"Use MacFiles for folder URLs?" = "Kullanım MacFiles URL’ler için mi?";
-"Use MacFiles for folder URLs…" = "Kullanım MacFiles URL dosyaları için...";
+"Use Folders" = "Kullanım Folders";
+"Use Folders for folder URLs?" = "Kullanım Folders URL’ler için mi?";
+"Use Folders for folder URLs…" = "Kullanım Folders URL dosyaları için...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Sistem ayarını kullan";
 "UseSystemSetting" = "Sistem ayarını kullan";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Geçerlilik tarihi:";
 "ValidTo" = "Geçerli:";
 "Value" = "Değer";
-"Verified host keys saved for MacFiles." = "Doğrulanmış ev sahipliği anahtarları kaydedildi MacFiles.";
+"Verified host keys saved for Folders." = "Doğrulanmış ev sahipliği anahtarları kaydedildi Folders.";
 "Version" = "Sürüm";
 "Version:" = "Sürüm:";
 "Vertical" = "Dikey";

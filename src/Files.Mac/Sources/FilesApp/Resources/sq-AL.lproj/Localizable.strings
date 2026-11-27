@@ -29,7 +29,7 @@
 "ACL updated." = "ACL të përditësuar.";
 "AbortMergeAndSwitch" = "Anuloni bashkimin dhe kaloni në '{0}'";
 "About" = "Rreth kÃ«saj";
-"About MacFiles" = "Rreth kÃ«saj MacFiles";
+"About Folders" = "Rreth kÃ«saj Folders";
 "Accent color (hex)" = "Ngjyra e aksentit (hex)";
 "Access" = "Qasja";
 "Access Denied" = "Qasja u refuzua";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Aplikoni pronarin / grupin ...";
 "Apply this action to all conflicting items" = "Zbato këtë veprim për të gjithë artikujt në konflikt";
 "ApplyToAllConflictingItems" = "Zbato këtë veprim për të gjithë artikujt në konflikt";
-"Approve MacFiles in Login Items in System Settings." = "miratimi MacFiles në Login artikuj në Settings System.";
+"Approve Folders in Login Items in System Settings." = "miratimi Folders në Login artikuj në Settings System.";
 "Archive" = "Arkiva";
 "Archive attempts to write through a link or file: %1$@" = "Arkiva përpiqet të shkruajë nëpërmjet një lidhje ose dosje: %1$@";
 "Archive contains an unsafe path: %1$@" = "Arkiva përmban një rrugë të pasigurt: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Imazhi i sfondit";
 "Background image and status" = "Imazhi dhe status i sfondit";
 "Background image opacity" = "Opacity imazhi i pasqyrës";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Modaliteti i pasqyrës mban ikonën e rreshtit të menuve në dispozicion, kështu që ju mund të hapni përsëri MacFiles Ose të heqësh dorë.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Modaliteti i pasqyrës mban ikonën e rreshtit të menuve në dispozicion, kështu që ju mund të hapni përsëri Folders Ose të heqësh dorë.";
 "Background preset" = "Fjalë kyçe preset";
 "BackgroundColor" = "Ngjyra nÃ« sfond";
 "BackgroundImage" = "Imazhi i sfondit";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Nuk mund ta hapësh këtë dosje";
 "Couldn’t open this location" = "Nuk mund të hapet ky vend";
 "Couldn’t resolve alias" = "Nuk mund të zgjidhet alias";
-"Couldn’t restart MacFiles" = "Nuk mund të rihapet MacFiles";
+"Couldn’t restart Folders" = "Nuk mund të rihapet Folders";
 "Create" = "Krijo";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Krijo Bibliotekë";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Hapni skedarin e cilësimeve në redaktorin tuaj të paracaktuar";
 "EditTags" = "Redakto etiketat";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Ndryshimet e pronësisë kërkojnë lejen ekzistuese të sistemit; MacFiles nuk e ngrenë veten.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Ndryshimet e pronësisë kërkojnë lejen ekzistuese të sistemit; Folders nuk e ngrenë veten.";
 "Eject" = "Nxjerr";
 "EjectNotificationBody" = "Pajisja tani mund të hiqet në mënyrë të sigurt nga kompjuteri.";
 "EjectNotificationErrorDialogBody" = "Kjo pajisje është aktualisht në përdorim. Mbyllni çdo program, dritare ose skedë që mund të jetë duke përdorur pajisjen dhe më pas provoni përsëri.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Grupi në rend zbritës";
 "GroupItemsCount_Plural" = "{0} artikuj";
 "GroupItemsCount_Singular" = "{0} artikull";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git Operacionet mund të përdorin një token të qasjes GitHub të ruajtur në tuaj macOS KeychainZgjidhni depozitat dhe lejet kur krijoni token. Git Autentifikimi mbetet në përdorim kur nuk MacFiles Konta është shpëtuar.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git Operacionet mund të përdorin një token të qasjes GitHub të ruajtur në tuaj macOS KeychainZgjidhni depozitat dhe lejet kur krijoni token. Git Autentifikimi mbetet në përdorim kur nuk Folders Konta është shpëtuar.";
 "Hard Link" = "Lidhje të vështira";
 "Hash value" = "Vlera hash";
 "HashValue" = "Vlera hash";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Artikujt e gozhduar";
 "JumpListRecentGroupHeader" = "E fundit";
 "KB" = "KB";
-"Keep MacFiles open" = "Mbajeni MacFiles Hap";
+"Keep Folders open" = "Mbajeni Folders Hap";
 "Keep both" = "Mbaj të dy";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Mbani të dyja krijon emra të numëruar. zëvendësimi lëviz versionet e mëparshme në Trash dhe mbështet Undo.";
 "Keep running after closing windows" = "Vazhdoni të punoni pas mbylljes së dritares";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Zgjedhja e shumëfishtë";
 "Music" = "Muzikë";
 "Mute" = "Hesht";
-"My MacFiles theme" = "Unë MacFiles Paraqitja";
+"My Folders theme" = "Unë Folders Paraqitja";
 "My library" = "Bibliotekën time";
 "My search" = "Kërkimi im";
 "Name" = "Emrit:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Hap dritaren e vetive të File Explorer";
 "Open Files on Windows startup" = "Hapni skedarët në fillimin e Windows";
 "Open Login Items settings" = "Hyrje të hapura";
-"Open MacFiles" = "Hap MacFiles";
+"Open Folders" = "Hap Folders";
 "Open Release Notes" = "Hapni Shënimet e publikimit";
 "Open Storage Sense" = "Hap \"Storage Sense\".";
 "Open System Settings for iCloud" = "Sistemi i hapur për iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientimi";
 "Original folder" = "Dosja origjinale";
 "Original location" = "Vendi origjinal";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Vendndodhjet origjinale mbahen në kujtesë për artikujt e fshirë nga MacFilesPërveç kësaj, në të gjitha fushat.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Vendndodhjet origjinale mbahen në kujtesë për artikujt e fshirë nga FoldersPërveç kësaj, në të gjitha fushat.";
 "Original name" = "Emri origjinal";
 "Original path" = "Rruga origjinale";
 "Original path column" = "Kolona origjinale e rrugës";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Qasje e shpejtë";
 "QuickAccess" = "Qasje e shpejtë";
 "Quit" = "Hiq dorë";
-"Quit MacFiles" = "Hiq dorë MacFiles";
+"Quit Folders" = "Hiq dorë Folders";
 "RAM Disk Drive" = "RAM Disk Drive";
 "Rate us" = "Na vlerësoni";
 "RateUs" = "Na vlerësoni";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Riemërto";
 "Renaming" = "Rilindja";
 "Renaming items" = "Rindërtimi i artikujve";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Rindërtimi ose fshirja e një tastierë të ruajtur përditësimet e skedarëve të gjetur nga SpotlightFaqet e panjohura ose të papërshtatshme mund të mbajnë etiketën e vjetër. Finder Përdorimi i macOS paleta; ngjyrat e personalizuara dhe ID-të e qëndrueshme mbahen nga MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Rindërtimi ose fshirja e një tastierë të ruajtur përditësimet e skedarëve të gjetur nga SpotlightFaqet e panjohura ose të papërshtatshme mund të mbajnë etiketën e vjetër. Finder Përdorimi i macOS paleta; ngjyrat e personalizuara dhe ID-të e qëndrueshme mbahen nga Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Rindërtimi ose fshirja e një tastierë të ruajtur përditësimet e skedarëve të gjetur nga SpotlightFaqet e papërshkruara ose të papërshkruara mund të mbajnë etiketën e vjetër. macOS Paleta e";
 "Reopen closed tab" = "Përsëri hapja e mbyllur";
 "Reopen recently closed tab" = "Rihap skedën e mbyllur së fundmi";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Rinis";
-"Restart MacFiles" = "Rinis MacFiles";
+"Restart Folders" = "Rinis Folders";
 "RestartNotificationText.Text" = "Aplikacioni duhet të riniset për të aplikuar këto cilësime, dëshironi ta rinisni aplikacionin?";
 "Restore" = "Rivendos";
 "Restore All Items" = "Rivendos të gjithë artikujt";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Serveri kthen një emër të paqëndrueshëm ose të papërmbajtur.";
 "The server returned an unsupported directory listing. No transfer was started." = "Serveri kthen një listë të adresave të papërpunuar. asnjë transferim nuk filloi.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Shkurtimi do të tregojë se %1$@Faqja e synuar në vetvete nuk është ndryshuar.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow ndryshon desktop wallpaper ndërsa MacFiles Rikthehet në nisje kur të jetë i aktivizuar macOS Kontrollohet tapeta e ekranit të mbylljes në mënyrë të veçantë.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow ndryshon desktop wallpaper ndërsa Folders Rikthehet në nisje kur të jetë i aktivizuar macOS Kontrollohet tapeta e ekranit të mbylljes në mënyrë të veçantë.";
 "The specified item name is invalid" = "Emri i artikullit të specifikuar është i pavlefshëm";
 "The system script could not be compiled." = "Skripti i sistemit nuk mund të përmblidhet.";
 "The system script could not be created." = "Skripti i sistemit nuk mund të krijohet.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Përdorni Kopjoni ose Ekstrakti për transferimin e përmbajtjes së arkivës.";
 "Use DPI settings of the main monitor" = "Përdorni cilësimet DPI të monitorit kryesor";
 "Use Files as Open File Dialog" = "Përdorni skedarët si dialogun e skedarit të hapur";
-"Use MacFiles" = "Përdorimi MacFiles";
-"Use MacFiles for folder URLs?" = "Përdorimi MacFiles Për URL-të e faqes?";
-"Use MacFiles for folder URLs…" = "Përdorimi MacFiles Për URL-të e faqes...";
+"Use Folders" = "Përdorimi Folders";
+"Use Folders for folder URLs?" = "Përdorimi Folders Për URL-të e faqes?";
+"Use Folders for folder URLs…" = "Përdorimi Folders Për URL-të e faqes...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "PÃ«rdor cilÃ«simin e sistemit";
 "UseSystemSetting" = "PÃ«rdor cilÃ«simin e sistemit";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "E vlefshme nga:";
 "ValidTo" = "E vlefshme për:";
 "Value" = "Vlera e";
-"Verified host keys saved for MacFiles." = "çelësat e konfirmuara të ruajtura për MacFiles.";
+"Verified host keys saved for Folders." = "çelësat e konfirmuara të ruajtura për Folders.";
 "Version" = "Versioni";
 "Version:" = "Versioni:";
 "Vertical" = "Vertikale";

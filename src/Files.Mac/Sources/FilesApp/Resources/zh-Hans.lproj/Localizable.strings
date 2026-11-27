@@ -29,7 +29,7 @@
 "ACL updated." = "ACL 更新了。";
 "AbortMergeAndSwitch" = "中止合并并切换到'{0}'";
 "About" = "关于";
-"About MacFiles" = "关于 MacFiles";
+"About Folders" = "关于 Folders";
 "Accent color (hex)" = "重量颜色(hex)";
 "Access" = "访问";
 "Access Denied" = "拒绝访问";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "主持人 / 组...";
 "Apply this action to all conflicting items" = "将此操作应用到所有冲突项";
 "ApplyToAllConflictingItems" = "将此操作应用到所有冲突项";
-"Approve MacFiles in Login Items in System Settings." = "批准 MacFiles 在系统设置中的登录项目中。";
+"Approve Folders in Login Items in System Settings." = "批准 Folders 在系统设置中的登录项目中。";
 "Archive" = "压缩";
 "Archive attempts to write through a link or file: %1$@" = "档案试图通过链接或文件写作: %1$@";
 "Archive contains an unsafe path: %1$@" = "文件包含一个不安全的路径: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "背景图片";
 "Background image and status" = "背景图像和状态";
 "Background image opacity" = "背景图像不透明度";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "背景模式保持菜单栏图标可用,以便您可以重新打开 MacFiles 或者放下它。";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "背景模式保持菜单栏图标可用,以便您可以重新打开 Folders 或者放下它。";
 "Background preset" = "背景预定";
 "BackgroundColor" = "背景颜色";
 "BackgroundImage" = "背景图片";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "无法打开此文件";
 "Couldn’t open this location" = "不能打开这个位置";
 "Couldn’t resolve alias" = "不能解开阿里斯";
-"Couldn’t restart MacFiles" = "不能重新启动 MacFiles";
+"Couldn’t restart Folders" = "不能重新启动 Folders";
 "Create" = "创建";
 "Create 7z archive" = "创建 7z 压缩文件";
 "Create Library" = "创建库";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "在你的默认编辑器中打开配置文件";
 "EditTags" = "编辑文件标签";
 "EditTagsGroupDescription" = "添加或移除文件标签";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "编辑仅适用于本项目. 所有权变更需要现有系统许可; MacFiles 它不会自我提升。";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "编辑仅适用于本项目. 所有权变更需要现有系统许可; Folders 它不会自我提升。";
 "Eject" = "弹出";
 "EjectNotificationBody" = "该设备现在可安全地从计算机移除。";
 "EjectNotificationErrorDialogBody" = "该设备正在使用中。请关闭所有正在使用该设备的程序、窗口和标签页，然后重试。";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "降序分组";
 "GroupItemsCount_Plural" = "{0} 个项目";
 "GroupItemsCount_Singular" = "{0} 个项目";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git 操作可以使用存储在您的 GitHub 访问代码 macOS Keychain. 在创建代币时选择存储库和许可。 Git 身份验证仍在使用时 MacFiles 帐户保存了。";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git 操作可以使用存储在您的 GitHub 访问代码 macOS Keychain. 在创建代币时选择存储库和许可。 Git 身份验证仍在使用时 Folders 帐户保存了。";
 "Hard Link" = "硬链接";
 "Hash value" = "哈希值";
 "HashValue" = "哈希值";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "已固定的项目";
 "JumpListRecentGroupHeader" = "近期访问";
 "KB" = "KB";
-"Keep MacFiles open" = "保持 MacFiles 打开";
+"Keep Folders open" = "保持 Folders 打开";
 "Keep both" = "保持两者";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "保持两个创建编号名称. 更换将以前的版本转移到 Trash 并支持 Undo. 文件夹被整合更换。";
 "Keep running after closing windows" = "关闭后继续运行";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "多重选择";
 "Music" = "音乐";
 "Mute" = "静音";
-"My MacFiles theme" = "我的 MacFiles 主题";
+"My Folders theme" = "我的 Folders 主题";
 "My library" = "我的图书馆";
 "My search" = "我的搜索";
 "Name" = "名称：";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "打开文件资源管理器属性窗口";
 "Open Files on Windows startup" = "开机自启动";
 "Open Login Items settings" = "打开登录项目设置";
-"Open MacFiles" = "打开 MacFiles";
+"Open Folders" = "打开 Folders";
 "Open Release Notes" = "打开发行说明";
 "Open Storage Sense" = "打开存储感知";
 "Open System Settings for iCloud" = "開啟系統設定 iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "方向";
 "Original folder" = "原始文件夹";
 "Original location" = "原始位置";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "原始地点被记住在被删除的物品 MacFiles包括在开幕式上。";
+"Original locations are remembered for items deleted by Folders, including across launches." = "原始地点被记住在被删除的物品 Folders包括在开幕式上。";
 "Original name" = "原名";
 "Original path" = "原始路径";
 "Original path column" = "原始路径列";
@@ -2218,7 +2218,7 @@
 "Quick access" = "快速访问";
 "QuickAccess" = "快速访问";
 "Quit" = "退出";
-"Quit MacFiles" = "退出 MacFiles";
+"Quit Folders" = "退出 Folders";
 "RAM Disk Drive" = "内存驱动器";
 "Rate us" = "为我们评分";
 "RateUs" = "为我们评分";
@@ -2319,7 +2319,7 @@
 "Rename…" = "重命名";
 "Renaming" = "重定向";
 "Renaming items" = "重建物品";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "恢复或删除存储的标签更新文件,由 Spotlight不索引或不可访问的文件可能保留旧标签。 Finder 使用的 macOS 彩色;自定义颜色和稳定的 ID 被保留 MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "恢复或删除存储的标签更新文件,由 Spotlight不索引或不可访问的文件可能保留旧标签。 Finder 使用的 macOS 彩色;自定义颜色和稳定的 ID 被保留 Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "恢复或删除存储的标签更新文件,由 Spotlight未索引或不可访问的文件可能保留旧标签。 macOS 帕莱特";
 "Reopen closed tab" = "重新打开关闭标签";
 "Reopen recently closed tab" = "打开最近关闭的标签页";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "恢复默认";
 "Resize columns to fit their content" = "根据内容调整列宽";
 "Restart" = "重新开始";
-"Restart MacFiles" = "重新开始 MacFiles";
+"Restart Folders" = "重新开始 Folders";
 "RestartNotificationText.Text" = "若要应用这些设置，需要重新启动应用程序。是否立即重启？";
 "Restore" = "还原";
 "Restore All Items" = "还原所有项目";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "服务器返回不安全或未支持的文件名。";
 "The server returned an unsupported directory listing. No transfer was started." = "服务器返回未支持的目录列表,没有转移开始。";
 "The shortcut will point to %1$@. The target file itself is not modified." = "短片将指向 %1$@目标文件本身未被修改。";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "幻灯片显示器在桌面壁纸时更改 MacFiles 启动时重新启动,启动时重新启动。 macOS 将锁屏壁纸单独控制。";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "幻灯片显示器在桌面壁纸时更改 Folders 启动时重新启动,启动时重新启动。 macOS 将锁屏壁纸单独控制。";
 "The specified item name is invalid" = "指定的项目名称无效";
 "The system script could not be compiled." = "系统脚本无法编写。";
 "The system script could not be created." = "系统脚本无法创建。";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "使用复制或提取,以传输档案内容。";
 "Use DPI settings of the main monitor" = "使用主显示器的 DPI 设置";
 "Use Files as Open File Dialog" = "使用 Files 作为打开文件对话框";
-"Use MacFiles" = "使用 MacFiles";
-"Use MacFiles for folder URLs?" = "使用 MacFiles 文件夹 URL 吗?";
-"Use MacFiles for folder URLs…" = "使用 MacFiles 对于 URL 文件夹...";
+"Use Folders" = "使用 Folders";
+"Use Folders for folder URLs?" = "使用 Folders 文件夹 URL 吗?";
+"Use Folders for folder URLs…" = "使用 Folders 对于 URL 文件夹...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "使用系统设置";
 "UseSystemSetting" = "使用系统设置";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "生效日期：";
 "ValidTo" = "截止日期：";
 "Value" = "價值";
-"Verified host keys saved for MacFiles." = "已验证的托管密钥保存为 MacFiles.";
+"Verified host keys saved for Folders." = "已验证的托管密钥保存为 Folders.";
 "Version" = "版本";
 "Version:" = "版本：";
 "Vertical" = "垂直";

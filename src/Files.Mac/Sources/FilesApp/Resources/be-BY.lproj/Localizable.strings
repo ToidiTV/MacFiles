@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Актуальны";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "Аб праграме";
-"About MacFiles" = "Аб праграме MacFiles";
+"About Folders" = "Аб праграме Folders";
 "Accent color (hex)" = "Цвет акценту (hex)";
 "Access" = "Access";
 "Access Denied" = "Доступ забаронены";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Запрашаем на працу / групу...";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "абвінавачванне MacFiles Загрузіць паверхню ў System Settings.";
+"Approve Folders in Login Items in System Settings." = "абвінавачванне Folders Загрузіць паверхню ў System Settings.";
 "Archive" = "Архіў";
 "Archive attempts to write through a link or file: %1$@" = "Архіў прапануе напісаць праз лінк або файл: %1$@";
 "Archive contains an unsafe path: %1$@" = "Архіў мае небяспечны шлях: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Малюнак у фоне";
 "Background image and status" = "Фота і статус";
 "Background image opacity" = "Фота зображае непасрэднасць";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Загрузіць меню з'яўляецца іконай бар, так што вы можаце адкрыць MacFiles Або выйдзеце з гэтага.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Загрузіць меню з'яўляецца іконай бар, так што вы можаце адкрыць Folders Або выйдзеце з гэтага.";
 "Background preset" = "Заснавальнік";
 "BackgroundColor" = "Колер фону";
 "BackgroundImage" = "Малюнак у фоне";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Я не мог адкрыць гэты файл.";
 "Couldn’t open this location" = "Гэтая месца не можа быць адкрытая.";
 "Couldn’t resolve alias" = "Не можа быць выдатным";
-"Couldn’t restart MacFiles" = "Не мог бы праводзіць MacFiles";
+"Couldn’t restart Folders" = "Не мог бы праводзіць Folders";
 "Create" = "ствараць";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Create Library";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "Edit tags";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Афарызм (гр. aphorismos - выслоўе, у якім у трапнай, лаканічнай форме выказана значная і арыгінальная думка. MacFiles Ён не падвышае сябе.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Афарызм (гр. aphorismos - выслоўе, у якім у трапнай, лаканічнай форме выказана значная і арыгінальная думка. Folders Ён не падвышае сябе.";
 "Eject" = "Выняць";
 "EjectNotificationBody" = "Устройства можа быць адключана бяспечна.";
 "EjectNotificationErrorDialogBody" = "Устройства выкарыстоўваецца. Закрыйце праграму ці ўкладкі, якія могуць выкарыстоўваць устройства, і затым паспрабуйце яшчэ раз.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Group in descending order";
 "GroupItemsCount_Plural" = "{0} items";
 "GroupItemsCount_Singular" = "{0} item";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "Сцягнуць HTTPS Git Аперацыі могуць выкарыстоўваць токен даступнага GitHub, які захаваны ў вашым macOS KeychainВыбраць рэпозиторыі і дазволы пры стварэння токена. Git Аналіз паказаў, што выдатак кармавых адзінак на 1 кг прыбаўлення на старых комплексах значна немагчыма. MacFiles Узнагароджаны рахункі.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "Сцягнуць HTTPS Git Аперацыі могуць выкарыстоўваць токен даступнага GitHub, які захаваны ў вашым macOS KeychainВыбраць рэпозиторыі і дазволы пры стварэння токена. Git Аналіз паказаў, што выдатак кармавых адзінак на 1 кг прыбаўлення на старых комплексах значна немагчыма. Folders Узнагароджаны рахункі.";
 "Hard Link" = "Сцягнуць Link";
 "Hash value" = "Hash value";
 "HashValue" = "Hash value";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Pinned items";
 "JumpListRecentGroupHeader" = "Апошняе";
 "KB" = "КБ";
-"Keep MacFiles open" = "Забяспечыць MacFiles Адкрыць";
+"Keep Folders open" = "Забяспечыць Folders Адкрыць";
 "Keep both" = "Дай мне два";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Замест змяняе папярэднія версіі на Trash і падтрымлівае Undo.";
 "Keep running after closing windows" = "Завяршыце працу пасля закрыцця вікна";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "Музыка";
 "Mute" = "Mute";
-"My MacFiles theme" = "Мяне MacFiles Тэма";
+"My Folders theme" = "Мяне Folders Тэма";
 "My library" = "Моя бібліятэка";
 "My search" = "Мой пошук";
 "Name" = "Назва";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "Вынікі пошуку - Open Login Items";
-"Open MacFiles" = "Адкрыць MacFiles";
+"Open Folders" = "Адкрыць Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Open Storage Sense";
 "Open System Settings for iCloud" = "Загрузіць Open System Settings iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Арыентацыя";
 "Original folder" = "Original folder";
 "Original location" = "Арыгінальная локацыя";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Арыгінальныя месцы памятаюцца для элементаў, якія выключаны MacFilesУ тым ліку і ў вышыні.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Арыгінальныя месцы памятаюцца для элементаў, якія выключаны FoldersУ тым ліку і ў вышыні.";
 "Original name" = "Арыгінальны назвы";
 "Original path" = "Зыходны шлях";
 "Original path column" = "Original path column";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Быстрыя даступныя";
 "QuickAccess" = "Quick access";
 "Quit" = "Quit";
-"Quit MacFiles" = "Выйдзе MacFiles";
+"Quit Folders" = "Выйдзе Folders";
 "RAM Disk Drive" = "RAM Disk Drive";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Названы...";
 "Renaming" = "Рэнесанс";
 "Renaming items" = "Загрузіць аб'екты";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Заявы і абмоўкі пра абмежаванне адказнасці SpotlightНеіндывідуальныя або неадступныя файлы могуць захаваць стары таг. Finder выкарыстоўвайце macOS Палетка; прыкладнае фарбы і стабільныя ID з'яўляюцца захаваныя MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Заявы і абмоўкі пра абмежаванне адказнасці SpotlightНеіндывідуальныя або неадступныя файлы могуць захаваць стары таг. Finder выкарыстоўвайце macOS Палетка; прыкладнае фарбы і стабільныя ID з'яўляюцца захаваныя Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Заявы і абмоўкі пра абмежаванне адказнасці SpotlightДадатковыя функцыі ўключаюць у сябе джакузі для поўнай рэлаксацыі і камінам, каб трымаць вас у цяпле. macOS Палітычныя";
 "Reopen closed tab" = "Закрытыя табліцы";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "Зноў пачаць MacFiles";
+"Restart Folders" = "Зноў пачаць Folders";
 "RestartNotificationText.Text" = "Каб прымяніць гэтыя налады, праграму трэба перазапусціць. Перазапусціць зараз?";
 "Restore" = "Restore";
 "Restore All Items" = "Restore All Items";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Сервер вярнуў небяспечнае або непаўнавартаснае імя файла.";
 "The server returned an unsupported directory listing. No transfer was started." = "Сервер вярнуў непацверджаны каталог. Няма перадачы пачалася.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Калi статус такой фiзiчнай асобы можа быць вызначаны ў %1$@Самае даследаванне не змяняецца.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Слайд-шоу змяняе настольны паверхню, калі MacFiles Здаровая касметыка вы можаце зрабіць самі macOS Загрузіць паверхню экрана паверхні адрознівацца.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Слайд-шоу змяняе настольны паверхню, калі Folders Здаровая касметыка вы можаце зрабіць самі macOS Загрузіць паверхню экрана паверхні адрознівацца.";
 "The specified item name is invalid" = "The specified item name is invalid";
 "The system script could not be compiled." = "Скрипт сістэмы не можа быць складзены.";
 "The system script could not be created." = "Скрипт сістэмы не можа быць створаны.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Копію або экстракт выкарыстоўвайце для перадачы архівавых контентаў.";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Use Files as Open File Dialog";
-"Use MacFiles" = "выкарыстоўваць MacFiles";
-"Use MacFiles for folder URLs?" = "выкарыстоўваць MacFiles На паверхні URL?";
-"Use MacFiles for folder URLs…" = "выкарыстоўваць MacFiles Для папкі URL...";
+"Use Folders" = "выкарыстоўваць Folders";
+"Use Folders for folder URLs?" = "выкарыстоўваць Folders На паверхні URL?";
+"Use Folders for folder URLs…" = "выкарыстоўваць Folders Для папкі URL...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Выкарыстоўваць сістэмныя налады";
 "UseSystemSetting" = "Выкарыстоўваць сістэмныя налады";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "вартасць";
-"Verified host keys saved for MacFiles." = "Запрашаем на службу, каб Вечнасць MacFiles.";
+"Verified host keys saved for Folders." = "Запрашаем на службу, каб Вечнасць Folders.";
 "Version" = "Версія";
 "Version:" = "Версія:";
 "Vertical" = "Vertical";

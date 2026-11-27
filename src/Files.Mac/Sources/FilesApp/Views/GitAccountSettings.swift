@@ -9,7 +9,7 @@ struct GitAccountSettings: View {
     @State private var message = ""
     var body: some View {
         Section(L10n.text("GitHub account")) {
-            Text(L10n.text("HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved.")).font(.caption).foregroundStyle(.secondary)
+            Text(L10n.text("HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved.")).font(.caption).foregroundStyle(.secondary)
             if !saved.isEmpty { Text(saved).font(.headline) }
             TextField(L10n.text("GitHub username"), text: $username)
             SecureField(L10n.text("Access token"), text: $token)

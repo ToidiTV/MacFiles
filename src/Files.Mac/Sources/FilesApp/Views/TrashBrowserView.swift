@@ -63,7 +63,7 @@ struct TrashBrowserView: View {
                 return (result.sorted { $0.name.localizedStandardCompare($1.name) == .orderedAscending }, inaccessible)
             }.value
             items = result.0.map { item in var value = item; let record = TrashRegistry.shared.original(item.url); value.originalLocation = record?.original; value.deleted = record?.date; return value }; selected.formIntersection(Set(items.map(\.url)))
-            message = result.1 > 0 ? "\(result.1) Trash location(s) could not be read. macOS may require Full Disk Access for Trash. Items listed here remain available to manage." : "Original locations are remembered for items deleted by MacFiles, including across launches."
+            message = result.1 > 0 ? "\(result.1) Trash location(s) could not be read. macOS may require Full Disk Access for Trash. Items listed here remain available to manage." : "Original locations are remembered for items deleted by Folders, including across launches."
             loading = false
         }
     }

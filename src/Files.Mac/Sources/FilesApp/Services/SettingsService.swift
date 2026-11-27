@@ -135,7 +135,7 @@ enum TouchHold: String, Codable {
     func applyTheme(_ theme: ExplorerTheme) {
         accentHex = theme.accent; backgroundHex = theme.background; appearance = theme.appearance; compactRows = theme.compactRows
     }
-    var currentTheme: ExplorerTheme { ExplorerTheme(name: "My MacFiles theme", accent: accentHex, background: backgroundHex, appearance: appearance, compactRows: compactRows) }
+    var currentTheme: ExplorerTheme { ExplorerTheme(name: "My Folders theme", accent: accentHex, background: backgroundHex, appearance: appearance, compactRows: compactRows) }
     func applyAppearance() {
         NSApp.appearance = appearance == "Dark" ? NSAppearance(named: .darkAqua) : appearance == "Light" ? NSAppearance(named: .aqua) : nil
     }

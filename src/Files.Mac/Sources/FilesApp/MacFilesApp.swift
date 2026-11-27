@@ -6,13 +6,13 @@ import FilesShared
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var delegate
     @ObservedObject private var settings = SettingsService.shared
     var body: some Scene {
-        WindowGroup("MacFiles", id: "main") { ExplorerWindow(delegate: delegate) }
+        WindowGroup("Folders", id: "main") { ExplorerWindow(delegate: delegate) }
         .defaultSize(width: 1100, height: 760).windowStyle(.hiddenTitleBar)
         .commands { FocusedExplorerCommands() }
-        WindowGroup("MacFiles", id: "folder", for: URL.self) { $location in
+        WindowGroup("Folders", id: "folder", for: URL.self) { $location in
             ExplorerWindow(delegate: delegate, initialLocation: location)
         }.defaultSize(width: 1100, height: 760).windowStyle(.hiddenTitleBar)
-        MenuBarExtra("MacFiles", systemImage: "folder", isInserted: Binding(get: { settings.preferences.showMenuBarIcon || settings.preferences.closeToBackground }, set: { if settings.preferences.showMenuBarIcon != $0 { settings.preferences.showMenuBarIcon = $0 } })) { BackgroundAppMenu() }
+        MenuBarExtra("Folders", systemImage: "folder", isInserted: Binding(get: { settings.preferences.showMenuBarIcon || settings.preferences.closeToBackground }, set: { if settings.preferences.showMenuBarIcon != $0 { settings.preferences.showMenuBarIcon = $0 } })) { BackgroundAppMenu() }
     }
 }
 
@@ -52,6 +52,7 @@ import FilesShared
            let icon = NSImage(contentsOf: resources.appendingPathComponent(name)) {
             NSApp.applicationIconImage = icon
         }
+        Task { @MainActor in await AppReports.checkAfterLaunch() }
         WallpaperSlideshow.shared.resumeIfEnabled()
         NSApp.setActivationPolicy(.regular); NSApp.servicesProvider = self; NSApp.activate(ignoringOtherApps: true)
     }
@@ -60,7 +61,7 @@ import FilesShared
         guard OperationActivity.shared.count > 0 else { return .terminateNow }
         let alert = NSAlert(); alert.messageText = L10n.text("A file operation is still running")
         alert.informativeText = L10n.text("Let the current operation finish before quitting.")
-        alert.addButton(withTitle: L10n.text("Keep MacFiles open")); alert.runModal()
+        alert.addButton(withTitle: L10n.text("Keep Folders open")); alert.runModal()
         return .terminateCancel
     }
     @objc func openInMacFiles(_ pasteboard: NSPasteboard, userData: String?, error: AutoreleasingUnsafeMutablePointer<NSString?>) {
@@ -86,7 +87,7 @@ import FilesShared
             if event.type == .scrollWheel { return !SettingsService.shared.preferences.smoothScrolling && !event.momentumPhase.isEmpty ? nil : event }
             if PreviewController.shared.handleSpace(event) { return nil }
             guard let model = self?.model, NSApp.modalWindow == nil, !model.showSettings, model.tool == nil,
-                  !(NSApp.keyWindow?.firstResponder is NSTextView), NSApp.keyWindow?.title == "MacFiles" else { return event }
+                  !(NSApp.keyWindow?.firstResponder is NSTextView), NSApp.keyWindow?.title == "Folders" else { return event }
             if let chord = KeyChord(event: event), let id = SettingsService.shared.shortcuts.action(for: chord) {
                 if id != "quickLook" || !event.isARepeat { model.executeShortcut(id) }
                 return nil

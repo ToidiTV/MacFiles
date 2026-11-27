@@ -29,7 +29,7 @@
 "ACL updated." = "ACL សាកលវិទ្យាល័យ";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "អំពី";
-"About MacFiles" = "អំពី MacFiles";
+"About Folders" = "អំពី Folders";
 "Accent color (hex)" = "ស្លាកស្លាកស្លាកស្លាក (hex)";
 "Access" = "អាក់សេស";
 "Access Denied" = "អាក់សេសបដិសេធ";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "អតិថិជន / Group...";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "អំណោយ MacFiles នៅលើ Login សម្ភារៈនៅក្នុងការរៀបចំប្រព័ន្ធ។";
+"Approve Folders in Login Items in System Settings." = "អំណោយ Folders នៅលើ Login សម្ភារៈនៅក្នុងការរៀបចំប្រព័ន្ធ។";
 "Archive" = "សៀវភៅ";
 "Archive attempts to write through a link or file: %1$@" = "សាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យសាកលវិទ្យាល័យ %1$@";
 "Archive contains an unsafe path: %1$@" = "សាកលវិទ្យាល័យនេះមានសាកលវិទ្យាល័យដែលមានសាកលវិទ្យាល័យដែលមានសាកលវិទ្យាល័យដែលមានសាកលវិទ្យាល័យដែលមានសាកលវិទ្យាល័យដែលមានសាកលវិទ្យាល័យដែលមានសាកលវិទ្យាល័យដែលមានសាកលវិទ្យាល័យ។ %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "រូបភាពផ្ទៃខាងក្រោយ";
 "Background image and status" = "រូបថត និង សាកល្បង";
 "Background image opacity" = "រូបថត Opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "ទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំ MacFiles ឬគួរតែបិទ។";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "ទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំទំហំ Folders ឬគួរតែបិទ។";
 "Background preset" = "សាកលវិទ្យាល័យ";
 "BackgroundColor" = "ពណ៌ផ្ទៃខាងក្រោយ";
 "BackgroundImage" = "រូបភាពផ្ទៃខាងក្រោយ";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "ខ្ញុំមិនអាចបើកដំណើរការនេះ";
 "Couldn’t open this location" = "មិនអាចបើកទីតាំងនេះ";
 "Couldn’t resolve alias" = "មិនអាចធ្វើការដោយ Alias";
-"Couldn’t restart MacFiles" = "មិនអាចចាប់ផ្តើមថ្មី MacFiles";
+"Couldn’t restart Folders" = "មិនអាចចាប់ផ្តើមថ្មី Folders";
 "Create" = "ការបង្កើត";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Create Library";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "កែប្រែថេគ";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "ការបណ្តុះបណ្តាលគឺជាការអនុវត្តសម្រាប់ប្រភេទនេះ។ ការបណ្តុះបណ្តាលនៃការផ្លាស់ប្តូរតម្រូវការទទួលបានការបណ្តុះបណ្តាលប្រព័ន្ធដែលមានប្រសិទ្ធិភាព។ MacFiles មិនមានការអប់រំឡើង។";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "ការបណ្តុះបណ្តាលគឺជាការអនុវត្តសម្រាប់ប្រភេទនេះ។ ការបណ្តុះបណ្តាលនៃការផ្លាស់ប្តូរតម្រូវការទទួលបានការបណ្តុះបណ្តាលប្រព័ន្ធដែលមានប្រសិទ្ធិភាព។ Folders មិនមានការអប់រំឡើង។";
 "Eject" = "ច្រានចេញ";
 "EjectNotificationBody" = "ឧបករណ៍នេះអាចត្រូវបានយកចេញដោយសុវត្ថិភាពពីកុំព្យូទ័រពេលនេះ";
 "EjectNotificationErrorDialogBody" = "ឧបករណ៍នេះកំពុងប្រើប្រាស់ បិទកម្មវិធី វិនដូ ឬផ្ទាំងណាមួយដែលអាចនឹងកំពុងប្រើឧបករណ៍ ហើយបន្ទាប់មកព្យាយាមម្តងទៀត";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Group in descending order";
 "GroupItemsCount_Plural" = "{0} items";
 "GroupItemsCount_Singular" = "{0} item";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS អតិថិជន Git ប្រព័ន្ធប្រតិបត្តិការអាចប្រើ token GitHub ដែលត្រូវបានបញ្ចូលនៅក្នុងអ្នក macOS Keychain. ការជ្រើសរើសកំណត់ផ្គត់ផ្គង់និងការអនុញ្ញាតក្នុងការបង្កើត token ។ Git ការអនុម័តនេះត្រូវបានប្រើនៅពេលដែលមិន MacFiles ទិន្នន័យនេះត្រូវបានរក្សាទុក។";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS អតិថិជន Git ប្រព័ន្ធប្រតិបត្តិការអាចប្រើ token GitHub ដែលត្រូវបានបញ្ចូលនៅក្នុងអ្នក macOS Keychain. ការជ្រើសរើសកំណត់ផ្គត់ផ្គង់និងការអនុញ្ញាតក្នុងការបង្កើត token ។ Git ការអនុម័តនេះត្រូវបានប្រើនៅពេលដែលមិន Folders ទិន្នន័យនេះត្រូវបានរក្សាទុក។";
 "Hard Link" = "កុំព្យូទ័រ";
 "Hash value" = "Hash value";
 "HashValue" = "Hash value";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Pinned items";
 "JumpListRecentGroupHeader" = "ថ្មីៗ";
 "KB" = "គីឡូបៃ";
-"Keep MacFiles open" = "សាកល្បង MacFiles បើក";
+"Keep Folders open" = "សាកល្បង Folders បើក";
 "Keep both" = "ចុចទាំងពីរ";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "ការពារទាំងពីរបានបង្កើតជាទូទៅ។ ការផ្លាស់ប្តូរធ្វើដំណើរការប្រចាំបាច់ទៅ Trash និងគាំទ្រ Undo ។ កម្រិតនេះត្រូវបានផ្លាស់ប្តូរជាទូទៅ។";
 "Keep running after closing windows" = "ការធ្វើដំណើរបន្ទាប់ពីការកំណត់ផ្លាស់ប្តូរ";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "តន្ត្រី";
 "Mute" = "Mute";
-"My MacFiles theme" = "ខ្ញុំ MacFiles ផ្ទៃស្បែក";
+"My Folders theme" = "ខ្ញុំ Folders ផ្ទៃស្បែក";
 "My library" = "សៀវភៅរបស់ខ្ញុំ";
 "My search" = "ការស្វែងរករបស់ខ្ញុំ";
 "Name" = "ឈ្មោះ";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "អំណាចអតិថិជន Open Login";
-"Open MacFiles" = "បើក MacFiles";
+"Open Folders" = "បើក Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Open Storage Sense";
 "Open System Settings for iCloud" = "ប្រព័ន្ធ ប្រតិបត្តិការ Open System Settings for iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "ទិស";
 "Original folder" = "Original folder";
 "Original location" = "អាសយដ្ឋាន";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "អាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋាន MacFilesទោះជាយ៉ាងណា, នៅលើការចាប់ផ្តើម។";
+"Original locations are remembered for items deleted by Folders, including across launches." = "អាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋានអាសយដ្ឋាន Foldersទោះជាយ៉ាងណា, នៅលើការចាប់ផ្តើម។";
 "Original name" = "អាសយដ្ឋាន";
 "Original path" = "ផ្លូវដើម";
 "Original path column" = "Original path column";
@@ -2218,7 +2218,7 @@
 "Quick access" = "ចូលប្រើរហ័ស";
 "QuickAccess" = "ចូលប្រើរហ័ស";
 "Quit" = "Quit";
-"Quit MacFiles" = "បិទ MacFiles";
+"Quit Folders" = "បិទ Folders";
 "RAM Disk Drive" = "ដ្រាយថាសរ៉េម";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "ប្តូរឈ្មោះ";
 "Renaming" = "ការអនុម័ត";
 "Renaming items" = "សម្ភារៈ Renaming";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "ការបណ្តុះបណ្តាលឬការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាល Spotlightប្រព័ន្ធ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ Finder ការប្រើប្រាស់ The macOS ស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាក MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "ការបណ្តុះបណ្តាលឬការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាល Spotlightប្រព័ន្ធ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ ប្រតិបត្តិការ Finder ការប្រើប្រាស់ The macOS ស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាក Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "ការបណ្តុះបណ្តាលឬការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាលការបណ្តុះបណ្តាល Spotlight. កុំព្យូទ័រដែលមិនត្រូវបានកំណត់ឬមិនអាចរកបានអាចរកបាន។ កុំព្យូទ័រដែលមិនអាចរកបានអាចរកបាន។ កុំព្យូទ័រដែលមិនអាចរកបានអាចរកបាន macOS សាកលវិទ្យាល័យ";
 "Reopen closed tab" = "ប្លុកប្លុកប្លុកប្លុក";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "ការចាប់ផ្តើម MacFiles";
+"Restart Folders" = "ការចាប់ផ្តើម Folders";
 "RestartNotificationText.Text" = "កម្មវិធីត្រូវចាប់ផ្តើមឡើងវិញ ដើម្បីអនុវត្តការកំណត់ទាំងនេះ តើអ្នកចង់ចាប់ផ្តើមកម្មវិធីឡើងវិញទេ?";
 "Restore" = "Restore";
 "Restore All Items" = "Restore All Items";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "កម្មវិធីនេះបានទាក់ទងនឹងការទទួលយកឯកសារដែលមិនសុវត្ថិភាពឬមិនគាំទ្រ។";
 "The server returned an unsupported directory listing. No transfer was started." = "កម្មវិធីនេះបានបង្ហាញពីការបញ្ចូលឯកសារដែលមិនបានគាំទ្រ។ មិនបានចាប់ផ្តើមការបញ្ចូល។";
 "The shortcut will point to %1$@. The target file itself is not modified." = "ការកាត់បន្ថយនេះគឺជាការបង្ហាញថា %1$@សម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈសម្ភារៈ។";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "ទូរទស្សនកិច្ចកំណត់ផ្លាស់ប្តូរកំណត់ផ្លាស់ប្តូរកំណត់ផ្លាស់ប្តូរ MacFiles វាត្រូវបានធ្វើដំណើរ។ វាត្រូវបានធ្វើដំណើរការនៅពេលដែលវាត្រូវបានធ្វើដំណើរការ។ macOS ការត្រួតពិនិត្យរូបរាងកាយរូបរាងកាយផ្ទាល់ខ្លួន។";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "ទូរទស្សនកិច្ចកំណត់ផ្លាស់ប្តូរកំណត់ផ្លាស់ប្តូរកំណត់ផ្លាស់ប្តូរ Folders វាត្រូវបានធ្វើដំណើរ។ វាត្រូវបានធ្វើដំណើរការនៅពេលដែលវាត្រូវបានធ្វើដំណើរការ។ macOS ការត្រួតពិនិត្យរូបរាងកាយរូបរាងកាយផ្ទាល់ខ្លួន។";
 "The specified item name is invalid" = "The specified item name is invalid";
 "The system script could not be compiled." = "ប្រព័ន្ធ សៀវភៅ មិនអាចត្រូវបានរចនាឡើង។";
 "The system script could not be created." = "ប្រព័ន្ធ script មិនអាចបង្កើតឡើង។";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "ប្រើ Copy or Extract សម្រាប់ការដឹកជញ្ជូនទិន្នន័យឯកសារ។";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Use Files as Open File Dialog";
-"Use MacFiles" = "ប្រើ MacFiles";
-"Use MacFiles for folder URLs?" = "ប្រើ MacFiles សម្រាប់ URLs ។";
-"Use MacFiles for folder URLs…" = "ប្រើ MacFiles សម្រាប់ URLs របស់អ្នក...";
+"Use Folders" = "ប្រើ Folders";
+"Use Folders for folder URLs?" = "ប្រើ Folders សម្រាប់ URLs ។";
+"Use Folders for folder URLs…" = "ប្រើ Folders សម្រាប់ URLs របស់អ្នក...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "ប្រើ​​​​​ការ​​​​កំណត់​របស់​​​​​ប្រព័ន្ធ ​";
 "UseSystemSetting" = "ប្រើ​​​​​ការ​​​​កំណត់​របស់​​​​​ប្រព័ន្ធ ​";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "អត្ថភាព";
-"Verified host keys saved for MacFiles." = "ស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាក MacFiles.";
+"Verified host keys saved for Folders." = "ស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាកស្លាក Folders.";
 "Version" = "ជំនាន់:";
 "Version:" = "ជំនាន់:";
 "Vertical" = "Vertical";

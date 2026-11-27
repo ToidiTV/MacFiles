@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Cập nhật";
 "AbortMergeAndSwitch" = "Bỏ merge và chuyển sang '{0}'";
 "About" = "Giới thiệu";
-"About MacFiles" = "Giới thiệu MacFiles";
+"About Folders" = "Giới thiệu Folders";
 "Accent color (hex)" = "Màu sắc (hex)";
 "Access" = "Truy cập";
 "Access Denied" = "Truy cập bị từ chối";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Ứng dụng chủ sở hữu / nhóm ...";
 "Apply this action to all conflicting items" = "Áp dụng hành động này với mọi khoản mục xung đột";
 "ApplyToAllConflictingItems" = "Áp dụng hành động này với mọi khoản mục xung đột";
-"Approve MacFiles in Login Items in System Settings." = "chấp thuận MacFiles trong Login Items in System Settings.";
+"Approve Folders in Login Items in System Settings." = "chấp thuận Folders trong Login Items in System Settings.";
 "Archive" = "Tệp nén";
 "Archive attempts to write through a link or file: %1$@" = "Archive cố gắng viết thông qua một liên kết hoặc tệp: %1$@";
 "Archive contains an unsafe path: %1$@" = "Tài liệu chứa một con đường không an toàn: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Hình nền";
 "Background image and status" = "Hình nền và trạng thái";
 "Background image opacity" = "Hình nền opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "chế độ nền giữ cho biểu tượng thanh menu có sẵn để bạn có thể mở lại MacFiles Hoặc bỏ nó.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "chế độ nền giữ cho biểu tượng thanh menu có sẵn để bạn có thể mở lại Folders Hoặc bỏ nó.";
 "Background preset" = "Hình nền Preset";
 "BackgroundColor" = "Màu nền";
 "BackgroundImage" = "Hình nền";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Không thể mở file này";
 "Couldn’t open this location" = "Không thể mở vị trí này";
 "Couldn’t resolve alias" = "Không thể giải quyết alias";
-"Couldn’t restart MacFiles" = "Không thể khởi động lại MacFiles";
+"Couldn’t restart Folders" = "Không thể khởi động lại Folders";
 "Create" = "Tạo";
 "Create 7z archive" = "Tạo tệp nén 7z";
 "Create Library" = "Tạo thư viện";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Mở tệp cài đặt trong trình soạn thảo mặc định";
 "EditTags" = "Chỉnh sửa nhãn";
 "EditTagsGroupDescription" = "Thêm hoặc gỡ bỏ nhãn";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Bản chỉnh sửa chỉ áp dụng cho mục này. thay đổi sở hữu yêu cầu giấy phép hệ thống hiện có; MacFiles Không nâng cao bản thân.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Bản chỉnh sửa chỉ áp dụng cho mục này. thay đổi sở hữu yêu cầu giấy phép hệ thống hiện có; Folders Không nâng cao bản thân.";
 "Eject" = "Gỡ bỏ";
 "EjectNotificationBody" = "Thiết bị hiện có thể được gỡ bỏ khỏi máy tính.";
 "EjectNotificationErrorDialogBody" = "Thiết bị này đang được sử dụng. Đóng các chương trình, cửa sổ hoặc thẻ có khả năng đang truy cập thiết bị và thử lại.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Nhóm theo thứ tự giảm dần";
 "GroupItemsCount_Plural" = "{0} mục";
 "GroupItemsCount_Singular" = "{0} mục";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git các hoạt động có thể sử dụng một token truy cập GitHub được lưu trữ trong macOS Keychain.Chọn các kho lưu trữ và quyền khi tạo token. Git xác thực vẫn được sử dụng khi không MacFiles Tài khoản được tiết kiệm.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git các hoạt động có thể sử dụng một token truy cập GitHub được lưu trữ trong macOS Keychain.Chọn các kho lưu trữ và quyền khi tạo token. Git xác thực vẫn được sử dụng khi không Folders Tài khoản được tiết kiệm.";
 "Hard Link" = "Link cứng";
 "Hash value" = "Giá trị hash";
 "HashValue" = "Giá trị hash";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Các mục được ghim";
 "JumpListRecentGroupHeader" = "Gần đây";
 "KB" = "KB";
-"Keep MacFiles open" = "giữ MacFiles Mở";
+"Keep Folders open" = "giữ Folders Mở";
 "Keep both" = "giữ cả hai";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Giữ cả hai tạo ra tên số. thay thế di chuyển các phiên bản trước sang Trash và hỗ trợ Undo.";
 "Keep running after closing windows" = "Tiếp tục chạy sau khi đóng cửa sổ";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Chọn nhiều";
 "Music" = "Nhạc";
 "Mute" = "Tắt tiếng";
-"My MacFiles theme" = "của tôi MacFiles Chủ đề";
+"My Folders theme" = "của tôi Folders Chủ đề";
 "My library" = "Thư viện của tôi";
 "My search" = "Tìm kiếm của tôi";
 "Name" = "Tên:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Mở cửa sổ thuộc tính gốc của File Explorer";
 "Open Files on Windows startup" = "Mở Files khi khởi động Windows";
 "Open Login Items settings" = "Open Login Items Thiết lập";
-"Open MacFiles" = "Mở MacFiles";
+"Open Folders" = "Mở Folders";
 "Open Release Notes" = "Mở nội dung bản cập nhật";
 "Open Storage Sense" = "Mở Storage Sense";
 "Open System Settings for iCloud" = "Cài đặt hệ thống mở cho iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Hướng";
 "Original folder" = "Thư mục gốc";
 "Original location" = "Vị trí ban đầu";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Địa điểm ban đầu được ghi nhớ cho các mục bị xóa bởi MacFilesTrong khi đó, trong tất cả các khởi động.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Địa điểm ban đầu được ghi nhớ cho các mục bị xóa bởi FoldersTrong khi đó, trong tất cả các khởi động.";
 "Original name" = "Tên gốc";
 "Original path" = "Đường dẫn gốc";
 "Original path column" = "Cột đường dẫn gốc";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Truy cập nhanh";
 "QuickAccess" = "Truy cập nhanh";
 "Quit" = "Thoát";
-"Quit MacFiles" = "Thoát MacFiles";
+"Quit Folders" = "Thoát Folders";
 "RAM Disk Drive" = "Ổ lưu trữ RAM";
 "Rate us" = "Đánh giá";
 "RateUs" = "Đánh giá";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Đổi tên";
 "Renaming" = "Đổi lại";
 "Renaming items" = "Đổi lại các mục";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Đổi lại hoặc xóa các tập tin cập nhật tag được lưu bởi SpotlightCác tệp không được chỉ định hoặc không thể truy cập có thể giữ thẻ cũ. Finder Sử dụng The macOS palette; màu tùy chỉnh và ID ổn định được giữ bằng MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Đổi lại hoặc xóa các tập tin cập nhật tag được lưu bởi SpotlightCác tệp không được chỉ định hoặc không thể truy cập có thể giữ thẻ cũ. Finder Sử dụng The macOS palette; màu tùy chỉnh và ID ổn định được giữ bằng Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Đổi lại hoặc xóa các tập tin cập nhật tag được lưu bởi SpotlightCác tệp không được chỉ định hoặc không thể truy cập có thể giữ thẻ cũ. macOS Palette của bạn";
 "Reopen closed tab" = "Khởi mở lại tab";
 "Reopen recently closed tab" = "Mở lại thẻ đã đóng gần đây";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Khôi phục mặc định";
 "Resize columns to fit their content" = "Căn chỉnh lại các cột cho vừa với nội dung";
 "Restart" = "Khởi động lại";
-"Restart MacFiles" = "Khởi động lại MacFiles";
+"Restart Folders" = "Khởi động lại Folders";
 "RestartNotificationText.Text" = "Ứng dụng cần khởi động lại để áp dụng các thay đổi, bạn có muốn khởi động lại ứng dụng không?";
 "Restore" = "Khôi phục";
 "Restore All Items" = "Khôi phục tất cả khoản mục";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Máy chủ trả về một tên tệp không an toàn hoặc không được hỗ trợ.";
 "The server returned an unsupported directory listing. No transfer was started." = "Máy chủ trả về một danh sách thư mục không được hỗ trợ.Không có chuyển đổi bắt đầu.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Mức ngắn sẽ chỉ ra rằng %1$@Bản thân tập tin mục tiêu không được sửa đổi.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow thay đổi nền desktop trong khi MacFiles chạy. nó khởi động lại khi bật. macOS Kiểm soát nền màn hình khóa riêng biệt.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow thay đổi nền desktop trong khi Folders chạy. nó khởi động lại khi bật. macOS Kiểm soát nền màn hình khóa riêng biệt.";
 "The specified item name is invalid" = "Tên khoản mục đã nhập không hợp lệ";
 "The system script could not be compiled." = "Script của hệ thống không thể được biên soạn.";
 "The system script could not be created." = "Hệ thống script không thể được tạo ra.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Sử dụng Copy hoặc Extract để chuyển tài liệu.";
 "Use DPI settings of the main monitor" = "Sử dụng cài đặt DPI của màn hình hiển thị chính";
 "Use Files as Open File Dialog" = "Sử dụng Files làm hộp thoại mở tệp";
-"Use MacFiles" = "Sử dụng MacFiles";
-"Use MacFiles for folder URLs?" = "Sử dụng MacFiles Đối với folder URL?";
-"Use MacFiles for folder URLs…" = "Sử dụng MacFiles Đối với folder URL...";
+"Use Folders" = "Sử dụng Folders";
+"Use Folders for folder URLs?" = "Sử dụng Folders Đối với folder URL?";
+"Use Folders for folder URLs…" = "Sử dụng Folders Đối với folder URL...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Dùng cài đặt hệ thống";
 "UseSystemSetting" = "Dùng cài đặt hệ thống";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Có giá trị từ:";
 "ValidTo" = "Hết hạn sau:";
 "Value" = "giá trị";
-"Verified host keys saved for MacFiles." = "Chìa khóa lưu trữ đã được kiểm tra MacFiles.";
+"Verified host keys saved for Folders." = "Chìa khóa lưu trữ đã được kiểm tra Folders.";
 "Version" = "Phiên bản";
 "Version:" = "Phiên bản:";
 "Vertical" = "Dọc";

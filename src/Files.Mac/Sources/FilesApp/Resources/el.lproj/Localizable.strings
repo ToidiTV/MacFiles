@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Αναβαθμισμένο .";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "Σχετικά";
-"About MacFiles" = "Σχετικά MacFiles";
+"About Folders" = "Σχετικά Folders";
 "Accent color (hex)" = "Χρώμα έμφασης (hex)";
 "Access" = "Πρόσβαση";
 "Access Denied" = "Δεν επιτρέπεται η πρόσβαση";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Εφαρμογή ιδιοκτήτη / ομίλου...";
 "Apply this action to all conflicting items" = "Εφαρμογή αυτής της ενέργειας σε όλα τα αντικρουόμενα στοιχεία";
 "ApplyToAllConflictingItems" = "Εφαρμογή αυτής της ενέργειας σε όλα τα αντικρουόμενα στοιχεία";
-"Approve MacFiles in Login Items in System Settings." = "Εγκρίθηκε MacFiles Σε εγγραφές σε συστημικές ρυθμίσεις.";
+"Approve Folders in Login Items in System Settings." = "Εγκρίθηκε Folders Σε εγγραφές σε συστημικές ρυθμίσεις.";
 "Archive" = "Αρχείο";
 "Archive attempts to write through a link or file: %1$@" = "Αρχείο προσπαθεί να γράψει μέσω ενός συνδέσμου ή αρχείου: %1$@";
 "Archive contains an unsafe path: %1$@" = "Το αρχείο περιέχει μια ασφαλή διαδρομή: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Εικόνα φόντου";
 "Background image and status" = "Φωτογραφία και κατάσταση υπόβασης";
 "Background image opacity" = "Φωτογραφία φόντου απρόβλεπτη";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Η λειτουργία υπόβαθρου διατηρεί το εικονίδιο γραμμής μενού διαθέσιμο, ώστε να μπορείτε να ανοίξετε ξανά MacFiles Ή να το σταματήσετε.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Η λειτουργία υπόβαθρου διατηρεί το εικονίδιο γραμμής μενού διαθέσιμο, ώστε να μπορείτε να ανοίξετε ξανά Folders Ή να το σταματήσετε.";
 "Background preset" = "ΠΡΩΤΟΓΡΑΦΙΟ";
 "BackgroundColor" = "Χρώμα φόντου";
 "BackgroundImage" = "Εικόνα φόντου";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Δεν μπορούσα να ανοίξω αυτό το αρχείο";
 "Couldn’t open this location" = "Δεν θα μπορούσε να ανοίξει αυτή την τοποθεσία";
 "Couldn’t resolve alias" = "Δεν μπορώ να λύσω το alias";
-"Couldn’t restart MacFiles" = "Δεν θα μπορούσε να ξεκινήσει MacFiles";
+"Couldn’t restart Folders" = "Δεν θα μπορούσε να ξεκινήσει Folders";
 "Create" = "Δημιουργία";
 "Create 7z archive" = "Δημιουργία συμπιεσμένου 7z";
 "Create Library" = "Δημιουργία βιβλιοθήκης";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Άνοιγμα αρχείου ρυθμίσεων στον προεπιλεγμένο επεξεργαστή";
 "EditTags" = "Επεξεργασία ετικετών";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Οι τροποποιήσεις ισχύουν μόνο για αυτό το στοιχείο. οι αλλαγές ιδιοκτησίας απαιτούν υπάρχουσα άδεια συστήματος. MacFiles Δεν ανυψώνει τον εαυτό του.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Οι τροποποιήσεις ισχύουν μόνο για αυτό το στοιχείο. οι αλλαγές ιδιοκτησίας απαιτούν υπάρχουσα άδεια συστήματος. Folders Δεν ανυψώνει τον εαυτό του.";
 "Eject" = "Εξαγωγή";
 "EjectNotificationBody" = "Η συσκευή μπορεί τώρα να αφαιρεθεί με ασφάλεια από τον υπολογιστή.";
 "EjectNotificationErrorDialogBody" = "Αυτή η συσκευή είναι σε χρήση. Κλείστε τυχόν προγράμματα, παράθυρα ή καρτέλες που ενδέχεται να χρησιμοποιούν τη συσκευή και, στη συνέχεια, δοκιμάστε ξανά.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Ομαδοποίηση κατά φθίνουσα σειρά";
 "GroupItemsCount_Plural" = "{0} στοιχεία";
 "GroupItemsCount_Singular" = "{0} στοιχείο";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git Οι λειτουργίες μπορούν να χρησιμοποιήσουν ένα token πρόσβασης GitHub που αποθηκεύεται στο δικό σας macOS KeychainΕπιλέξτε τα αποθέματα και τις άδειες κατά τη δημιουργία του token. Git Η πιστοποίηση παραμένει σε χρήση όταν δεν MacFiles Ο λογαριασμός σας αποθηκεύεται.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git Οι λειτουργίες μπορούν να χρησιμοποιήσουν ένα token πρόσβασης GitHub που αποθηκεύεται στο δικό σας macOS KeychainΕπιλέξτε τα αποθέματα και τις άδειες κατά τη δημιουργία του token. Git Η πιστοποίηση παραμένει σε χρήση όταν δεν Folders Ο λογαριασμός σας αποθηκεύεται.";
 "Hard Link" = "Σκληρός σύνδεσμος";
 "Hash value" = "Τιμή κατακερματισμού";
 "HashValue" = "Τιμή κατακερματισμού";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Καρφιτσωμένα στοιχεία";
 "JumpListRecentGroupHeader" = "Πρόσφατα";
 "KB" = "KB";
-"Keep MacFiles open" = "Κρατήστε MacFiles Άνοιγμα";
+"Keep Folders open" = "Κρατήστε Folders Άνοιγμα";
 "Keep both" = "Κρατήστε και τα δύο";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Κρατήστε και τα δύο δημιουργεί αριθμημένα ονόματα. η αντικατάσταση μεταφέρει προηγούμενες εκδόσεις σε Trash και υποστηρίζει Undo. Τα φάκελα αντικαθίστανται συνολικά.";
 "Keep running after closing windows" = "Συνεχίστε να τρέχετε μετά το κλείσιμο των παραθύρων";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Πολλαπλή επιλογή";
 "Music" = "Μουσική";
 "Mute" = "Σίγαση";
-"My MacFiles theme" = "ΜΟΥ MacFiles Θέμα";
+"My Folders theme" = "ΜΟΥ Folders Θέμα";
 "My library" = "Η βιβλιοθήκη μου";
 "My search" = "Η αναζήτηση μου";
 "Name" = "Όνομα:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Άνοιγμα παραθύρου ιδιοτήτων Εξερευνητή Αρχείων";
 "Open Files on Windows startup" = "Άνοιγμα του Files κατά την εκκίνηση των Windows";
 "Open Login Items settings" = "Ανοίξτε τις ρυθμίσεις στοιχείων σύνδεσης";
-"Open MacFiles" = "Άνοιγμα MacFiles";
+"Open Folders" = "Άνοιγμα Folders";
 "Open Release Notes" = "Άνοιγμα Σημειώσεων Έκδοσης";
 "Open Storage Sense" = "Άνοιγμα Ελέγχου Αποθήκευσης";
 "Open System Settings for iCloud" = "Ανοιχτές ρυθμίσεις για iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Προσανατολισμός";
 "Original folder" = "Αρχικός φάκελος";
 "Original location" = "Αρχική τοποθεσία";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Οι αρχικές τοποθεσίες θυμούνται για αντικείμενα που διαγράφονται από MacFilesσυμπεριλαμβανομένων των εκτοξευτών.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Οι αρχικές τοποθεσίες θυμούνται για αντικείμενα που διαγράφονται από Foldersσυμπεριλαμβανομένων των εκτοξευτών.";
 "Original name" = "Πρωτότυπο όνομα";
 "Original path" = "Αρχική διαδρομή";
 "Original path column" = "Στήλη αρχικής διαδρομής";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Γρήγορη πρόσβαση";
 "QuickAccess" = "Γρήγορη πρόσβαση";
 "Quit" = "Έξοδος";
-"Quit MacFiles" = "Έξοδος MacFiles";
+"Quit Folders" = "Έξοδος Folders";
 "RAM Disk Drive" = "Δίσκος RAM";
 "Rate us" = "Αξιολογήστε μας";
 "RateUs" = "Αξιολογήστε μας";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Μετονομασία";
 "Renaming" = "Ανακαίνιση";
 "Renaming items" = "Ανακαίνιση αντικειμένων";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Ανακαίνιση ή διαγραφή ενός αποθηκευμένου ετικέτα ενημερώσεις αρχείων που βρέθηκαν από SpotlightΤα μη ενδεικτικά ή μη προσβάσιμα αρχεία μπορεί να διατηρούν την παλιά ετικέτα. Finder Χρησιμοποιεί το macOS παλέτα, τα προσαρμοσμένα χρώματα και οι σταθερές αναγνωριστικές ταυτότητες διατηρούνται από MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Ανακαίνιση ή διαγραφή ενός αποθηκευμένου ετικέτα ενημερώσεις αρχείων που βρέθηκαν από SpotlightΤα μη ενδεικτικά ή μη προσβάσιμα αρχεία μπορεί να διατηρούν την παλιά ετικέτα. Finder Χρησιμοποιεί το macOS παλέτα, τα προσαρμοσμένα χρώματα και οι σταθερές αναγνωριστικές ταυτότητες διατηρούνται από Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Ανακαίνιση ή διαγραφή ενός αποθηκευμένου ετικέτα ενημερώσεις αρχείων που βρέθηκαν από Spotlight.Unindexed ή inaccessible αρχεία μπορεί να διατηρήσει την παλιά ετικέτα. macOS Παλίτα";
 "Reopen closed tab" = "Επανακλεισμένος Κλειστός Κλειστός";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Επανεκκίνηση";
-"Restart MacFiles" = "Επανεκκίνηση MacFiles";
+"Restart Folders" = "Επανεκκίνηση Folders";
 "RestartNotificationText.Text" = "Η εφαρμογή πρέπει να επανεκκινηθεί για να εφαρμοστούν αυτές οι ρυθμίσεις, θα θέλατε να επανεκκινήσετε την εφαρμογή;";
 "Restore" = "Επαναφορά";
 "Restore All Items" = "Επαναφορά Όλων των Στοιχείων";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Ο διακομιστής επέστρεψε ένα ασφαλή ή μη υποστηριζόμενο όνομα αρχείου.";
 "The server returned an unsupported directory listing. No transfer was started." = "Ο διακομιστής επέστρεψε μια μη υποστηριζόμενη λίστα διευθύνσεων. Δεν ξεκίνησε καμία μεταφορά.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Η σύντομη αναφορά θα υποδεικνύει ότι %1$@Το ίδιο το αρχείο δεν τροποποιείται.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Η οθόνη αλλάζει το wallpaper desktop ενώ MacFiles Επαναλαμβάνεται η εκκίνηση όταν είναι ενεργοποιημένη. macOS ελέγχει το χαρτοφυλάκιο οθόνης κλειδαριά ξεχωριστά.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Η οθόνη αλλάζει το wallpaper desktop ενώ Folders Επαναλαμβάνεται η εκκίνηση όταν είναι ενεργοποιημένη. macOS ελέγχει το χαρτοφυλάκιο οθόνης κλειδαριά ξεχωριστά.";
 "The specified item name is invalid" = "Το καθορισμένο όνομα στοιχείου δεν είναι έγκυρο";
 "The system script could not be compiled." = "Το σενάριο του συστήματος δεν μπορούσε να συνταχθεί.";
 "The system script could not be created." = "Το σενάριο του συστήματος δεν μπορούσε να δημιουργηθεί.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Χρησιμοποιήστε αντιγραφή ή εξαγωγή για τη μεταφορά περιεχομένου αρχείου.";
 "Use DPI settings of the main monitor" = "Χρήση των ρυθμίσεων DPI της κύριας οθόνης";
 "Use Files as Open File Dialog" = "Χρήση Files ως παράθυρο διαλόγου για άνοιγμα αρχείων";
-"Use MacFiles" = "Χρήση MacFiles";
-"Use MacFiles for folder URLs?" = "Χρήση MacFiles Για τα URL του φακέλου;";
-"Use MacFiles for folder URLs…" = "Χρήση MacFiles Για τις URLs του φακέλου...";
+"Use Folders" = "Χρήση Folders";
+"Use Folders for folder URLs?" = "Χρήση Folders Για τα URL του φακέλου;";
+"Use Folders for folder URLs…" = "Χρήση Folders Για τις URLs του φακέλου...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Χρήση της ρύθμισης συστήματος";
 "UseSystemSetting" = "Χρήση της ρύθμισης συστήματος";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "Αξία";
-"Verified host keys saved for MacFiles." = "Τα κλειδιά αποθήκευσης αποθηκεύονται για MacFiles.";
+"Verified host keys saved for Folders." = "Τα κλειδιά αποθήκευσης αποθηκεύονται για Folders.";
 "Version" = "Έκδοση";
 "Version:" = "Έκδοση:";
 "Vertical" = "Κατακόρυφος";

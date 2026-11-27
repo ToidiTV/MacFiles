@@ -29,7 +29,7 @@
 "ACL updated." = "ACL به روز شده است";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "درباره";
-"About MacFiles" = "درباره MacFiles";
+"About Folders" = "درباره Folders";
 "Accent color (hex)" = "رنگ آمیزی (hex)";
 "Access" = "دسترسی";
 "Access Denied" = "دسترسی رد شده است";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "درخواست مالک / گروه ...";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "تصویب MacFiles در Login Items در سیستم تنظیمات.";
+"Approve Folders in Login Items in System Settings." = "تصویب Folders در Login Items در سیستم تنظیمات.";
 "Archive" = "آرشیو";
 "Archive attempts to write through a link or file: %1$@" = "آرشیو تلاش برای نوشتن از طریق یک لینک یا فایل: %1$@";
 "Archive contains an unsafe path: %1$@" = "آرشیو ها یک مسیر ناامیدکننده دارند: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "تصویر پس زمینه";
 "Background image and status" = "تصویر و وضعیت پس زمینه";
 "Background image opacity" = "تصویر پس زمینه غیر قابل مشاهده";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "حالت پس زمینه آیکون نوار منو را در دسترس نگه می دارد تا بتوانید دوباره آن را باز کنید MacFiles یا آن را رها کنید.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "حالت پس زمینه آیکون نوار منو را در دسترس نگه می دارد تا بتوانید دوباره آن را باز کنید Folders یا آن را رها کنید.";
 "Background preset" = "پس زمینه پیش بینی";
 "BackgroundColor" = "رنگ پس‌زمینه";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "نمی توانم این فایل را باز کنم";
 "Couldn’t open this location" = "نمی توانستیم این مکان را باز کنیم.";
 "Couldn’t resolve alias" = "نمی توانم علی را حل کنم";
-"Couldn’t restart MacFiles" = "نمی توانم دوباره راه اندازی کنم MacFiles";
+"Couldn’t restart Folders" = "نمی توانم دوباره راه اندازی کنم Folders";
 "Create" = "ايجاد";
 "Create 7z archive" = "ایجاد آرشیو 7z";
 "Create Library" = "ایجاد کتابخانه";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "بازکردن فایل تنظیمات در ویرایشگر پیش‌فرض";
 "EditTags" = "ویرایش برچسب‌ها";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "ویرایش ها فقط برای این مورد اعمال می شود.تغییر مالکیت نیاز به مجوز سیستم موجود دارد. MacFiles خود را بالا نمی برد.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "ویرایش ها فقط برای این مورد اعمال می شود.تغییر مالکیت نیاز به مجوز سیستم موجود دارد. Folders خود را بالا نمی برد.";
 "Eject" = "خارج کردن";
 "EjectNotificationBody" = "اکنون می توان دستگاه را با خیال راحت از رایانه جدا کرد.";
 "EjectNotificationErrorDialogBody" = "این دستگاه در حال حاضر، در حال استفاده است. برنامه‌ها، پنجره‌ها یا برگه‌هایی را که ممکن است از دستگاه استفاده می‌کنند را ببندید و دوباره امتحان کنید.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "گروه‌بندی به ترتیب نزولی";
 "GroupItemsCount_Plural" = "{0} آیتم";
 "GroupItemsCount_Singular" = "{0} آیتم";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git عملیات می تواند از یک توکن دسترسی GitHub ذخیره شده در شما استفاده کند macOS Keychain. انتخاب ذخایر و مجوزها در هنگام ایجاد توکن. Git گواهینامه در هنگام استفاده از گواهینامه باقی می ماند MacFiles حساب ذخیره شده است.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git عملیات می تواند از یک توکن دسترسی GitHub ذخیره شده در شما استفاده کند macOS Keychain. انتخاب ذخایر و مجوزها در هنگام ایجاد توکن. Git گواهینامه در هنگام استفاده از گواهینامه باقی می ماند Folders حساب ذخیره شده است.";
 "Hard Link" = "لینک سخت";
 "Hash value" = "مقدار هش";
 "HashValue" = "مقدار هش";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "موارد پین شده";
 "JumpListRecentGroupHeader" = "اخیر";
 "KB" = "کیلوبایت";
-"Keep MacFiles open" = "نگه داشتن MacFiles باز";
+"Keep Folders open" = "نگه داشتن Folders باز";
 "Keep both" = "هر دو را نگه دارید";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "حفظ هر دو نام های شماره گذاری شده ایجاد می شود. جایگزین نسخه های قبلی را به Trash منتقل می کند و از Undo پشتیبانی می کند.";
 "Keep running after closing windows" = "ادامه کار پس از بستن پنجره ها";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "چند انتخابی";
 "Music" = "موسیقی";
 "Mute" = "بی‌صدا";
-"My MacFiles theme" = "من MacFiles تم";
+"My Folders theme" = "من Folders تم";
 "My library" = "کتابخانه من";
 "My search" = "جستجو من";
 "Name" = "نام:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "بازکردن در پنجره جزئیات";
 "Open Files on Windows startup" = "بازکردن Files همراه با ویندوز";
 "Open Login Items settings" = "باز کردن تنظیمات Login Items";
-"Open MacFiles" = "باز MacFiles";
+"Open Folders" = "باز Folders";
 "Open Release Notes" = "باز کردن یادداشت‌های انتشار";
 "Open Storage Sense" = "باز کردن «ذخیره هوشمند»";
 "Open System Settings for iCloud" = "تنظیمات سیستم برای iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "جهت";
 "Original folder" = "پوشه اصلی";
 "Original location" = "محل اصلی";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "مکان های اصلی برای موارد حذف شده توسط MacFilesاز جمله در هر راه اندازی.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "مکان های اصلی برای موارد حذف شده توسط Foldersاز جمله در هر راه اندازی.";
 "Original name" = "نام اصلی";
 "Original path" = "مسیر اصلی";
 "Original path column" = "ستون مسیر اصلی";
@@ -2218,7 +2218,7 @@
 "Quick access" = "دسترسی سریع";
 "QuickAccess" = "دسترسی سریع";
 "Quit" = "Quit";
-"Quit MacFiles" = "خروج MacFiles";
+"Quit Folders" = "خروج Folders";
 "RAM Disk Drive" = "رم دیسک درایو";
 "Rate us" = "به ما رای دهید";
 "RateUs" = "به ما رای دهید";
@@ -2319,7 +2319,7 @@
 "Rename…" = "تغییر نام";
 "Renaming" = "بازسازی";
 "Renaming items" = "بازنویسی اشیاء";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "بازگرداندن یا حذف یک فایل به روز رسانی برچسب ذخیره شده یافت شده توسط Spotlightفایل های غیر فهرست شده یا غیر قابل دسترس ممکن است برچسب قدیمی را حفظ کنند. Finder استفاده از آن macOS پالت؛ رنگ های سفارشی و شناسه های پایدار حفظ می شود MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "بازگرداندن یا حذف یک فایل به روز رسانی برچسب ذخیره شده یافت شده توسط Spotlightفایل های غیر فهرست شده یا غیر قابل دسترس ممکن است برچسب قدیمی را حفظ کنند. Finder استفاده از آن macOS پالت؛ رنگ های سفارشی و شناسه های پایدار حفظ می شود Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "بازگرداندن یا حذف یک فایل به روز رسانی برچسب ذخیره شده یافت شده توسط Spotlightفایل های غیر فهرست شده یا غیر قابل دسترس می توانند برچسب قدیمی را حفظ کنند. macOS پالت";
 "Reopen closed tab" = "باز کردن مجددا بسته";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "بازنشانی به پیش‌فرض‌ها";
 "Resize columns to fit their content" = "تغییر اندازه ستون‌ها متناسب با محتوای آن‌ها";
 "Restart" = "Restart";
-"Restart MacFiles" = "بازگشت دوباره MacFiles";
+"Restart Folders" = "بازگشت دوباره Folders";
 "RestartNotificationText.Text" = "برای اعمال این تنظیمات، برنامه باید راه‌اندازی مجدد شود، آیا می خواهید برنامه را دوباره راه‌اندازی کنید؟";
 "Restore" = "بازیابی";
 "Restore All Items" = "بازیابی تمام آیتم ها";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "سرور یک نام فایل ناامن یا پشتیبانی نشده را بازگرداند.";
 "The server returned an unsupported directory listing. No transfer was started." = "سرور یک لیست دایرکتوری پشتیبانی نشده را بازگرداند.هیچ انتقال آغاز نشده است.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "این کوتاه مدت نشان می دهد %1$@فایل هدف خود را تغییر نمی دهد.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "صفحه نمایش اسلاید در حالی که تغییر کاغذ دیواری دسکتاپ MacFiles در حال اجرا است.در هنگام فعال شدن دوباره راه اندازی می شود. macOS صفحه نمایش قفل را به صورت جداگانه کنترل کنید.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "صفحه نمایش اسلاید در حالی که تغییر کاغذ دیواری دسکتاپ Folders در حال اجرا است.در هنگام فعال شدن دوباره راه اندازی می شود. macOS صفحه نمایش قفل را به صورت جداگانه کنترل کنید.";
 "The specified item name is invalid" = "نام آیتم وارد شده نادرست است";
 "The system script could not be compiled." = "اسکریپت سیستم را نمی توان جمع آوری کرد.";
 "The system script could not be created." = "اسکرپت سیستم ساخته نمی شد.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "از کپی یا استخراج برای انتقال محتوای آرشیو استفاده کنید.";
 "Use DPI settings of the main monitor" = "استفاده از تنظیمات DPI مانیتور اصلی";
 "Use Files as Open File Dialog" = "استفاده از Files برای Open File Dialog";
-"Use MacFiles" = "استفاده MacFiles";
-"Use MacFiles for folder URLs?" = "استفاده MacFiles برای فایل های URL؟";
-"Use MacFiles for folder URLs…" = "استفاده MacFiles برای فایل های URL...";
+"Use Folders" = "استفاده Folders";
+"Use Folders for folder URLs?" = "استفاده Folders برای فایل های URL؟";
+"Use Folders for folder URLs…" = "استفاده Folders برای فایل های URL...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "استفاده از تنظیمات سیستم";
 "UseSystemSetting" = "استفاده از تنظیمات سیستم";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "ارزش";
-"Verified host keys saved for MacFiles." = "کلیدهای میزبان تأیید شده برای MacFiles.";
+"Verified host keys saved for Folders." = "کلیدهای میزبان تأیید شده برای Folders.";
 "Version" = "نسخه";
 "Version:" = "نسخه:";
 "Vertical" = "Vertical";

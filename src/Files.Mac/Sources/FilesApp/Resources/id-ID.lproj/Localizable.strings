@@ -29,7 +29,7 @@
 "ACL updated." = "ACL diperbarui .";
 "AbortMergeAndSwitch" = "Batalkan penggabungan dan beralih ke {0}";
 "About" = "Tentang";
-"About MacFiles" = "Tentang MacFiles";
+"About Folders" = "Tentang Folders";
 "Accent color (hex)" = "Warna aksen (hex)";
 "Access" = "Akses";
 "Access Denied" = "Akses Ditolak";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Memberi izin kepada pemilik / kelompok ...";
 "Apply this action to all conflicting items" = "Terapkan aksi ini pada semua item yang berbenturan";
 "ApplyToAllConflictingItems" = "Terapkan aksi ini pada semua item yang berbenturan";
-"Approve MacFiles in Login Items in System Settings." = "Mengadopsi MacFiles dalam Login Items dalam Sistem Settings.";
+"Approve Folders in Login Items in System Settings." = "Mengadopsi Folders dalam Login Items dalam Sistem Settings.";
 "Archive" = "Arsip";
 "Archive attempts to write through a link or file: %1$@" = "Arsip mencoba menulis melalui link atau file: %1$@";
 "Archive contains an unsafe path: %1$@" = "Arsip ini berisi jalan yang tidak aman: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Wallpaper";
 "Background image and status" = "Gambar latar belakang dan status";
 "Background image opacity" = "Gambar latar belakang opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Mode latar belakang menjaga ikon bar menu tersedia sehingga Anda dapat membuka kembali MacFiles Atau berhenti dari itu.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Mode latar belakang menjaga ikon bar menu tersedia sehingga Anda dapat membuka kembali Folders Atau berhenti dari itu.";
 "Background preset" = "latar belakang preset";
 "BackgroundColor" = "Warna latar belakang";
 "BackgroundImage" = "Wallpaper";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Tidak bisa membuka file ini";
 "Couldn’t open this location" = "Tidak bisa membuka lokasi ini";
 "Couldn’t resolve alias" = "Tidak bisa menyelesaikan alias";
-"Couldn’t restart MacFiles" = "Tidak bisa memulai kembali MacFiles";
+"Couldn’t restart Folders" = "Tidak bisa memulai kembali Folders";
 "Create" = "Buat";
 "Create 7z archive" = "Buat arsip 7z";
 "Create Library" = "Buat Pustaka";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Buka pengaturan file di editor default Anda";
 "EditTags" = "Edit tag";
 "EditTagsGroupDescription" = "Tambahkan atau hapus tag file";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Perubahan kepemilikan memerlukan izin sistem yang ada; MacFiles Ia tidak menaikkan dirinya.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Perubahan kepemilikan memerlukan izin sistem yang ada; Folders Ia tidak menaikkan dirinya.";
 "Eject" = "Keluarkan";
 "EjectNotificationBody" = "Perangkat sekarang dapat dilepas dengan aman dari komputer.";
 "EjectNotificationErrorDialogBody" = "Perangkat ini sedang digunakan. Tutup semua program, jendela atau tab yang mungkin menggunakan perangkat, lalu coba lagi.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Kelompokkan dalam urutan menurun";
 "GroupItemsCount_Plural" = "{0} item";
 "GroupItemsCount_Singular" = "{0} item";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git Operasi dapat menggunakan token akses GitHub yang disimpan di macOS KeychainPilih repositori dan izin saat membuat token. Git Pengesahan tetap digunakan ketika tidak MacFiles Akun yang disimpan.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git Operasi dapat menggunakan token akses GitHub yang disimpan di macOS KeychainPilih repositori dan izin saat membuat token. Git Pengesahan tetap digunakan ketika tidak Folders Akun yang disimpan.";
 "Hard Link" = "Link yang keras";
 "Hash value" = "Nilai hash";
 "HashValue" = "Nilai hash";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Item yang disematkan";
 "JumpListRecentGroupHeader" = "Terbaru";
 "KB" = "KB";
-"Keep MacFiles open" = "Tetap MacFiles Buka";
+"Keep Folders open" = "Tetap Folders Buka";
 "Keep both" = "Tetaplah keduanya";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Tetap kedua nama yang dihitung. penggantian memindahkan versi terdahulu ke Trash dan mendukung Undo. folder digantikan secara keseluruhan.";
 "Keep running after closing windows" = "Berhenti berjalan setelah menutup jendela";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Pilih banyak";
 "Music" = "Musik";
 "Mute" = "Bisu";
-"My MacFiles theme" = "Saya MacFiles Tema";
+"My Folders theme" = "Saya Folders Tema";
 "My library" = "perpustakaan saya";
 "My search" = "pencarian saya";
 "Name" = "Nama:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Buka jendela properti melalui File Explorer";
 "Open Files on Windows startup" = "Buka Files saat Windows mulai";
 "Open Login Items settings" = "Open Login Items Pengaturan";
-"Open MacFiles" = "Buka MacFiles";
+"Open Folders" = "Buka Folders";
 "Open Release Notes" = "Buka Catatan Rilis";
 "Open Storage Sense" = "Buka Sensor Penyimpanan";
 "Open System Settings for iCloud" = "Setting Sistem Terbuka untuk iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientasi";
 "Original folder" = "Folder asli";
 "Original location" = "Lokasi asli";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Lokasi asli diingat untuk item yang dihapus oleh MacFilesTermasuk di seluruh peluncuran.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Lokasi asli diingat untuk item yang dihapus oleh FoldersTermasuk di seluruh peluncuran.";
 "Original name" = "Nama asli";
 "Original path" = "Jalur asli";
 "Original path column" = "Kolom jalur asli";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Akses cepat";
 "QuickAccess" = "Akses cepat";
 "Quit" = "Keluar";
-"Quit MacFiles" = "Keluar MacFiles";
+"Quit Folders" = "Keluar Folders";
 "RAM Disk Drive" = "RAM Disk Drive";
 "Rate us" = "Beri Nilai Kami";
 "RateUs" = "Beri Nilai Kami";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Ganti nama";
 "Renaming" = "Renovasi";
 "Renaming items" = "Renovasi Barang";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Renaming atau menghapus file update tag tersimpan yang ditemukan oleh SpotlightFile yang tidak terindeks atau tidak dapat diakses dapat menyimpan tag lama. Finder Menggunakan yang macOS palet; warna yang disesuaikan dan ID stabil disimpan oleh MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Renaming atau menghapus file update tag tersimpan yang ditemukan oleh SpotlightFile yang tidak terindeks atau tidak dapat diakses dapat menyimpan tag lama. Finder Menggunakan yang macOS palet; warna yang disesuaikan dan ID stabil disimpan oleh Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Renaming atau menghapus file update tag tersimpan yang ditemukan oleh Spotlight. file yang tidak terindeks atau tidak dapat diakses dapat mempertahankan tag lama. macOS dan palet.";
 "Reopen closed tab" = "Membuka kembali tab tertutup";
 "Reopen recently closed tab" = "Buka kembali halaman yang terakhir ditutup";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Setel ulang ke default";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Memulai Ulang";
-"Restart MacFiles" = "Memulai Ulang MacFiles";
+"Restart Folders" = "Memulai Ulang Folders";
 "RestartNotificationText.Text" = "Aplikasi perlu dimulai ulang untuk menerapkan pengaturan ini, apakah Anda ingin memulai ulang aplikasi?";
 "Restore" = "Pulihkan";
 "Restore All Items" = "Pulihkan Semua Item";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Server mengembalikan nama file yang tidak aman atau tidak didukung.";
 "The server returned an unsupported directory listing. No transfer was started." = "Server mengembalikan daftar direktori yang tidak didukung.Tidak ada transfer dimulai.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Pendekatan ini akan menunjukkan bahwa %1$@File target itu sendiri tidak diubah.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow mengubah wallpaper desktop saat MacFiles Luncurkan kembali setelah diaktifkan. macOS Mengontrol wallpaper layar kunci secara terpisah.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow mengubah wallpaper desktop saat Folders Luncurkan kembali setelah diaktifkan. macOS Mengontrol wallpaper layar kunci secara terpisah.";
 "The specified item name is invalid" = "Nama item yang ditentukan tidak valid";
 "The system script could not be compiled." = "Skrip sistem tidak dapat disusun.";
 "The system script could not be created." = "Skrip sistem tidak bisa dibuat.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Gunakan Kopi atau Ekstrak untuk memindahkan konten arsip.";
 "Use DPI settings of the main monitor" = "Gunakan pengaturan DPI untuk monitor utama";
 "Use Files as Open File Dialog" = "Gunakan Files sebagai Dialog Buka File";
-"Use MacFiles" = "Penggunaan MacFiles";
-"Use MacFiles for folder URLs?" = "Penggunaan MacFiles Untuk folder URL?";
-"Use MacFiles for folder URLs…" = "Penggunaan MacFiles Untuk folder URL...";
+"Use Folders" = "Penggunaan Folders";
+"Use Folders for folder URLs?" = "Penggunaan Folders Untuk folder URL?";
+"Use Folders for folder URLs…" = "Penggunaan Folders Untuk folder URL...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Gunakan pengaturan sistem";
 "UseSystemSetting" = "Gunakan pengaturan sistem";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Berlaku dari:";
 "ValidTo" = "Berlaku hingga:";
 "Value" = "Nilai";
-"Verified host keys saved for MacFiles." = "Kunci host yang disimpan untuk MacFiles.";
+"Verified host keys saved for Folders." = "Kunci host yang disimpan untuk Folders.";
 "Version" = "Versi";
 "Version:" = "Versi:";
 "Vertical" = "Vertikal";

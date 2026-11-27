@@ -412,6 +412,7 @@ src/Files.App/Assets/FilesOpenDialog/Files.App.Launcher.exe.sha256
 
 # Native macOS generated distribution and Finder metadata
 /MacFiles.app/
+/Folders.app/
 .DS_Store
 
 /src/Files.Mac/Tools/macfiles-icon-helper

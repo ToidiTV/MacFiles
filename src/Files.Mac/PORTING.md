@@ -96,7 +96,7 @@ Requires macOS 14 or later and Xcode/Swift 6 or later. The native Swift targets 
 cd "/Users/toidi/Documents/Unreal Projects/MacFiles/src/Files.Mac"
 python3 build.py --universal
 swift test
-open dist/MacFiles.app
+open ../../Folders.app
 ```
 
 `build.py --configuration debug --output /some/folder` builds an isolated preview. `--universal` includes Apple Silicon and Intel; without it the current CPU is targeted. The helper is compiled by build.py before packaging/testing. Builds are ad-hoc signed for local use. Developer ID signing/notarization and execution across older supported macOS releases still need validation.

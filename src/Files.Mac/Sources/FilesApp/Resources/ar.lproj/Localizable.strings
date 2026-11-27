@@ -29,7 +29,7 @@
 "ACL updated." = "ACL التحديث .";
 "AbortMergeAndSwitch" = "إلغاء الدمج والتبديل إلى '{0}'";
 "About" = "حول التطبيق";
-"About MacFiles" = "حول MacFiles";
+"About Folders" = "حول Folders";
 "Accent color (hex)" = "لون التمييز (ست عشري)";
 "Access" = "الوصول";
 "Access Denied" = "تم رفض الوصول";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "طلب المالك / المجموعة ...";
 "Apply this action to all conflicting items" = "تطبيق هذا الإجراء على جميع العناصر المتضاربة";
 "ApplyToAllConflictingItems" = "تطبيق هذا الإجراء على جميع العناصر المتضاربة";
-"Approve MacFiles in Login Items in System Settings." = "الموافقة MacFiles في عناصر تسجيل الدخول في إعدادات النظام.";
+"Approve Folders in Login Items in System Settings." = "الموافقة Folders في عناصر تسجيل الدخول في إعدادات النظام.";
 "Archive" = "أرشيف";
 "Archive attempts to write through a link or file: %1$@" = "يحاول الأرشيف كتابة من خلال رابط أو ملف: %1$@";
 "Archive contains an unsafe path: %1$@" = "يحتوي الملف على مسار غير آمن: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "صورة الخلفية";
 "Background image and status" = "صورة الخلفية وحالة";
 "Background image opacity" = "الخلفية الصورة الظاهرة";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "وضع الخلفية يبقى أيقونة شريط القائمة متاحة حتى تتمكن من إعادة فتح MacFiles أو توقف عن ذلك.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "وضع الخلفية يبقى أيقونة شريط القائمة متاحة حتى تتمكن من إعادة فتح Folders أو توقف عن ذلك.";
 "Background preset" = "الخلفية المسبقة";
 "BackgroundColor" = "لون الخلفية";
 "BackgroundImage" = "صورة الخلفية";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "لا أستطيع فتح هذا الملف";
 "Couldn’t open this location" = "لا يمكن فتح هذا الموقع";
 "Couldn’t resolve alias" = "لا أستطيع أن أتخلى عن ألياس";
-"Couldn’t restart MacFiles" = "لا يمكن إعادة تشغيل MacFiles";
+"Couldn’t restart Folders" = "لا يمكن إعادة تشغيل Folders";
 "Create" = "إنشاء";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "إنشاء مكتبة";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "فتح ملف الإعدادات في المحرر الافتراضي الخاص بك";
 "EditTags" = "تحرير العلامات";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "تعديلات تنطبق فقط على هذا العنصر.تغيير الملكية يتطلب إذن النظام الحالي؛ MacFiles لا يرفع نفسه.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "تعديلات تنطبق فقط على هذا العنصر.تغيير الملكية يتطلب إذن النظام الحالي؛ Folders لا يرفع نفسه.";
 "Eject" = "إخراج";
 "EjectNotificationBody" = "يمكن الآن إزالة الجهاز بأمان من الكمبيوتر";
 "EjectNotificationErrorDialogBody" = "هذا الجهاز قيد الاستخدام حاليا. أغلق أي برامج أو نوافذ أو علامات تبويب قد تستخدم الجهاز ، ثم حاول مرة أخرى";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "الجمع بترتيب تنازلي";
 "GroupItemsCount_Plural" = "{0} من العناصر";
 "GroupItemsCount_Singular" = "{0} عنصر";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git يمكن للعمليات استخدام علامة الوصول GitHub المخزنة في macOS Keychainاختيار المخزونات والترخيص عند إنشاء الرمز. Git يظل التحقق في الاستخدام عندما لا MacFiles الحساب تم حفظه.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git يمكن للعمليات استخدام علامة الوصول GitHub المخزنة في macOS Keychainاختيار المخزونات والترخيص عند إنشاء الرمز. Git يظل التحقق في الاستخدام عندما لا Folders الحساب تم حفظه.";
 "Hard Link" = "الرابط الصلب";
 "Hash value" = "قيمة التجزئة";
 "HashValue" = "قيمة التجزئة";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "عناصر مثبتة";
 "JumpListRecentGroupHeader" = "الأخيرة";
 "KB" = "كيلوبايت";
-"Keep MacFiles open" = "الحفاظ على MacFiles فتح";
+"Keep Folders open" = "الحفاظ على Folders فتح";
 "Keep both" = "الحفاظ على كلاهما";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "الحفاظ على كلاهما يخلق أسماء عديدة.بديل يذهب الإصدارات السابقة إلى Trash ويحافظ على Undo.";
 "Keep running after closing windows" = "استمر في العمل بعد إغلاق النوافذ";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "تحديد متعدد";
 "Music" = "موسيقى";
 "Mute" = "Mute";
-"My MacFiles theme" = "أنا MacFiles السمة";
+"My Folders theme" = "أنا Folders السمة";
 "My library" = "مكتبي";
 "My search" = "البحث الخاص بي";
 "Name" = "الاسم";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "فتح نافذة خصائص مُستكشف الملفات";
 "Open Files on Windows startup" = "فتح Files عند بدء تشغيل Windows";
 "Open Login Items settings" = "فتح إعدادات العناصر";
-"Open MacFiles" = "فتح MacFiles";
+"Open Folders" = "فتح Folders";
 "Open Release Notes" = "فتح ملاحظات الإصدار";
 "Open Storage Sense" = "افتح Storage Sense";
 "Open System Settings for iCloud" = "إعدادات النظام المفتوحة iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "الاتجاه";
 "Original folder" = "المجلد الأصلي";
 "Original location" = "الموقع الأصلي";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "يتم تذكير المواقع الأصلية للأشياء التي تم حذفها بواسطة MacFilesوبالإضافة إلى ذلك، في جميع أنحاء الإطلاق.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "يتم تذكير المواقع الأصلية للأشياء التي تم حذفها بواسطة Foldersوبالإضافة إلى ذلك، في جميع أنحاء الإطلاق.";
 "Original name" = "الاسم الأصلي";
 "Original path" = "المسار الأصلي";
 "Original path column" = "عمود المسار الأصلي";
@@ -2218,7 +2218,7 @@
 "Quick access" = "الوصول السريع";
 "QuickAccess" = "الوصول السريع";
 "Quit" = "الخروج";
-"Quit MacFiles" = "الخروج MacFiles";
+"Quit Folders" = "الخروج Folders";
 "RAM Disk Drive" = "قرص التخزين المؤقت (RAM Disk)";
 "Rate us" = "قيّمنا";
 "RateUs" = "قيّمنا";
@@ -2319,7 +2319,7 @@
 "Rename…" = "إعادة تسمية";
 "Renaming" = "إعادة الإعمار";
 "Renaming items" = "إعادة تدوير العناصر";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "إعادة تعيين أو حذف ملفات تحديثات العلامة التي تم حفظها Spotlightقد يحتفظ الملفات غير المنصوص عليها أو غير المتاحة بالعلامة القديمة. Finder يستخدمها macOS اللوحة؛ يتم الحفاظ على الألوان المخصصة والهوية المستقرة من خلال MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "إعادة تعيين أو حذف ملفات تحديثات العلامة التي تم حفظها Spotlightقد يحتفظ الملفات غير المنصوص عليها أو غير المتاحة بالعلامة القديمة. Finder يستخدمها macOS اللوحة؛ يتم الحفاظ على الألوان المخصصة والهوية المستقرة من خلال Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "إعادة تعيين أو حذف ملفات تحديثات العلامة التي تم حفظها Spotlight. غير مؤشر أو ملفات غير متوفرة قد تحتفظ بالعلامة القديمة. macOS الباليه";
 "Reopen closed tab" = "إعادة فتح علامة التبويب المغلقة";
 "Reopen recently closed tab" = "إعادة فتح التبويب المغلق حديثًا";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "إعادة التشغيل";
-"Restart MacFiles" = "إعادة التشغيل MacFiles";
+"Restart Folders" = "إعادة التشغيل Folders";
 "RestartNotificationText.Text" = "يحتاج التطبيق إلى إعادة التشغيل من أجل تطبيق إعداد اللغة ، هل ترغب في إعادة تشغيل التطبيق؟";
 "Restore" = "استعادة";
 "Restore All Items" = "استعادة كل العناصر";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "عاد الخادم اسم ملف غير آمن أو غير مدعوم.";
 "The server returned an unsupported directory listing. No transfer was started." = "عاد الخادم قائمة السجلات غير المدعومة.لم يبدأ أي نقل.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "وسوف يشير القصير إلى %1$@لا يتم تعديل الملف المستهدف نفسه.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "شاشة الشرائح تغير خلفية سطح المكتب بينما MacFiles إعادة تشغيلها، وإعادة تشغيلها عند تشغيلها. macOS التحكم في خلفية شاشة القفل بشكل منفصل.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "شاشة الشرائح تغير خلفية سطح المكتب بينما Folders إعادة تشغيلها، وإعادة تشغيلها عند تشغيلها. macOS التحكم في خلفية شاشة القفل بشكل منفصل.";
 "The specified item name is invalid" = "اسم العنصر المحدد غير صالح";
 "The system script could not be compiled." = "لا يمكن إعداد سيناريو النظام.";
 "The system script could not be created." = "لا يمكن إنشاء سيناريو النظام.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "استخدم نسخ أو استخراج لنقل محتوى الأرشيف.";
 "Use DPI settings of the main monitor" = "استخدام إعدادات DPI للشاشة الرئيسية";
 "Use Files as Open File Dialog" = "استخدم Files كمربع حوار لفتح الملفات";
-"Use MacFiles" = "استخدام MacFiles";
-"Use MacFiles for folder URLs?" = "استخدام MacFiles في مجلدات URL؟";
-"Use MacFiles for folder URLs…" = "استخدام MacFiles لفتح روابط المجلدات…";
+"Use Folders" = "استخدام Folders";
+"Use Folders for folder URLs?" = "استخدام Folders في مجلدات URL؟";
+"Use Folders for folder URLs…" = "استخدام Folders لفتح روابط المجلدات…";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "استخدم إعدادات النظام";
 "UseSystemSetting" = "استخدم إعدادات النظام";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "صالح من:";
 "ValidTo" = "صالح لـ:";
 "Value" = "القيمة";
-"Verified host keys saved for MacFiles." = "المفاتيح المضيفة التي تم التحقق منها MacFiles.";
+"Verified host keys saved for Folders." = "المفاتيح المضيفة التي تم التحقق منها Folders.";
 "Version" = "الإصدار";
 "Version:" = "الإصدار";
 "Vertical" = "عمودي";

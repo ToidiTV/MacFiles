@@ -29,7 +29,7 @@
 "ACL updated." = "ACL atjaunināts .";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "Par";
-"About MacFiles" = "Par MacFiles";
+"About Folders" = "Par Folders";
 "Accent color (hex)" = "Akcentu krāsa (hex)";
 "Access" = "Piekļuve";
 "Access Denied" = "Piekļuve liegta";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Pieteikties īpašniekam / grupai ...";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "apstiprināt MacFiles Login priekšmetus sistēmā iestatījumos.";
+"Approve Folders in Login Items in System Settings." = "apstiprināt Folders Login priekšmetus sistēmā iestatījumos.";
 "Archive" = "arhīvs";
 "Archive attempts to write through a link or file: %1$@" = "Arhīvs mēģina rakstīt, izmantojot saiti vai failu: %1$@";
 "Archive contains an unsafe path: %1$@" = "Arhitektūra satur neskaidru ceļu: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Fona attēls";
 "Background image and status" = "Fona attēls un statuss";
 "Background image opacity" = "Fotogrāfijas opacitāte";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Fona režīms saglabā izvēlnes bāzes ikonu pieejamu, lai jūs varētu atvērt MacFiles Vai arī pārtraukt.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Fona režīms saglabā izvēlnes bāzes ikonu pieejamu, lai jūs varētu atvērt Folders Vai arī pārtraukt.";
 "Background preset" = "Fona priekšstats";
 "BackgroundColor" = "Background color";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Es nevarēju atvērt šo failu";
 "Couldn’t open this location" = "Šo vietu nevarēja atvērt";
 "Couldn’t resolve alias" = "Es nevaru izlemt alīzu";
-"Couldn’t restart MacFiles" = "Nevarēja atgriezties MacFiles";
+"Couldn’t restart Folders" = "Nevarēja atgriezties Folders";
 "Create" = "Izveidot";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Izveidot bibliotēku";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "Rediģēt birkas";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Editācijas attiecas tikai uz šo punktu. īpašuma izmaiņas prasa esošu sistēmas atļauju; MacFiles Viņš pats sevi neuzliek.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Editācijas attiecas tikai uz šo punktu. īpašuma izmaiņas prasa esošu sistēmas atļauju; Folders Viņš pats sevi neuzliek.";
 "Eject" = "Izstumt";
 "EjectNotificationBody" = "Tagad ierīci var droši izņemt no datora.";
 "EjectNotificationErrorDialogBody" = "Ierīce pašlaik tiek lietota. Aizveriet visas lietotnes, logus vai cilnes, kas varētu lietot šo ierīci, un mēģiniet vēlreiz.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Grupēt dilstošā secībā";
 "GroupItemsCount_Plural" = "{0} vienumi";
 "GroupItemsCount_Singular" = "{0} vienums";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git operācijas var izmantot GitHub piekļuves token, kas glabāts jūsu macOS Keychain. Izvēlieties reģistra un atļaujas, izveidojot tokenu. Git Autentifikācija paliek lietojama, ja nav MacFiles Konta ir glabāta.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git operācijas var izmantot GitHub piekļuves token, kas glabāts jūsu macOS Keychain. Izvēlieties reģistra un atļaujas, izveidojot tokenu. Git Autentifikācija paliek lietojama, ja nav Folders Konta ir glabāta.";
 "Hard Link" = "Grūti saiti";
 "Hash value" = "Hash value";
 "HashValue" = "Hash value";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Pinned items";
 "JumpListRecentGroupHeader" = "Nesenie";
 "KB" = "KB";
-"Keep MacFiles open" = "saglabājiet MacFiles Atvērt";
+"Keep Folders open" = "saglabājiet Folders Atvērt";
 "Keep both" = "Saglabājiet abas";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Aizstājiet abas izveido numurētus vārdus. aizstāj pārvieto iepriekšējās versijas uz Trash un atbalsta Undo.";
 "Keep running after closing windows" = "Turpiniet strādāt pēc logu aizvēršanas";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "Mūzika";
 "Mute" = "Mute";
-"My MacFiles theme" = "Mūsu MacFiles Tēma";
+"My Folders theme" = "Mūsu Folders Tēma";
 "My library" = "Mūsu bibliotēka";
 "My search" = "Mūsu meklēšana";
 "Name" = "Nosaukums";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "Atvērt Login iestatījumus";
-"Open MacFiles" = "Atvērt MacFiles";
+"Open Folders" = "Atvērt Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Open Storage Sense";
 "Open System Settings for iCloud" = "Atvērtas sistēmas iestatījumi iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientācija";
 "Original folder" = "Original folder";
 "Original location" = "Sākotnējā atrašanās vieta";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Sākotnējās atrašanās vietas tiek atcerētas, ja ir dzēsti objekti MacFilesTurklāt visās startēs.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Sākotnējās atrašanās vietas tiek atcerētas, ja ir dzēsti objekti FoldersTurklāt visās startēs.";
 "Original name" = "Sākotnējais vārds";
 "Original path" = "Original path";
 "Original path column" = "Oriģinālā ceļa kolonna";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Atrā piekļūve";
 "QuickAccess" = "Atrā piekļūve";
 "Quit" = "Quit";
-"Quit MacFiles" = "Atkāpties MacFiles";
+"Quit Folders" = "Atkāpties Folders";
 "RAM Disk Drive" = "RAM diska diskdzinis";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Renāte...";
 "Renaming" = "Atjaunošana";
 "Renaming items" = "Atjaunināt priekšmetus";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Atjaunot vai dzēst saglabātās tags atjauninājumu failus, kas atrodami ar SpotlightNeindicēti vai nepieejami faili var saglabāt veco etiķeti. Finder Izmantojiet macOS paletes; pielāgotas krāsas un stabilas ID saglabājas ar MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Atjaunot vai dzēst saglabātās tags atjauninājumu failus, kas atrodami ar SpotlightNeindicēti vai nepieejami faili var saglabāt veco etiķeti. Finder Izmantojiet macOS paletes; pielāgotas krāsas un stabilas ID saglabājas ar Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Atjaunot vai dzēst saglabātās tags atjauninājumu failus, kas atrodami ar SpotlightUnindexed vai inaccessible faili var saglabāt veco etiķeti. macOS Palete ir.";
 "Reopen closed tab" = "Atkārtoti atvērts tabs";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "Atjaunošana MacFiles";
+"Restart Folders" = "Atjaunošana Folders";
 "RestartNotificationText.Text" = "Lietotni nepieciešams restartēt, lai pielietotu valodas iestatījumu. Vai vēlaties restartēt lietotni?";
 "Restore" = "Restore";
 "Restore All Items" = "Atjaunot Visus vienumus";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Serveris atgriezās nesaistošu vai nepieņemtu failu nosaukumu.";
 "The server returned an unsupported directory listing. No transfer was started." = "Serveris atgriezās nepieņemtā kataloga sarakstā.Nekas nodošanas nebija uzsākts.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Īsums norāda uz %1$@Pašu mērķa failu nav mainījusi.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow maina desktop tapetes, kamēr MacFiles darbojas. tā atkārtoti uzsāk darbību, kad tā ir aktivizēta. macOS kontrolē aizslēgšanas ekrāna tapetes atsevišķi.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow maina desktop tapetes, kamēr Folders darbojas. tā atkārtoti uzsāk darbību, kad tā ir aktivizēta. macOS kontrolē aizslēgšanas ekrāna tapetes atsevišķi.";
 "The specified item name is invalid" = "Norādītais nosaukums nav derīgs";
 "The system script could not be compiled." = "Sistēmas scenāriju nevarēja sagatavot.";
 "The system script could not be created." = "Sistēmas scenāriju nevarēja izveidot.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Izmantojiet kopiju vai ekstraktu, lai pārsūtītu arhīvu saturu.";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Lietot Files kā failu atvēršanas dialogu";
-"Use MacFiles" = "Lietošana MacFiles";
-"Use MacFiles for folder URLs?" = "Lietošana MacFiles Ar URL adresēm?";
-"Use MacFiles for folder URLs…" = "Lietošana MacFiles Izvēloties URL adreses...";
+"Use Folders" = "Lietošana Folders";
+"Use Folders for folder URLs?" = "Lietošana Folders Ar URL adresēm?";
+"Use Folders for folder URLs…" = "Lietošana Folders Izvēloties URL adreses...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Use system setting";
 "UseSystemSetting" = "Use system setting";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "vērtība";
-"Verified host keys saved for MacFiles." = "Pārbaudītās hosts atslēgas glabātas MacFiles.";
+"Verified host keys saved for Folders." = "Pārbaudītās hosts atslēgas glabātas Folders.";
 "Version" = "Versija";
 "Version:" = "Versija:";
 "Vertical" = "Vertical";

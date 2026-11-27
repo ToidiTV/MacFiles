@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Atnaujintas .";
 "AbortMergeAndSwitch" = "Nutraukti sujungimą ir perjungti į '{0}'";
 "About" = "Apie";
-"About MacFiles" = "Apie MacFiles";
+"About Folders" = "Apie Folders";
 "Accent color (hex)" = "Akcento spalva (hex)";
 "Access" = "Prieiga";
 "Access Denied" = "Prieiga uždrausta";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Paslaugų savininkas / grupė ...";
 "Apply this action to all conflicting items" = "Taikykite šį veiksmą visiems nesuderinamiems elementams";
 "ApplyToAllConflictingItems" = "Taikykite šį veiksmą visiems nesuderinamiems elementams";
-"Approve MacFiles in Login Items in System Settings." = "patvirtinti MacFiles Įveskite „Login“ elementus sistemos nustatymuose.";
+"Approve Folders in Login Items in System Settings." = "patvirtinti Folders Įveskite „Login“ elementus sistemos nustatymuose.";
 "Archive" = "Archyvai";
 "Archive attempts to write through a link or file: %1$@" = "Archyvai bando rašyti per nuorodą ar failą: %1$@";
 "Archive contains an unsafe path: %1$@" = "Archyvas apima nesaugią kelią: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Fono vaizdas";
 "Background image and status" = "Tapetų vaizdas ir statusas";
 "Background image opacity" = "Nuotraukos fone opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Pagrindinis režimas išlaiko meniu juostos ikoną, kad galėtumėte vėl atidaryti MacFiles Arba palikite jį.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Pagrindinis režimas išlaiko meniu juostos ikoną, kad galėtumėte vėl atidaryti Folders Arba palikite jį.";
 "Background preset" = "Išankstinis pranašumas";
 "BackgroundColor" = "Fono spalva";
 "BackgroundImage" = "Fono vaizdas";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Neįmanoma atidaryti šio failo";
 "Couldn’t open this location" = "Negalima atidaryti šios vietos";
 "Couldn’t resolve alias" = "Neįmanoma išspręsti Alias";
-"Couldn’t restart MacFiles" = "Negalėjo vėl pradėti MacFiles";
+"Couldn’t restart Folders" = "Negalėjo vėl pradėti Folders";
 "Create" = "Sukurti";
 "Create 7z archive" = "Sukurti 7z archyvą";
 "Create Library" = "Sukurti bibliotekÄ…";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Atidarykite nustatymų failą numatytojoje redagavimo priemonėje";
 "EditTags" = "Redaguoti žymas";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Edits taikomas tik šiam elementui. nuosavybės pokyčiai reikalauja esamos sistemos leidimo; MacFiles Jis nepakelia savęs.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Edits taikomas tik šiam elementui. nuosavybės pokyčiai reikalauja esamos sistemos leidimo; Folders Jis nepakelia savęs.";
 "Eject" = "IÅ¡stumti";
 "EjectNotificationBody" = "Dabar įrenginį galima saugiai išimti iš kompiuterio.";
 "EjectNotificationErrorDialogBody" = "Šis įrenginys šiuo metu naudojamas. Uždarykite visas programas, langus ar skirtukus, kurie gali naudoti įrenginį, tada bandykite dar kartą.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Grupuoti mažėjančia tvarka";
 "GroupItemsCount_Plural" = "{0} prekių";
 "GroupItemsCount_Singular" = "{0} prekė";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git operacijos gali naudoti „GitHub“ prieigos tokeną, saugomą jūsų macOS KeychainPasirinkite saugyklas ir leidimus, kai sukuriate tokeną. Git autentiškumas išlieka naudojamas, kai ne MacFiles sąskaita yra išsaugota.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git operacijos gali naudoti „GitHub“ prieigos tokeną, saugomą jūsų macOS KeychainPasirinkite saugyklas ir leidimus, kai sukuriate tokeną. Git autentiškumas išlieka naudojamas, kai ne Folders sąskaita yra išsaugota.";
 "Hard Link" = "Sunkus ryšys";
 "Hash value" = "Maišos vertė";
 "HashValue" = "Maišos vertė";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Prisegti elementai";
 "JumpListRecentGroupHeader" = "Neseniai";
 "KB" = "KB";
-"Keep MacFiles open" = "Laikykite MacFiles Atidaryti";
+"Keep Folders open" = "Laikykite Folders Atidaryti";
 "Keep both" = "Laikykitės abiejų";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Palaikykite abu sukuria numeruotus vardus. „Sustain“ perkelia ankstesnes versijas į „Trash“ ir palaiko „Undo“.";
 "Keep running after closing windows" = "Laikykitės po langų uždarymo";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Keli pasirinkimai";
 "Music" = "Muzika";
 "Mute" = "Nutildyti";
-"My MacFiles theme" = "Mano MacFiles Apipavidalinimas";
+"My Folders theme" = "Mano Folders Apipavidalinimas";
 "My library" = "Mano biblioteka";
 "My search" = "Mano paieškos";
 "Name" = "Vardas:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Atidarykite „File Explorer“ ypatybių langą";
 "Open Files on Windows startup" = "Atidarykite „Files“ paleidę „Windows“.";
 "Open Login Items settings" = "Atviros įėjimo elementų nustatymai";
-"Open MacFiles" = "Atidaryti MacFiles";
+"Open Folders" = "Atidaryti Folders";
 "Open Release Notes" = "Atidarykite laidos pastabas";
 "Open Storage Sense" = "Atidarykite „Storage Sense“.";
 "Open System Settings for iCloud" = "Atviros sistemos nustatymai iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientacija";
 "Original folder" = "Originalus aplankas";
 "Original location" = "Originali vieta";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Originalus vietovė prisimena elementus, kurie buvo pašalinti MacFilesTaip pat visose švenčių vietose.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Originalus vietovė prisimena elementus, kurie buvo pašalinti FoldersTaip pat visose švenčių vietose.";
 "Original name" = "Originalus pavadinimas";
 "Original path" = "Originalus kelias";
 "Original path column" = "Originalus kelio stulpelis";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Greita prieiga";
 "QuickAccess" = "Greita prieiga";
 "Quit" = "Išeik";
-"Quit MacFiles" = "Išeik MacFiles";
+"Quit Folders" = "Išeik Folders";
 "RAM Disk Drive" = "RAM disko įrenginys";
 "Rate us" = "Ä®vertinkite mus";
 "RateUs" = "Ä®vertinkite mus";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Pervardyti";
 "Renaming" = "renovacijos";
 "Renaming items" = "Renovacijos daiktai";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Atsinaujinti arba ištrinti išsaugotą žymės atnaujinimo failus, kuriuos randa SpotlightNeindeksuoti arba nepasiekiami failai gali išlaikyti seną žymę. Finder Naudokite šį macOS paletės; pritaikytos spalvos ir stabilūs ID saugomi MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Atsinaujinti arba ištrinti išsaugotą žymės atnaujinimo failus, kuriuos randa SpotlightNeindeksuoti arba nepasiekiami failai gali išlaikyti seną žymę. Finder Naudokite šį macOS paletės; pritaikytos spalvos ir stabilūs ID saugomi Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Atsinaujinti arba ištrinti išsaugotą žymės atnaujinimo failus, kuriuos randa SpotlightNeindeksuoti arba nepasiekiami failai gali išsaugoti seną žymę. macOS ir paletės.";
 "Reopen closed tab" = "Atnaujintas uždaras lapas";
 "Reopen recently closed tab" = "Iš naujo atidaryti neseniai uždarytą skirtuką";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Paleisti iš naujo";
-"Restart MacFiles" = "Paleisti iš naujo MacFiles";
+"Restart Folders" = "Paleisti iš naujo Folders";
 "RestartNotificationText.Text" = "Norint pritaikyti šiuos nustatymus, programą reikia paleisti iš naujo. Ar norėtumėte iš naujo paleisti programą?";
 "Restore" = "Atkurti";
 "Restore All Items" = "Atkurti visus elementus";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Serveris grąžino nesaugią arba nepalaikytą failų vardą.";
 "The server returned an unsupported directory listing. No transfer was started." = "Serveris grąžino nepalaikytą katalogų sąrašą.Nebuvo pradėtas perdavimas.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Trumpai bus nurodyta %1$@Pačios tikslinės failas nesikeičia.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow keičiasi darbalaukio tapetai, kai MacFiles pradeda veikti; paleidimas vėl pradedamas veikti, kai įjungtas. macOS atskirai kontroliuoja užrakto ekrano tapetą.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow keičiasi darbalaukio tapetai, kai Folders pradeda veikti; paleidimas vėl pradedamas veikti, kai įjungtas. macOS atskirai kontroliuoja užrakto ekrano tapetą.";
 "The specified item name is invalid" = "Nurodytas elemento pavadinimas neteisingas";
 "The system script could not be compiled." = "Sistemos scenarijus negalėjo būti sudarytas.";
 "The system script could not be created." = "Sistemos scenarijus negalėjo būti sukurtas.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Naudokite kopijuoti arba ekstraktą archyvų turiniui perkelti.";
 "Use DPI settings of the main monitor" = "Naudokite pagrindinio monitoriaus DPI nustatymus";
 "Use Files as Open File Dialog" = "Naudokite failus kaip atidaryto failo dialogo langą";
-"Use MacFiles" = "Naudojimas MacFiles";
-"Use MacFiles for folder URLs?" = "Naudojimas MacFiles Už URL sąrašą?";
-"Use MacFiles for folder URLs…" = "Naudojimas MacFiles Už URL adresus...";
+"Use Folders" = "Naudojimas Folders";
+"Use Folders for folder URLs?" = "Naudojimas Folders Už URL sąrašą?";
+"Use Folders for folder URLs…" = "Naudojimas Folders Už URL adresus...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Naudoti sistemos nustatymÄ…";
 "UseSystemSetting" = "Naudoti sistemos nustatymÄ…";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Galioja nuo:";
 "ValidTo" = "Galioja:";
 "Value" = "vertė";
-"Verified host keys saved for MacFiles." = "Įvertinti priimančiųjų raktai išsaugoti MacFiles.";
+"Verified host keys saved for Folders." = "Įvertinti priimančiųjų raktai išsaugoti Folders.";
 "Version" = "Versija";
 "Version:" = "Versija:";
 "Vertical" = "Vertikalus";

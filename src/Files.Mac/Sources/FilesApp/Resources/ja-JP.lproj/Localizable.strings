@@ -29,7 +29,7 @@
 "ACL updated." = "ACL 更新。";
 "AbortMergeAndSwitch" = "統合を中止し、「{0}」に切り替え";
 "About" = "Files について";
-"About MacFiles" = "Files について MacFiles";
+"About Folders" = "Files について Folders";
 "Accent color (hex)" = "エクセント色(hex)";
 "Access" = "アクセス";
 "Access Denied" = "アクセスが拒否されました";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "オーナー/グループの応募...";
 "Apply this action to all conflicting items" = "すべての競合する項目にこれを実行する";
 "ApplyToAllConflictingItems" = "すべての競合する項目にこれを実行する";
-"Approve MacFiles in Login Items in System Settings." = "承認 MacFiles システム設定におけるログイン項目。";
+"Approve Folders in Login Items in System Settings." = "承認 Folders システム設定におけるログイン項目。";
 "Archive" = "アーカイブ";
 "Archive attempts to write through a link or file: %1$@" = "Archive はリンクまたはファイルを通じて書くことを試みます: %1$@";
 "Archive contains an unsafe path: %1$@" = "アーカイブには、不安全な道が含まれています。 %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "背景画像";
 "Background image and status" = "背景イメージと状態";
 "Background image opacity" = "背景画像不透明性";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "背景モードでは、メニューバーアイコンが利用可能なので、再開できます。 MacFiles あるいはそれをやめる。";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "背景モードでは、メニューバーアイコンが利用可能なので、再開できます。 Folders あるいはそれをやめる。";
 "Background preset" = "背景プレセット";
 "BackgroundColor" = "背景の色";
 "BackgroundImage" = "背景画像";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "このファイルを開くことはできませんでした。";
 "Couldn’t open this location" = "この場所を開くことはできませんでした。";
 "Couldn’t resolve alias" = "リズムを解決できない。";
-"Couldn’t restart MacFiles" = "再起動できない MacFiles";
+"Couldn’t restart Folders" = "再起動できない Folders";
 "Create" = "作成";
 "Create 7z archive" = "7z アーカイブを作成";
 "Create Library" = "ライブラリを作成";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "既定のエディターで設定ファイルを開く";
 "EditTags" = "タグを編集";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "編集はこの項目にのみ適用されます 所有権の変更には既存のシステム許可が必要です。 MacFiles 自分を高めるわけではない。";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "編集はこの項目にのみ適用されます 所有権の変更には既存のシステム許可が必要です。 Folders 自分を高めるわけではない。";
 "Eject" = "取り出し";
 "EjectNotificationBody" = "デバイスはコンピューターから安全に取り外すことができます。";
 "EjectNotificationErrorDialogBody" = "このデバイスは現在使用中です。デバイスを使用している可能性のあるすべてのプログラム、ウィンドウやタブを閉じてから再度試してください。";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "降順でグループを表示する";
 "GroupItemsCount_Plural" = "{0} 個の項目";
 "GroupItemsCount_Singular" = "{0} 個の項目";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git 操作は、GitHub アクセス トークンを使用することができます。 macOS Keychain. トークを作成する際にリポジトリと許可を選択します。 Git 認証は使用されていない場合に使用されます。 MacFiles アカウントが保存されています。";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git 操作は、GitHub アクセス トークンを使用することができます。 macOS Keychain. トークを作成する際にリポジトリと許可を選択します。 Git 認証は使用されていない場合に使用されます。 Folders アカウントが保存されています。";
 "Hard Link" = "ハードリンク";
 "Hash value" = "ハッシュ値";
 "HashValue" = "ハッシュ値";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "ピン留めされた項目";
 "JumpListRecentGroupHeader" = "最近使ったもの";
 "KB" = "KB";
-"Keep MacFiles open" = "続ける MacFiles 開く";
+"Keep Folders open" = "続ける Folders 開く";
 "Keep both" = "両方保管";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "両方とも数値化された名前を作成します. Replace は以前のバージョンを Trash に移動し、 Undo をサポートします. フォルダーは全体として置き換えられます。";
 "Keep running after closing windows" = "窓を閉じた後に走り続ける。";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "複数選択";
 "Music" = "ミュージック";
 "Mute" = "ミュート";
-"My MacFiles theme" = "私の MacFiles テーマ";
+"My Folders theme" = "私の Folders テーマ";
 "My library" = "私の図書館";
 "My search" = "私の検索";
 "Name" = "名前:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "エクスプローラーのプロパティ ウィンドウを開く";
 "Open Files on Windows startup" = "Windows 起動時に Files を開く";
 "Open Login Items settings" = "オープンログインアイテム設定";
-"Open MacFiles" = "開く MacFiles";
+"Open Folders" = "開く Folders";
 "Open Release Notes" = "更新履歴を開く";
 "Open Storage Sense" = "ストレージ センサーを開く";
 "Open System Settings for iCloud" = "オープンシステム設定 iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "方向";
 "Original folder" = "元のフォルダー";
 "Original location" = "オリジナル位置";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "オリジナルの場所は、削除されたアイテムのために記憶されます。 MacFilesたとえば、各スタート。";
+"Original locations are remembered for items deleted by Folders, including across launches." = "オリジナルの場所は、削除されたアイテムのために記憶されます。 Foldersたとえば、各スタート。";
 "Original name" = "オリジナル名";
 "Original path" = "元のパス";
 "Original path column" = "元のパス";
@@ -2218,7 +2218,7 @@
 "Quick access" = "クイック アクセス";
 "QuickAccess" = "クイック アクセス";
 "Quit" = "終了";
-"Quit MacFiles" = "終了 MacFiles";
+"Quit Folders" = "終了 Folders";
 "RAM Disk Drive" = "RAM ディスク ドライブ";
 "Rate us" = "評価する";
 "RateUs" = "評価する";
@@ -2319,7 +2319,7 @@
 "Rename…" = "名前を変更";
 "Renaming" = "再生";
 "Renaming items" = "アイテムの改装";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "保存されたタグアップデートファイルのリニューアルまたは削除 Spotlight未インデックスまたはアクセスできないファイルは、古いタグを保存することができます。 Finder 利用する → macOS パレット; カスタマイズされた色と安定したIDが保存されます。 MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "保存されたタグアップデートファイルのリニューアルまたは削除 Spotlight未インデックスまたはアクセスできないファイルは、古いタグを保存することができます。 Finder 利用する → macOS パレット; カスタマイズされた色と安定したIDが保存されます。 Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "保存されたタグアップデートファイルのリニューアルまたは削除 Spotlight未インデックスまたはアクセスできないファイルは、古いタグを保存することができます。 macOS パレット";
 "Reopen closed tab" = "閉じたタブを再開";
 "Reopen recently closed tab" = "最近閉じたタブを再度開く";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "初期設定に戻す";
 "Resize columns to fit their content" = "コンテンツに合わせて列のサイズを変更する";
 "Restart" = "再起動";
-"Restart MacFiles" = "再起動 MacFiles";
+"Restart Folders" = "再起動 Folders";
 "RestartNotificationText.Text" = "言語設定を適用するには、アプリケーションを再起動する必要があります。アプリを再起動しますか?";
 "Restore" = "復元";
 "Restore All Items" = "すべての項目を復元";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "サーバーは不安全またはサポートされていないファイル名を返します。";
 "The server returned an unsupported directory listing. No transfer was started." = "サーバーはサポートされていないディレクトリリストを返しました. 転送が開始されていません。";
 "The shortcut will point to %1$@. The target file itself is not modified." = "短縮は指摘する %1$@ターゲットファイル自体は変更されていません。";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "スライドショーはデスクトップの壁紙を変更する MacFiles 再起動が始まると、再起動が始まります。 macOS ロックスクリーン壁紙を別々にコントロールします。";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "スライドショーはデスクトップの壁紙を変更する Folders 再起動が始まると、再起動が始まります。 macOS ロックスクリーン壁紙を別々にコントロールします。";
 "The specified item name is invalid" = "指定された項目名は無効です";
 "The system script could not be compiled." = "システムスクリプトは作成できませんでした。";
 "The system script could not be created." = "システムスクリプトは作成できませんでした。";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "コピーまたは抽出を使用してアーカイブコンテンツを転送します。";
 "Use DPI settings of the main monitor" = "メイン ディスプレイに設定されている DPI を使用する";
 "Use Files as Open File Dialog" = "ファイルを開くダイアログで Files を使用";
-"Use MacFiles" = "利用 MacFiles";
-"Use MacFiles for folder URLs?" = "利用 MacFiles フォルダー URL について?";
-"Use MacFiles for folder URLs…" = "利用 MacFiles フォルダー URL を...";
+"Use Folders" = "利用 Folders";
+"Use Folders for folder URLs?" = "利用 Folders フォルダー URL について?";
+"Use Folders for folder URLs…" = "利用 Folders フォルダー URL を...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "システム設定を使用";
 "UseSystemSetting" = "システム設定を使用";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "有効期間の開始：";
 "ValidTo" = "有効期間の終了：";
 "Value" = "価値";
-"Verified host keys saved for MacFiles." = "確認されたホストキーが保存されました MacFiles.";
+"Verified host keys saved for Folders." = "確認されたホストキーが保存されました Folders.";
 "Version" = "バージョン";
 "Version:" = "バージョン:";
 "Vertical" = "縦";

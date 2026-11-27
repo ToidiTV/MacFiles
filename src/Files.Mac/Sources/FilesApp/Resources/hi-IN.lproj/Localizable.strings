@@ -29,7 +29,7 @@
 "ACL updated." = "ACL अद्यतन किया गया।";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "बारे में";
-"About MacFiles" = "बारे में MacFiles";
+"About Folders" = "बारे में Folders";
 "Accent color (hex)" = "एक्सरसाइज का रंग (एक्स)";
 "Access" = "पहुँच";
 "Access Denied" = "प्रवेश निषेध";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "प्रबंधक / समूह के लिए आवेदन करें ...";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "अनुमोदित MacFiles लॉगिन सेटिंग्स में लॉगिन आइटम।";
+"Approve Folders in Login Items in System Settings." = "अनुमोदित Folders लॉगिन सेटिंग्स में लॉगिन आइटम।";
 "Archive" = "Archive के बारे में";
 "Archive attempts to write through a link or file: %1$@" = "फ़ाइल एक लिंक या फ़ाइल के माध्यम से लिखने की कोशिश करता है: %1$@";
 "Archive contains an unsafe path: %1$@" = "अखबार में एक असुरक्षित मार्ग शामिल है: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "पृष्ठभूमि छवि";
 "Background image and status" = "पृष्ठभूमि छवि और स्थिति";
 "Background image opacity" = "पृष्ठभूमि छवि अवांछितता";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "पृष्ठभूमि मोड मेनू बार आइकन उपलब्ध रखता है ताकि आप फिर से खोल सकें MacFiles या इसे छोड़ दें।";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "पृष्ठभूमि मोड मेनू बार आइकन उपलब्ध रखता है ताकि आप फिर से खोल सकें Folders या इसे छोड़ दें।";
 "Background preset" = "पृष्ठभूमि प्रीसेट";
 "BackgroundColor" = "Background color";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "इस फ़ाइल को नहीं खोला जा सकता";
 "Couldn’t open this location" = "इस स्थान को नहीं खोल सकते थे।";
 "Couldn’t resolve alias" = "एलियंस को हल नहीं किया जा सकता";
-"Couldn’t restart MacFiles" = "फिर से शुरू नहीं किया जा सकता MacFiles";
+"Couldn’t restart Folders" = "फिर से शुरू नहीं किया जा सकता Folders";
 "Create" = "बनाएँ";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Create Library";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "टैग्स संपादित करें";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "संपादन केवल इस आइटम के लिए लागू होते हैं. स्वामित्व परिवर्तन मौजूदा सिस्टम अनुमति की आवश्यकता होती है; MacFiles वह खुद को ऊपर नहीं उठाता।";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "संपादन केवल इस आइटम के लिए लागू होते हैं. स्वामित्व परिवर्तन मौजूदा सिस्टम अनुमति की आवश्यकता होती है; Folders वह खुद को ऊपर नहीं उठाता।";
 "Eject" = "बाहर निकालें";
 "EjectNotificationBody" = "The device can now be safely removed from the computer.";
 "EjectNotificationErrorDialogBody" = "This device is currently in use. Close any programs, windows or tabs that might be using the device, and then try again.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Group in descending order";
 "GroupItemsCount_Plural" = "{0} आइटम";
 "GroupItemsCount_Singular" = "{0} आइटम";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS के लिए Git ऑपरेशन एक GitHub एक्सेस टोकन का उपयोग कर सकते हैं आपके में संग्रहीत macOS Keychain. संग्रहालयों और अनुमतियों का चयन करें जब टोकन बनाया जाता है. मौजूद Git प्रमाणीकरण का उपयोग तब किया जाता है जब नहीं MacFiles खाते बचाए गए हैं।";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS के लिए Git ऑपरेशन एक GitHub एक्सेस टोकन का उपयोग कर सकते हैं आपके में संग्रहीत macOS Keychain. संग्रहालयों और अनुमतियों का चयन करें जब टोकन बनाया जाता है. मौजूद Git प्रमाणीकरण का उपयोग तब किया जाता है जब नहीं Folders खाते बचाए गए हैं।";
 "Hard Link" = "कठिन लिंक";
 "Hash value" = "Hash value";
 "HashValue" = "Hash value";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Pinned items";
 "JumpListRecentGroupHeader" = "हाल में";
 "KB" = "केबी";
-"Keep MacFiles open" = "रखें MacFiles खोलें";
+"Keep Folders open" = "रखें Folders खोलें";
 "Keep both" = "दोनों को रखें";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "दोनों बनाए रखें संख्यात्मक नाम बनाते हैं. प्रतिस्थापन पिछले संस्करणों को ट्रैश में स्थानांतरित करता है और Undo का समर्थन करता है. फ़ोल्डर पूरी तरह से प्रतिस्थापित किए जाते हैं.";
 "Keep running after closing windows" = "खिड़कियों को बंद करने के बाद जारी रखें";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "संगीत";
 "Mute" = "Mute";
-"My MacFiles theme" = "मेरे MacFiles थीम";
+"My Folders theme" = "मेरे Folders थीम";
 "My library" = "मेरी पुस्तकालय";
 "My search" = "मेरी खोज";
 "Name" = "नाम";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "Open Login Items सेटिंग्स";
-"Open MacFiles" = "खोलें MacFiles";
+"Open Folders" = "खोलें Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Open Storage Sense";
 "Open System Settings for iCloud" = "Open System Settings के लिए iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "ओरिएंटेशन";
 "Original folder" = "Original folder";
 "Original location" = "मूल स्थान";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "मूल स्थानों को हटाए गए वस्तुओं के लिए याद किया जाता है MacFilesइसके साथ ही लॉन्च के दौरान भी।";
+"Original locations are remembered for items deleted by Folders, including across launches." = "मूल स्थानों को हटाए गए वस्तुओं के लिए याद किया जाता है Foldersइसके साथ ही लॉन्च के दौरान भी।";
 "Original name" = "मूल नाम";
 "Original path" = "Original path";
 "Original path column" = "Original path column";
@@ -2218,7 +2218,7 @@
 "Quick access" = "त्वरित पहुंच";
 "QuickAccess" = "Quick access";
 "Quit" = "Quit";
-"Quit MacFiles" = "छोड़ें MacFiles";
+"Quit Folders" = "छोड़ें Folders";
 "RAM Disk Drive" = "RAM Disk Drive";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "नाम...";
 "Renaming" = "पुन:";
 "Renaming items" = "रीनामेंट वस्तुओं";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "एक सहेजे गए टैग अद्यतन फ़ाइलों को पुनर्स्थापित या हटाना Spotlightअनैंडेड या अप्रत्याशित फ़ाइलें पुराने टैग को बनाए रख सकती हैं। Finder का उपयोग करें macOS पैलेट; अनुकूलित रंग और स्थिर आईडी बनाए रखा जाता है MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "एक सहेजे गए टैग अद्यतन फ़ाइलों को पुनर्स्थापित या हटाना Spotlightअनैंडेड या अप्रत्याशित फ़ाइलें पुराने टैग को बनाए रख सकती हैं। Finder का उपयोग करें macOS पैलेट; अनुकूलित रंग और स्थिर आईडी बनाए रखा जाता है Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "एक सहेजे गए टैग अद्यतन फ़ाइलों को पुनर्स्थापित या हटाना Spotlight. Unindexed या inaccessible फ़ाइलें पुराने टैग को बनाए रख सकते हैं. टैग रंग का उपयोग करें macOS पैलेट है।";
 "Reopen closed tab" = "फिर से बंद टैब";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "फिर से शुरू करें MacFiles";
+"Restart Folders" = "फिर से शुरू करें Folders";
 "RestartNotificationText.Text" = "इन सेटिंग्स को लागू करने के लिए एप्लिकेशन को पुनरारंभ करने की आवश्यकता है, क्या आप ऐप को पुनरारंभ करना चाहेंगे?";
 "Restore" = "Restore";
 "Restore All Items" = "Restore All Items";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "सर्वर ने एक असुरक्षित या असहाय फ़ाइल नाम वापस कर दिया।";
 "The server returned an unsupported directory listing. No transfer was started." = "सर्वर ने एक अपरिवर्तित निर्देशिका सूची वापस कर दी. कोई स्थानांतरण शुरू नहीं हुआ.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "छोटे-छोटे संकेतों को दिखाएंगे %1$@लक्ष्य फ़ाइल स्वयं को संशोधित नहीं किया गया है।";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "स्लाइड शो डेस्कटॉप वॉलपेपर बदलते समय MacFiles यह फिर से शुरू होता है जब सक्षम हो जाता है। macOS अलग-अलग लॉक स्क्रीन वॉलपेपर को नियंत्रित करता है।";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "स्लाइड शो डेस्कटॉप वॉलपेपर बदलते समय Folders यह फिर से शुरू होता है जब सक्षम हो जाता है। macOS अलग-अलग लॉक स्क्रीन वॉलपेपर को नियंत्रित करता है।";
 "The specified item name is invalid" = "The specified item name is invalid";
 "The system script could not be compiled." = "सिस्टम स्क्रिप्ट को संकलित नहीं किया जा सकता था।";
 "The system script could not be created." = "सिस्टम स्क्रिप्ट नहीं बनाया जा सकता था।";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "संग्रह सामग्री को स्थानांतरित करने के लिए कॉपी या निकालने का उपयोग करें।";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Use Files as Open File Dialog";
-"Use MacFiles" = "उपयोग करें MacFiles";
-"Use MacFiles for folder URLs?" = "उपयोग करें MacFiles फ़ोल्डर URL के लिए?";
-"Use MacFiles for folder URLs…" = "उपयोग करें MacFiles फ़ोल्डर URL के लिए...";
+"Use Folders" = "उपयोग करें Folders";
+"Use Folders for folder URLs?" = "उपयोग करें Folders फ़ोल्डर URL के लिए?";
+"Use Folders for folder URLs…" = "उपयोग करें Folders फ़ोल्डर URL के लिए...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Use system setting";
 "UseSystemSetting" = "Use system setting";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "मूल्य";
-"Verified host keys saved for MacFiles." = "पुष्टिकरण होस्ट कुंजी बचाए गए हैं MacFiles.";
+"Verified host keys saved for Folders." = "पुष्टिकरण होस्ट कुंजी बचाए गए हैं Folders.";
 "Version" = "संस्करण";
 "Version:" = "संस्करण";
 "Vertical" = "Vertical";

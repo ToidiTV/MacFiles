@@ -29,7 +29,7 @@
 "ACL updated." = "ACL புதுப்பிக்கப்பட்டது";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "பற்றி";
-"About MacFiles" = "பற்றி MacFiles";
+"About Folders" = "பற்றி Folders";
 "Accent color (hex)" = "குளிர்பானம் குளிர்பானம் (hex)";
 "Access" = "Access";
 "Access Denied" = "Access Denied";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "உரிமையாளர் / குழு";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "ஒப்பந்தம் MacFiles Login Items in System Settings என்பதன் சுருக்கம்.";
+"Approve Folders in Login Items in System Settings." = "ஒப்பந்தம் Folders Login Items in System Settings என்பதன் சுருக்கம்.";
 "Archive" = "Archive பற்றிய தகவல்கள்";
 "Archive attempts to write through a link or file: %1$@" = "Archive attempts to write through a link or file: ஒரு இணைப்பு அல்லது கோப்பு மூலம் எழுத முயற்சிகள்: %1$@";
 "Archive contains an unsafe path: %1$@" = "பாதுகாப்பான வழிமுறைகள் உள்ளன: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "பின்னணி image";
 "Background image and status" = "முகப்பு குறிச்சொற்கள் Image and status";
 "Background image opacity" = "முகப்பு Image Opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Background mode keeps the menu bar icon available so you can reopen MacFiles அல்லது அதை நிறுத்த";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Background mode keeps the menu bar icon available so you can reopen Folders அல்லது அதை நிறுத்த";
 "Background preset" = "முன்பதிவு background";
 "BackgroundColor" = "Background color";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "இந்த கோப்பை திறக்க முடியாது";
 "Couldn’t open this location" = "இந்த இடத்தை திறக்க முடியாது";
 "Couldn’t resolve alias" = "அலெக்சாண்டர் தீர்க்க முடியாது";
-"Couldn’t restart MacFiles" = "மீண்டும் தொடங்க முடியாது MacFiles";
+"Couldn’t restart Folders" = "மீண்டும் தொடங்க முடியாது Folders";
 "Create" = "உருவாக்கு";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Create Library";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "குறிங்கள திருத்து";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "மாற்றங்கள் உரிமை மாற்றங்கள் நிலையான அமைப்பு அனுமதி தேவை; MacFiles தன்னை உயர்த்தவில்லை.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "மாற்றங்கள் உரிமை மாற்றங்கள் நிலையான அமைப்பு அனுமதி தேவை; Folders தன்னை உயர்த்தவில்லை.";
 "Eject" = "வெளியேற்ற";
 "EjectNotificationBody" = "The device can now be safely removed from the computer.";
 "EjectNotificationErrorDialogBody" = "This device is currently in use. Close any programs, windows or tabs that might be using the device, and then try again.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "இறங்குவரிசை'ல குழுப்படுத்து";
 "GroupItemsCount_Plural" = "{0} items";
 "GroupItemsCount_Singular" = "{0} item";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git செயல்பாடுகள் உங்கள் உள்ளே சேமிக்கப்பட்ட ஒரு GitHub அணுகல் டிக்கெட் பயன்படுத்த முடியும் macOS Keychain.Choose the repositories and permissions when creating the token.தொடர்ந்து படிக்கவும் Git * விடைத்தாளில் தேர்வு எண், பெயர் அல்லது வேறு குறியீடு எழுதக் கூடாது. MacFiles கணக்கு காப்பாற்றப்பட்டது";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git செயல்பாடுகள் உங்கள் உள்ளே சேமிக்கப்பட்ட ஒரு GitHub அணுகல் டிக்கெட் பயன்படுத்த முடியும் macOS Keychain.Choose the repositories and permissions when creating the token.தொடர்ந்து படிக்கவும் Git * விடைத்தாளில் தேர்வு எண், பெயர் அல்லது வேறு குறியீடு எழுதக் கூடாது. Folders கணக்கு காப்பாற்றப்பட்டது";
 "Hard Link" = "கடினமான இணைப்பு";
 "Hash value" = "ஹேஷ் மதிப்பு";
 "HashValue" = "ஹேஷ் மதிப்பு";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "பொருத்தப்பட்ட பொருளுங்க";
 "JumpListRecentGroupHeader" = "Recent";
 "KB" = "KB";
-"Keep MacFiles open" = "காத்திருங்கள் MacFiles தெற";
+"Keep Folders open" = "காத்திருங்கள் Folders தெற";
 "Keep both" = "இரண்டையும் வைத்து";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "இரண்டு பெயர்களை உருவாக்குகிறது. replacement moves previous versions to Trash and supports Undo.";
 "Keep running after closing windows" = "விண்டோஸ் மூடப்பட்ட பிறகு தொடங்கவும்";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "இசய்";
 "Mute" = "Mute";
-"My MacFiles theme" = "என் MacFiles தீம்";
+"My Folders theme" = "என் Folders தீம்";
 "My library" = "என் Library";
 "My search" = "என் தேடல்";
 "Name" = "பேரு:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "கோப்பு-உலவி பண்புகள் ஃவிண்டோ திற";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "Open Login பொருட்கள் அமைப்புகள்";
-"Open MacFiles" = "தெற MacFiles";
+"Open Folders" = "தெற Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Open Storage Sense";
 "Open System Settings for iCloud" = "திறந்த அமைப்பு அமைப்புகள் iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientation";
 "Original folder" = "Original folder";
 "Original location" = "முதன்மை Location";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "முதன்மை கட்டுரைகள்: மானுடத்துக்கு எதிரான குற்றங்கள்மற்றும் அனைத்துலக குற்றவியல் நீதிமன்றம் MacFilesமேலும், தொடங்கல் முழுவதும்";
+"Original locations are remembered for items deleted by Folders, including across launches." = "முதன்மை கட்டுரைகள்: மானுடத்துக்கு எதிரான குற்றங்கள்மற்றும் அனைத்துலக குற்றவியல் நீதிமன்றம் Foldersமேலும், தொடங்கல் முழுவதும்";
 "Original name" = "முதன்மை பெயர்";
 "Original path" = "Original path";
 "Original path column" = "Original path column";
@@ -2218,7 +2218,7 @@
 "Quick access" = "விரைவான அணுகல்";
 "QuickAccess" = "Quick access";
 "Quit" = "Quit";
-"Quit MacFiles" = "வெளியே MacFiles";
+"Quit Folders" = "வெளியே Folders";
 "RAM Disk Drive" = "RAM Disk Drive";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "பெயர்...";
 "Renaming" = "மாற்றம்";
 "Renaming items" = "மாற்ற பொருட்கள்";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Renaming or deleting a saved tag updates files found by ஒரு சேமிக்கப்பட்ட குறிப்பு புதுப்பிக்கப்பட்ட கோப்புகள் SpotlightUnindexed or inaccessible files may retain the old tag.தொடர்ந்து படிக்கவும் Finder பயன்படுத்தி macOS palette; custom colors and stable IDs are retained by MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Renaming or deleting a saved tag updates files found by ஒரு சேமிக்கப்பட்ட குறிப்பு புதுப்பிக்கப்பட்ட கோப்புகள் SpotlightUnindexed or inaccessible files may retain the old tag.தொடர்ந்து படிக்கவும் Finder பயன்படுத்தி macOS palette; custom colors and stable IDs are retained by Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Renaming or deleting a saved tag updates files found by ஒரு சேமிக்கப்பட்ட குறிப்பு புதுப்பிக்கப்பட்ட கோப்புகள் SpotlightUnindexed or inaccessible files may retain the old tag. அட்டவணை வண்ணங்கள் பயன்படுத்தி பழைய குறிப்பு வைத்திருக்கலாம் macOS பால்";
 "Reopen closed tab" = "மீண்டும் திறக்கப்பட்டது tab";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "மீண்டும் தொடங்க MacFiles";
+"Restart Folders" = "மீண்டும் தொடங்க Folders";
 "RestartNotificationText.Text" = "The application needs to be restarted in order to apply these settings, would you like to restart the app?";
 "Restore" = "மீட்டெடு";
 "Restore All Items" = "எல்லா பொருளயும் மீட்டெடு";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "சேவையகம் பாதுகாப்பான அல்லது ஆதரவு இல்லாத ஒரு கோப்பு பெயரை திரும்பியது.";
 "The server returned an unsupported directory listing. No transfer was started." = "சேவையகம் ஒரு ஆதரவு இல்லாத கோப்புரிமை பட்டியலை திரும்பியது.No transfer was started.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "சிறிது நேரம் கழித்து அவர் கூறிய %1$@இலக்கு கோப்பு தானே மாற்றப்படவில்லை.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "பதிவிறக்கம் செய்க Slideshow changes desktop wallpaper MacFiles மீண்டும் திறக்கப்படும் போது மீண்டும் திறக்கப்படும். macOS Lock screen wallpaper தனித்தனியாக கட்டுப்படுத்துகிறது.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "பதிவிறக்கம் செய்க Slideshow changes desktop wallpaper Folders மீண்டும் திறக்கப்படும் போது மீண்டும் திறக்கப்படும். macOS Lock screen wallpaper தனித்தனியாக கட்டுப்படுத்துகிறது.";
 "The specified item name is invalid" = "கொடுக்கப்பட்ட பேர் செல்லாதது";
 "The system script could not be compiled." = "கணினியின் எழுத்துக்களை எழுத முடியாது.";
 "The system script could not be created." = "கணினியின் ஸ்கிரிப்ட் உருவாக்க முடியவில்லை.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Copy or Extract என்பதன் விரிவாக்கம் archive content transfer.";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Use Files as Open File Dialog";
-"Use MacFiles" = "பயன்பாடு MacFiles";
-"Use MacFiles for folder URLs?" = "பயன்பாடு MacFiles URL க்கு பதிவிறக்கம் செய்வது?";
-"Use MacFiles for folder URLs…" = "பயன்பாடு MacFiles URL க்கான பதிவுகள்...";
+"Use Folders" = "பயன்பாடு Folders";
+"Use Folders for folder URLs?" = "பயன்பாடு Folders URL க்கு பதிவிறக்கம் செய்வது?";
+"Use Folders for folder URLs…" = "பயன்பாடு Folders URL க்கான பதிவுகள்...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Use system setting";
 "UseSystemSetting" = "Use system setting";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "மதிப்பு";
-"Verified host keys saved for MacFiles." = "முகப்பு குறிச்சொற்கள் Verified host keys saved for MacFiles.";
+"Verified host keys saved for Folders." = "முகப்பு குறிச்சொற்கள் Verified host keys saved for Folders.";
 "Version" = "Version";
 "Version:" = "பதிப்பு:";
 "Vertical" = "Vertical";

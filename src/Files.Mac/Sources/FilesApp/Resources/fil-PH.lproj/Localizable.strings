@@ -29,7 +29,7 @@
 "ACL updated." = "ACL ang update.";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "Tungkol dito";
-"About MacFiles" = "Tungkol dito MacFiles";
+"About Folders" = "Tungkol dito Folders";
 "Accent color (hex)" = "Ang kulay ng aksento (hex)";
 "Access" = "Access";
 "Access Denied" = "Hindi pinapahintulutan";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Pagkakaiba ng mga owner/group...";
 "Apply this action to all conflicting items" = "I-apply ang aksyon na ito sa lahat ng mga natatanging item";
 "ApplyToAllConflictingItems" = "I-apply ang aksyon na ito sa lahat ng mga natatanging item";
-"Approve MacFiles in Login Items in System Settings." = "Paglalakad MacFiles ang mga item ng login sa System Settings.";
+"Approve Folders in Login Items in System Settings." = "Paglalakad Folders ang mga item ng login sa System Settings.";
 "Archive" = "ang archive";
 "Archive attempts to write through a link or file: %1$@" = "Ang mga archive ay nagsisimula sa pamamagitan ng isang link o file: %1$@";
 "Archive contains an unsafe path: %1$@" = "Ang archive ay may isang walang salita: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Mga pag-aaral ng background";
 "Background image and status" = "Pag-aalis ng image at status";
 "Background image opacity" = "Pag-aalok ng pag-aalok ng opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Background mode ay nagbibigay ng menu bar icon para sa iyo ay maaaring i-open MacFiles O sa loob ng ito.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Background mode ay nagbibigay ng menu bar icon para sa iyo ay maaaring i-open Folders O sa loob ng ito.";
 "Background preset" = "Pagkakaroon ng background";
 "BackgroundColor" = "Kulay ng background";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Hindi mo maaaring i-open ang file";
 "Couldn’t open this location" = "Hindi mo maaaring i-open ang lugar";
 "Couldn’t resolve alias" = "Hindi ko alam kung ano ang alias";
-"Couldn’t restart MacFiles" = "Hindi mo na mag-start MacFiles";
+"Couldn’t restart Folders" = "Hindi mo na mag-start Folders";
 "Create" = "Lumikha";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Gumawa ng Aklatan";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "I-edit ang mga tanda";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Ang mga edits ay magagamit lamang para sa item na ito. ang mga mababang sa kahulugan ay kailangan ng isang eksistente sistema permission; MacFiles Hindi siya naglalakay sa kanya.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Ang mga edits ay magagamit lamang para sa item na ito. ang mga mababang sa kahulugan ay kailangan ng isang eksistente sistema permission; Folders Hindi siya naglalakay sa kanya.";
 "Eject" = "I-eject";
 "EjectNotificationBody" = "Maaari nang maalis ang device mula sa computer.";
 "EjectNotificationErrorDialogBody" = "Kasalukuyang ginagamit ang device. Isara ang anumang mga program, window o tab na maaaring gumagamit ng device, at pagkatapos ay subukang muli.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "I-grupo ayon sa pagkakasunod ng pangalan";
 "GroupItemsCount_Plural" = "{0} na mga item";
 "GroupItemsCount_Singular" = "{0} na item";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "ang HTTPS Git ang mga operations ay maaaring gumagamit ng isang GitHub access token na mag-save sa iyong macOS Keychain. I-select ang mga repositories at mga permissions sa pag-aaral ng token. Git Ang pag-authentication ay magagamit kapag hindi MacFiles Ang account ay magsalita.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "ang HTTPS Git ang mga operations ay maaaring gumagamit ng isang GitHub access token na mag-save sa iyong macOS Keychain. I-select ang mga repositories at mga permissions sa pag-aaral ng token. Git Ang pag-authentication ay magagamit kapag hindi Folders Ang account ay magsalita.";
 "Hard Link" = "ang hard link";
 "Hash value" = "Halaga ng hash";
 "HashValue" = "Halaga ng hash";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Mga pinned na items";
 "JumpListRecentGroupHeader" = "Kamakailan";
 "KB" = "KB";
-"Keep MacFiles open" = "Magbigay ng MacFiles Buksan";
+"Keep Folders open" = "Magbigay ng Folders Buksan";
 "Keep both" = "Pagkakaiba ang dalawang";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Mag-stay ang mga pangalan ay nagbibigay ng numero. Replace ay nagbibigay ng mga versyon ng pag-aalis sa Trash at gumagamit ng Undo. Mga folder ay nagbibigay ng lahat.";
 "Keep running after closing windows" = "Pagkakaiba sa loob pagkatapos ng mga window";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Maramihang pagpili";
 "Music" = "Musika";
 "Mute" = "Mute";
-"My MacFiles theme" = "ang aking MacFiles Tema";
+"My Folders theme" = "ang aking Folders Tema";
 "My library" = "ang aking library";
 "My search" = "ang aking search";
 "Name" = "ang pangalan";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "Ang Open Login ng mga Settings";
-"Open MacFiles" = "Buksan MacFiles";
+"Open Folders" = "Buksan Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Buksan ang Storage Sense";
 "Open System Settings for iCloud" = "Ang sistema ng open setting para sa iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Oryentasyon";
 "Original folder" = "Orihinal na folder";
 "Original location" = "Original ang lugar";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Ang mga lugar mula ay mag-ingat para sa mga item na nagsisimula ng MacFilesdahil sa lahat ng mga starts.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Ang mga lugar mula ay mag-ingat para sa mga item na nagsisimula ng Foldersdahil sa lahat ng mga starts.";
 "Original name" = "ang original name";
 "Original path" = "Orihinal na pinaglagyan";
 "Original path column" = "Orihinal na hanay ng landas";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Mabilis na pag-kuha";
 "QuickAccess" = "Mabilis na pag-kuha";
 "Quit" = "Quit";
-"Quit MacFiles" = "Pagkakaiba MacFiles";
+"Quit Folders" = "Pagkakaiba Folders";
 "RAM Disk Drive" = "RAM Disk Drive";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "I-rename";
 "Renaming" = "ang renaming";
 "Renaming items" = "Mga item sa Renaming";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Remove or delete a sa-save tag updates file found by Spotlight. Unindexed o hindi na-accessible ang mga file ay maaaring magkaroon ng old tag. Finder Ang paggamit ng macOS palette; ang mga kalidad ng mga kulay at mga stabil na ID ay nagbibigay sa MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Remove or delete a sa-save tag updates file found by Spotlight. Unindexed o hindi na-accessible ang mga file ay maaaring magkaroon ng old tag. Finder Ang paggamit ng macOS palette; ang mga kalidad ng mga kulay at mga stabil na ID ay nagbibigay sa Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Remove or delete a sa-save tag updates file found by Spotlight. Unindexed o inaccessible na mga file ay maaaring magkaroon ng old tag. Tag ang mga kulay ay gumagamit ng macOS ang paleta.";
 "Reopen closed tab" = "Pagkatapos ng pagtuturo tab";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "ang reboot MacFiles";
+"Restart Folders" = "ang reboot Folders";
 "RestartNotificationText.Text" = "Kailangang i-restart ang application upang mailapat ang mga setting na ito, gusto mo bang i-restart ang app?";
 "Restore" = "Ibalik";
 "Restore All Items" = "Ibalik muli ang lahat ng item";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Ang server ay nagbibigay ng isang hindi na-supported o hindi na-supported file name.";
 "The server returned an unsupported directory listing. No transfer was started." = "Ang server ay lumabas ng isang hindi na-supported directory listing. walang transfer ay nagsimula.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Ang shortcut ay nagtatrabaho sa %1$@Ang target file na ito ay hindi mababang.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Ang slideshow ay mababang sa desktop wallpaper habang MacFiles Ipinagdagang. ito ay nag-latar sa pag-iisip pagkatapos ay inilabas. macOS I-control ang screen lock wallpaper separat.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Ang slideshow ay mababang sa desktop wallpaper habang Folders Ipinagdagang. ito ay nag-latar sa pag-iisip pagkatapos ay inilabas. macOS I-control ang screen lock wallpaper separat.";
 "The specified item name is invalid" = "Ang pangalan ng item na sinasabi at hindi pwede";
 "The system script could not be compiled." = "Ang script ng sistema ay hindi maaaring mag-kompilasyon.";
 "The system script could not be created." = "Ang script ng sistema ay hindi maaaring makakuha ng.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Ang paggamit ng Copy or Extract upang i-transfer ang mga archive content.";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Gamitin ang Mga Talaksan bilang Bukaing Dialog ng Talaksan";
-"Use MacFiles" = "ang paggamit MacFiles";
-"Use MacFiles for folder URLs?" = "ang paggamit MacFiles Para sa mga folder URL?";
-"Use MacFiles for folder URLs…" = "ang paggamit MacFiles Para sa mga folder URL...";
+"Use Folders" = "ang paggamit Folders";
+"Use Folders for folder URLs?" = "ang paggamit Folders Para sa mga folder URL?";
+"Use Folders for folder URLs…" = "ang paggamit Folders Para sa mga folder URL...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Use system setting";
 "UseSystemSetting" = "Use system setting";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "Mga Valor";
-"Verified host keys saved for MacFiles." = "Ang mga tagapagdag ng mga tagapagdag ay nagbibigay sa MacFiles.";
+"Verified host keys saved for Folders." = "Ang mga tagapagdag ng mga tagapagdag ay nagbibigay sa Folders.";
 "Version" = "Bersyon";
 "Version:" = "Bersyon:";
 "Vertical" = "Vertical";

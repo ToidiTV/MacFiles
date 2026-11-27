@@ -55,8 +55,13 @@ struct WindowRegistration: NSViewRepresentable {
 }
 
 struct FocusedExplorerCommands: Commands {
+    @ObservedObject private var updates = AppUpdates.shared
     @ObservedObject private var active = ActiveExplorer.shared
     var body: some Commands {
+        CommandGroup(after: .appInfo) {
+            Button(L10n.text("Report a Bug…")) { AppReports.bug() }
+            Button(L10n.text("Check for Updates…")) { updates.check() }.disabled(updates.checking)
+        }
         if let model = active.model { ExplorerCommands(model: model) }
     }
 }

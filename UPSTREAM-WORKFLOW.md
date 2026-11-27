@@ -2,7 +2,7 @@
 
 `main` is the integrated macOS port. `upstream/main` tracks Files Community's Windows source; `origin/main` is this fork on GitHub. Fetching upstream does not change the working tree. Upstream C# changes do not automatically implement Swift features: review portable behavior changes separately in `src/Files.Mac`.
 
-The sole runnable app is `MacFiles.app` at the primary checkout root. It, Finder metadata, Swift build products, and native work/dist folders are ignored. Source commits do not replace the running application. Do not commit app bundles or rewrite history to remove older bundles.
+The sole runnable app is `Folders.app` at the primary checkout root. It, Finder metadata, Swift build products, and native work/dist folders are ignored. Source commits do not replace the running application. Do not commit app bundles or rewrite history to remove older bundles.
 
 ## Start an isolated feature
 

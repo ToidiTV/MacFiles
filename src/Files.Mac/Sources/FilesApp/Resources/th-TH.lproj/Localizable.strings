@@ -29,7 +29,7 @@
 "ACL updated." = "ACL ปรับปรุง";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "เกี่ยวกับ";
-"About MacFiles" = "เกี่ยวกับ MacFiles";
+"About Folders" = "เกี่ยวกับ Folders";
 "Accent color (hex)" = "สีแรงดึง (hex)";
 "Access" = "การเข้าถึง";
 "Access Denied" = "การเข้าถึงถูกกีดกัน";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "ใบสมัครเจ้าของ / กลุ่ม ...";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "การอนุมัติ MacFiles ในรายการ Login ใน การตั้งค่าระบบ";
+"Approve Folders in Login Items in System Settings." = "การอนุมัติ Folders ในรายการ Login ใน การตั้งค่าระบบ";
 "Archive" = "อะคริฟต์";
 "Archive attempts to write through a link or file: %1$@" = "Archive ทองที่จะเขียนผ่านลิงก์หรือไฟล์: %1$@";
 "Archive contains an unsafe path: %1$@" = "Archive มีเส้นทางที่ไม่ปลอดภัย: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "รูปภาพพื้นหลัง";
 "Background image and status" = "รูปภาพพื้นหลังและสถานะ";
 "Background image opacity" = "ภาพพื้นหลังความไม่เห็นได้ชัด";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "โหมดพื้นหลังทําให้ไอคอนแถบเมนูพร้อมใช้งานเพื่อให้คุณสามารถเปิดใหม่ได้ MacFiles หรือหยุด";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "โหมดพื้นหลังทําให้ไอคอนแถบเมนูพร้อมใช้งานเพื่อให้คุณสามารถเปิดใหม่ได้ Folders หรือหยุด";
 "Background preset" = "ลักษณะพื้นหลัง";
 "BackgroundColor" = "Background color";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "ไม่สามารถเปิดไฟล์นี้ได้";
 "Couldn’t open this location" = "ไม่สามารถเปิดสถานที่นี้ได้";
 "Couldn’t resolve alias" = "ไม่สามารถแก้ไข alias";
-"Couldn’t restart MacFiles" = "ไม่สามารถเริ่มต้นใหม่ได้ MacFiles";
+"Couldn’t restart Folders" = "ไม่สามารถเริ่มต้นใหม่ได้ Folders";
 "Create" = "สร้าง";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "สร้างคลัง";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "แก้ไขแท็ก";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "การแก้ไขมีผลต่อรายการนี้เท่านั้น การเปลี่ยนแปลงของเจ้าของต้องมีการอนุญาตระบบที่มีอยู่ MacFiles ไม่ได้ยกตัวเอง";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "การแก้ไขมีผลต่อรายการนี้เท่านั้น การเปลี่ยนแปลงของเจ้าของต้องมีการอนุญาตระบบที่มีอยู่ Folders ไม่ได้ยกตัวเอง";
 "Eject" = "ถอด";
 "EjectNotificationBody" = "อุปกรณ์สามารถถอดออกอย่างปลอดภัยได้แล้ว";
 "EjectNotificationErrorDialogBody" = "อุปกรณ์กำลังถูกใช้งานอยู่. กรุณาปิดทุกโปรแกรมที่กำลังใช้งานอุปกรณ์นี้อยู่.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "จัดกลุ่มจากมากไปน้อย";
 "GroupItemsCount_Plural" = "{0} รายการ";
 "GroupItemsCount_Singular" = "{0} รายการ";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git การดําเนินงานสามารถใช้ GitHub access token ที่เก็บไว้ในของคุณ macOS Keychain. เลือกจัดเก็บและอนุญาตเมื่อสร้าง token. มี Git การยืนยันยังคงใช้เมื่อไม่มี MacFiles บัญชีจะถูกบันทึก";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git การดําเนินงานสามารถใช้ GitHub access token ที่เก็บไว้ในของคุณ macOS Keychain. เลือกจัดเก็บและอนุญาตเมื่อสร้าง token. มี Git การยืนยันยังคงใช้เมื่อไม่มี Folders บัญชีจะถูกบันทึก";
 "Hard Link" = "ลิงค์หนัก";
 "Hash value" = "ค่าแฮช";
 "HashValue" = "ค่าแฮช";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "รายการที่ปักหมุดไว้";
 "JumpListRecentGroupHeader" = "ใช้บ่อย";
 "KB" = "KB";
-"Keep MacFiles open" = "ปกติ MacFiles เปิด";
+"Keep Folders open" = "ปกติ Folders เปิด";
 "Keep both" = "เก็บทั้งสอง";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "ปล่อยทั้งสองสร้างชื่อที่หมายเลข การเปลี่ยนย้ายรุ่นก่อนหน้านี้ไปยัง Trash และสนับสนุน Undo. ไฟล์จะถูกแทนที่เป็นทั้งหมด";
 "Keep running after closing windows" = "ทํางานต่อไปหลังจากปิดหน้าต่าง";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "เลือกด้วยการกาเช็ค";
 "Music" = "เพลง";
 "Mute" = "Mute";
-"My MacFiles theme" = "ของฉัน MacFiles ชุดรูปแบบ";
+"My Folders theme" = "ของฉัน Folders ชุดรูปแบบ";
 "My library" = "ห้องสมุดของฉัน";
 "My search" = "ค้นหาของฉัน";
 "Name" = "ชื่อ:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "เปิด Files เมื่อวินโดว์เริ่มทำงาน";
 "Open Login Items settings" = "เปิด Login รายการการตั้งค่า";
-"Open MacFiles" = "เปิด MacFiles";
+"Open Folders" = "เปิด Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "เปิดที่เก็บข้อมูลอัจฉรียะ";
 "Open System Settings for iCloud" = "เปิดระบบตั้งค่าสําหรับ iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "แนว";
 "Original folder" = "โฟลเดอร์ต้นฉบับ";
 "Original location" = "สถานที่ตั้งต้นฉบับ";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "สถานที่เดิมจะถูกจําไว้สําหรับรายการที่ลบโดย MacFilesรวมทั้งการเปิดตัว";
+"Original locations are remembered for items deleted by Folders, including across launches." = "สถานที่เดิมจะถูกจําไว้สําหรับรายการที่ลบโดย Foldersรวมทั้งการเปิดตัว";
 "Original name" = "ชื่อเดิม";
 "Original path" = "ต้นทาง";
 "Original path column" = "แถวเส้นทางต้นฉบับ";
@@ -2218,7 +2218,7 @@
 "Quick access" = "การเข้าถึงด่วน";
 "QuickAccess" = "การเข้าถึงด่วน";
 "Quit" = "ออก";
-"Quit MacFiles" = "ออก MacFiles";
+"Quit Folders" = "ออก Folders";
 "RAM Disk Drive" = "ไดร์ฟบนแรม";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "เปลี่ยนชื่อ";
 "Renaming" = "การปรับปรุง";
 "Renaming items" = "วัตถุดิบ";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "การรีไซเคิลหรือลบไฟล์ที่บันทึกถังอัปเดตพบโดย Spotlight. ไฟล์ที่ไม่ระบุหรือไม่สามารถเข้าถึงได้อาจเก็บแท็กเก่า Finder ใช้ macOS palette; สีที่กําหนดเองและ ID ที่มั่นคงจะถูกเก็บไว้โดย MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "การรีไซเคิลหรือลบไฟล์ที่บันทึกถังอัปเดตพบโดย Spotlight. ไฟล์ที่ไม่ระบุหรือไม่สามารถเข้าถึงได้อาจเก็บแท็กเก่า Finder ใช้ macOS palette; สีที่กําหนดเองและ ID ที่มั่นคงจะถูกเก็บไว้โดย Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "การรีไซเคิลหรือลบไฟล์ที่บันทึกถังอัปเดตพบโดย Spotlight. ไฟล์ที่ไม่ระบุหรือไม่สามารถเข้าถึงได้สามารถเก็บแท็กเก่า แท็กสีใช้แท็ก macOS แพลิเคชัน";
 "Reopen closed tab" = "ปิดแท็บอีกครั้ง";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "เริ่มต้นใหม่";
-"Restart MacFiles" = "เริ่มต้นใหม่ MacFiles";
+"Restart Folders" = "เริ่มต้นใหม่ Folders";
 "RestartNotificationText.Text" = "โปรแกรมต้องเริ่มใหม่เพื่อให้การตั้งค่านี้มีผล, คุณต้องการจะปิดโปรแกรมนี้เพื่อเริ่มใหม่และนำการตั้งค่านี้ไปใช้ ตอนนี้เลยหรือไม่?";
 "Restore" = "คืนค่า";
 "Restore All Items" = "คืนค่ารายการทั้งหมด";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "เซิร์ฟเวอร์กลับชื่อไฟล์ที่ไม่ปลอดภัยหรือไม่ได้สนับสนุน";
 "The server returned an unsupported directory listing. No transfer was started." = "เซิร์ฟเวอร์ได้คืนรายการไดเรกทอรีที่ไม่ได้รับการสนับสนุน ไม่มีการถ่ายโอนเริ่ม";
 "The shortcut will point to %1$@. The target file itself is not modified." = "ความสั้น ๆ จะแสดงให้เห็นถึง %1$@. ไฟล์เป้าหมายตัวเองไม่ได้มีการเปลี่ยนแปลง";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "แสดงสไลด์เปลี่ยนหน้าจอโต๊ะในขณะที่ MacFiles ทํางานแล้ว มันเปิดตัวอีกครั้งเมื่อเปิดใช้งานแล้ว macOS ตรวจสอบหน้าจอล็อค wallpaper โดยแยกต่างหาก";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "แสดงสไลด์เปลี่ยนหน้าจอโต๊ะในขณะที่ Folders ทํางานแล้ว มันเปิดตัวอีกครั้งเมื่อเปิดใช้งานแล้ว macOS ตรวจสอบหน้าจอล็อค wallpaper โดยแยกต่างหาก";
 "The specified item name is invalid" = "The specified item name is invalid";
 "The system script could not be compiled." = "สคริปต์ของระบบไม่สามารถประกอบได้";
 "The system script could not be created." = "สคริปต์ระบบไม่สามารถสร้างได้";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "ใช้การคัดลอกหรือสกัดเพื่อถ่ายโอนเนื้อหาเอกสาร";
 "Use DPI settings of the main monitor" = "ใช้การตั้งค่า DPI เดียวกับจอแสดงผลหลัก";
 "Use Files as Open File Dialog" = "ใช้โปรแกรมนี้เป็นโปรแกรมระบุหาไฟล์";
-"Use MacFiles" = "ใช้ MacFiles";
-"Use MacFiles for folder URLs?" = "ใช้ MacFiles สําหรับโฟลเดอร์ URL";
-"Use MacFiles for folder URLs…" = "ใช้ MacFiles สําหรับโฟลเดอร์ URLs ...";
+"Use Folders" = "ใช้ Folders";
+"Use Folders for folder URLs?" = "ใช้ Folders สําหรับโฟลเดอร์ URL";
+"Use Folders for folder URLs…" = "ใช้ Folders สําหรับโฟลเดอร์ URLs ...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Use system setting";
 "UseSystemSetting" = "Use system setting";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "หมายเลข";
-"Verified host keys saved for MacFiles." = "คีย์โฮสต์ที่ได้รับการตรวจสอบถูกบันทึกสําหรับ MacFiles.";
+"Verified host keys saved for Folders." = "คีย์โฮสต์ที่ได้รับการตรวจสอบถูกบันทึกสําหรับ Folders.";
 "Version" = "เวอร์ชั่น";
 "Version:" = "เวอร์ชั่น:";
 "Vertical" = "Vertical";

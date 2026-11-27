@@ -29,7 +29,7 @@
 "ACL updated." = "ACL 업데이트 된";
 "AbortMergeAndSwitch" = "merge 취소하고 '{0}'으로 변경하기";
 "About" = "정보";
-"About MacFiles" = "정보 MacFiles";
+"About Folders" = "정보 Folders";
 "Accent color (hex)" = "색상 색상 (hex)";
 "Access" = "접근";
 "Access Denied" = "액세스가 거부되었습니다";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "소유자 / 그룹을 신청하십시오.";
 "Apply this action to all conflicting items" = "모든 항목에 적용";
 "ApplyToAllConflictingItems" = "모든 항목에 적용";
-"Approve MacFiles in Login Items in System Settings." = "승인 MacFiles 시스템 설정에서 로그인 항목.";
+"Approve Folders in Login Items in System Settings." = "승인 Folders 시스템 설정에서 로그인 항목.";
 "Archive" = "아카이브";
 "Archive attempts to write through a link or file: %1$@" = "아카이브는 링크 또는 파일을 통해 작성하려고합니다 : %1$@";
 "Archive contains an unsafe path: %1$@" = "아카이브에는 안전하지 않은 경로가 포함되어 있습니다 : %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "배경 이미지";
 "Background image and status" = "배경 이미지 및 상태";
 "Background image opacity" = "배경 이미지 오파시티";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "배경 모드는 메뉴 바 아이콘을 사용할 수 있으므로 다시 열 수 있습니다. MacFiles 아니면 그것을 멈추게 한다.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "배경 모드는 메뉴 바 아이콘을 사용할 수 있으므로 다시 열 수 있습니다. Folders 아니면 그것을 멈추게 한다.";
 "Background preset" = "배경 프레젠테이션";
 "BackgroundColor" = "배경 색상";
 "BackgroundImage" = "배경 이미지";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "이 파일을 열 수 없었다.";
 "Couldn’t open this location" = "이 위치를 열 수 없었다.";
 "Couldn’t resolve alias" = "알리오를 해결할 수 없었다.";
-"Couldn’t restart MacFiles" = "다시 시작할 수는 없었다. MacFiles";
+"Couldn’t restart Folders" = "다시 시작할 수는 없었다. Folders";
 "Create" = "만들기";
 "Create 7z archive" = "7z 파일로 압축하기";
 "Create Library" = "라이브러리 생성";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "설정 파일을 기본 편집기에서 엽니다";
 "EditTags" = "태그 수정";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "편집은 이 항목에만 적용됩니다. 소유권 변경에는 기존 시스템 허가가 필요합니다. MacFiles 스스로를 높이지 않는다.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "편집은 이 항목에만 적용됩니다. 소유권 변경에는 기존 시스템 허가가 필요합니다. Folders 스스로를 높이지 않는다.";
 "Eject" = "꺼내기";
 "EjectNotificationBody" = "이제 컴퓨터에서 장치를 안전하게 제거할 수 있습니다.";
 "EjectNotificationErrorDialogBody" = "이 장치는 현재 사용 중입니다. 장치를 사용하고 있을 수 있는 프로그램, 창, 탭들을 닫고 다시 시도해 주세요.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "내림차순으로 분류하기";
 "GroupItemsCount_Plural" = "항목 {0}개";
 "GroupItemsCount_Singular" = "항목 {0}개";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git 작업은 귀하의 GitHub 액세스 토큰에 저장된 것을 사용할 수 있습니다. macOS Keychain. 토큰을 만들 때 저장소 및 허가를 선택합니다. Git 인증은 사용되지 않을 때 사용됩니다. MacFiles 계정이 저장되었습니다.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git 작업은 귀하의 GitHub 액세스 토큰에 저장된 것을 사용할 수 있습니다. macOS Keychain. 토큰을 만들 때 저장소 및 허가를 선택합니다. Git 인증은 사용되지 않을 때 사용됩니다. Folders 계정이 저장되었습니다.";
 "Hard Link" = "하드 링크";
 "Hash value" = "값";
 "HashValue" = "값";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "고정된 항목";
 "JumpListRecentGroupHeader" = "최근";
 "KB" = "KB";
-"Keep MacFiles open" = "유지하기 MacFiles 열기";
+"Keep Folders open" = "유지하기 Folders 열기";
 "Keep both" = "둘 다 유지";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "둘 다 숫자 이름을 생성합니다. 대체 이전 버전을 Trash로 이동하고 Undo를 지원합니다.";
 "Keep running after closing windows" = "창문을 닫은 후 계속 실행하십시오.";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "다중 선택";
 "Music" = "음악";
 "Mute" = "음소거";
-"My MacFiles theme" = "나의 MacFiles 테마";
+"My Folders theme" = "나의 Folders 테마";
 "My library" = "내 도서관";
 "My search" = "나의 검색";
 "Name" = "이름:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "파일 탐색기 속성 창 열기";
 "Open Files on Windows startup" = "Files을 Windows 시작 프로그램으로 지정";
 "Open Login Items settings" = "오픈 로그인 항목 설정";
-"Open MacFiles" = "열기 MacFiles";
+"Open Folders" = "열기 Folders";
 "Open Release Notes" = "릴리즈 노트 열기";
 "Open Storage Sense" = "저장소 센스 열기";
 "Open System Settings for iCloud" = "오픈 시스템 설정 iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "방향";
 "Original folder" = "원본 폴더";
 "Original location" = "원래 위치";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "원래 위치는 삭제된 항목에 대해 기억됩니다. MacFiles또한 모든 출발점에서";
+"Original locations are remembered for items deleted by Folders, including across launches." = "원래 위치는 삭제된 항목에 대해 기억됩니다. Folders또한 모든 출발점에서";
 "Original name" = "원래 이름";
 "Original path" = "원본 경로";
 "Original path column" = "기본 경로 열";
@@ -2218,7 +2218,7 @@
 "Quick access" = "바로 가기";
 "QuickAccess" = "바로 가기";
 "Quit" = "나가기";
-"Quit MacFiles" = "나가기 MacFiles";
+"Quit Folders" = "나가기 Folders";
 "RAM Disk Drive" = "램 디스크 드라이브";
 "Rate us" = "리뷰하기";
 "RateUs" = "리뷰하기";
@@ -2319,7 +2319,7 @@
 "Rename…" = "이름 바꾸기";
 "Renaming" = "르네상";
 "Renaming items" = "재구성 항목";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "보존된 태그 업데이트 파일을 재구성하거나 삭제 Spotlight무인덱스 또는 접근 할 수없는 파일은 오래된 태그를 유지할 수 있습니다. Finder 사용하시는 분들 macOS 팔레트; 사용자 지정 색상 및 안정적인 ID가 유지됩니다. MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "보존된 태그 업데이트 파일을 재구성하거나 삭제 Spotlight무인덱스 또는 접근 할 수없는 파일은 오래된 태그를 유지할 수 있습니다. Finder 사용하시는 분들 macOS 팔레트; 사용자 지정 색상 및 안정적인 ID가 유지됩니다. Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "보존된 태그 업데이트 파일을 재구성하거나 삭제 Spotlight무인덱스 또는 접근 할 수없는 파일은 오래된 태그를 유지할 수 있습니다. macOS 팔레트";
 "Reopen closed tab" = "다시 열기 닫기 탭";
 "Reopen recently closed tab" = "마지막으로 닫은 탭 다시 열기";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "다시 시작하기";
-"Restart MacFiles" = "다시 시작하기 MacFiles";
+"Restart Folders" = "다시 시작하기 Folders";
 "RestartNotificationText.Text" = "이 설정을 적용하려면 프로그램을 다시 시작해야 합니다. 이 프로그램을 다시 시작해도 괜찮습니까?";
 "Restore" = "복원";
 "Restore All Items" = "모든 항목 복원하기";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "서버는 불안정하거나 지원되지 않은 파일 이름을 반환했습니다.";
 "The server returned an unsupported directory listing. No transfer was started." = "서버는 지원되지 않은 디렉토리 목록을 반환했습니다.이 전송은 시작되지 않았습니다.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "짧은 짧은 짧은 짧은 짧은 %1$@목표 파일 자체는 변경되지 않습니다.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "슬라이드 스크립트는 데스크톱 배경 화면을 변경하는 동안 MacFiles 다시 시작합니다.이 기능이 활성화되면 다시 시작합니다. macOS 잠금 화면 배경 화면을 별도로 제어합니다.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "슬라이드 스크립트는 데스크톱 배경 화면을 변경하는 동안 Folders 다시 시작합니다.이 기능이 활성화되면 다시 시작합니다. macOS 잠금 화면 배경 화면을 별도로 제어합니다.";
 "The specified item name is invalid" = "지정된 항목의 이름이 잘못되었습니다";
 "The system script could not be compiled." = "시스템 스크립트는 작성할 수 없었다.";
 "The system script could not be created." = "시스템 스크립트는 만들 수 없었다.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "복사 또는 추출을 사용하여 아카이브 콘텐츠를 전송합니다.";
 "Use DPI settings of the main monitor" = "주 모니터의 DPI 설정 사용";
 "Use Files as Open File Dialog" = "파일 열기 대화 창에서 Files 사용";
-"Use MacFiles" = "사용하기 MacFiles";
-"Use MacFiles for folder URLs?" = "사용하기 MacFiles 폴더 URL에 대 한?";
-"Use MacFiles for folder URLs…" = "사용하기 MacFiles 폴더 URL에 대해서는 ...";
+"Use Folders" = "사용하기 Folders";
+"Use Folders for folder URLs?" = "사용하기 Folders 폴더 URL에 대 한?";
+"Use Folders for folder URLs…" = "사용하기 Folders 폴더 URL에 대해서는 ...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "시스템 설정 사용";
 "UseSystemSetting" = "시스템 설정 사용";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "유효 기간(시작):";
 "ValidTo" = "유효 기간(종료):";
 "Value" = "가치";
-"Verified host keys saved for MacFiles." = "확인된 호스트 키가 저장되었습니다 MacFiles.";
+"Verified host keys saved for Folders." = "확인된 호스트 키가 저장되었습니다 Folders.";
 "Version" = "버전";
 "Version:" = "버전:";
 "Vertical" = "수직";

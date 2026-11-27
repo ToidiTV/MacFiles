@@ -111,7 +111,7 @@ extension MainPageViewModel {
                 let failure = error as NSError
                 if (failure.domain == NSCocoaErrorDomain && failure.code == NSUserCancelledError) ||
                     (failure.domain == NSOSStatusErrorDomain && failure.code == -128) { return }
-                showError(L10n.text("macOS declined the folder viewer change. Use Copy MacFiles folder link in Settings to open this folder directly in MacFiles.") + "\n\n" + "\(failure.domain) (\(failure.code))")
+                showError(L10n.text("macOS declined the folder viewer change. Use Copy Folders folder link in Settings to open this folder directly in Folders.") + "\n\n" + "\(failure.domain) (\(failure.code))")
             }
         }
     }

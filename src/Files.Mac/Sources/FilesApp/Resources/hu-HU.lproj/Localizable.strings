@@ -29,7 +29,7 @@
 "ACL updated." = "ACL naprakésszé vált.";
 "AbortMergeAndSwitch" = "Vonja vissza az egybeolvasztást és váltson ide: '{0}'";
 "About" = "Névjegy";
-"About MacFiles" = "Névjegy MacFiles";
+"About Folders" = "Névjegy Folders";
 "Accent color (hex)" = "Fénykép szín (hex)";
 "Access" = "Hozzáférés";
 "Access Denied" = "Hozzáférés megtagadva";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "A tulajdonos/csoport alkalmazása.";
 "Apply this action to all conflicting items" = "Művelet végrehajtása minden ütközés esetén";
 "ApplyToAllConflictingItems" = "Művelet végrehajtása minden ütközés esetén";
-"Approve MacFiles in Login Items in System Settings." = "jóváhagyás MacFiles A rendszer beállításaiban a Login Elemek.";
+"Approve Folders in Login Items in System Settings." = "jóváhagyás Folders A rendszer beállításaiban a Login Elemek.";
 "Archive" = "Archívum";
 "Archive attempts to write through a link or file: %1$@" = "Az archívum megpróbálja írni egy linken vagy fájlban: %1$@";
 "Archive contains an unsafe path: %1$@" = "Az archívum egy biztonságos útvonalat tartalmaz: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Háttérkép";
 "Background image and status" = "Háttérkép és állapot";
 "Background image opacity" = "háttérkép opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "A háttérmód megtartja a menüjelző ikonát, így újra megnyithatja MacFiles Vagy hagyja abba.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "A háttérmód megtartja a menüjelző ikonát, így újra megnyithatja Folders Vagy hagyja abba.";
 "Background preset" = "Háttér előzetes";
 "BackgroundColor" = "Háttérszín";
 "BackgroundImage" = "Háttérkép";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Nem tudtam megnyitni ezt a fájlt";
 "Couldn’t open this location" = "Nem lehetne megnyitni ezt a helyet";
 "Couldn’t resolve alias" = "Nem tudtam megoldani az alias";
-"Couldn’t restart MacFiles" = "Nem lehetett újraindítani MacFiles";
+"Couldn’t restart Folders" = "Nem lehetett újraindítani Folders";
 "Create" = "Létrehozás";
 "Create 7z archive" = "7z archívum létrehozása";
 "Create Library" = "Könyvtár létrehozása";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Beállítási fájl megnyitása az alapértelmezett szerkesztőben";
 "EditTags" = "Címkék módosítása";
 "EditTagsGroupDescription" = "Fájl címkék hozzáadása vagy eltávolítása";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "A szerkesztések csak erre a cikkre vonatkoznak. a tulajdonjog változása meglévő rendszerengedélyt igényel; MacFiles Nem emeli fel magát.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "A szerkesztések csak erre a cikkre vonatkoznak. a tulajdonjog változása meglévő rendszerengedélyt igényel; Folders Nem emeli fel magát.";
 "Eject" = "Kiadás";
 "EjectNotificationBody" = "Az eszköz biztonságosan eltávolítható.";
 "EjectNotificationErrorDialogBody" = "Az eszköz jelenleg használatban van. Zárjon be minden programot, ablakot vagy oldalt, ami használhatja, majd próbálja újra.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Csoportosítás sorrendjének megfordítása";
 "GroupItemsCount_Plural" = "{0} elem";
 "GroupItemsCount_Singular" = "{0} elem";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git műveletek használhat egy GitHub hozzáférési token tárolt az Ön macOS Keychain. Válassza ki a raktárakat és engedélyeket a token létrehozásakor. Git A hitelesítés akkor marad érvényben, ha nem MacFiles A számla mentett.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git műveletek használhat egy GitHub hozzáférési token tárolt az Ön macOS Keychain. Válassza ki a raktárakat és engedélyeket a token létrehozásakor. Git A hitelesítés akkor marad érvényben, ha nem Folders A számla mentett.";
 "Hard Link" = "kemény link";
 "Hash value" = "Hash érték";
 "HashValue" = "Hash érték";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Rögzített elemek";
 "JumpListRecentGroupHeader" = "Előzmények";
 "KB" = "KB";
-"Keep MacFiles open" = "tartsa MacFiles Megnyitás";
+"Keep Folders open" = "tartsa Folders Megnyitás";
 "Keep both" = "Mindkettő megtartása";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Mindkettő megtartja a számított neveket.A helyettesítés a korábbi verziókat a Trash-ra mozgatja, és támogatja az Undo-t.";
 "Keep running after closing windows" = "Folytassa a futást az ablakok bezárása után";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Több elem kijelölése";
 "Music" = "Zene";
 "Mute" = "Némítás";
-"My MacFiles theme" = "Az én MacFiles Téma";
+"My Folders theme" = "Az én Folders Téma";
 "My library" = "A könyvtárom";
 "My search" = "Keresésünk";
 "Name" = "Név:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Fájlkezelő tulajdonságainak ablakának megnyitása";
 "Open Files on Windows startup" = "A Files futtatása a Windows indulásakor";
 "Open Login Items settings" = "Nyitott Login Elemek beállítása";
-"Open MacFiles" = "Megnyitás MacFiles";
+"Open Folders" = "Megnyitás Folders";
 "Open Release Notes" = "Változások megnyitása";
 "Open Storage Sense" = "Tárterületsegéd megnyitása";
 "Open System Settings for iCloud" = "Nyitott rendszer beállítások iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Tájolás";
 "Original folder" = "Eredeti mappa";
 "Original location" = "eredeti helyszín";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Az eredeti helyek emlékeznek az eltávolított tárgyakra MacFilesbeleértve az összes kiindulást is.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Az eredeti helyek emlékeznek az eltávolított tárgyakra Foldersbeleértve az összes kiindulást is.";
 "Original name" = "eredeti név";
 "Original path" = "Eredeti elérési út";
 "Original path column" = "Volt elérési út";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Gyors elérés";
 "QuickAccess" = "Gyors elérés";
 "Quit" = "Kilépés";
-"Quit MacFiles" = "Kilépés MacFiles";
+"Quit Folders" = "Kilépés Folders";
 "RAM Disk Drive" = "RAM meghajtó";
 "Rate us" = "Értékelj minket";
 "RateUs" = "Értékelj minket";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Átnevezés";
 "Renaming" = "Renomáció";
 "Renaming items" = "RENAMING tárgyak";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Megújítás vagy törlés egy mentett tag frissítés fájlokat talált SpotlightAz indexelt vagy nem hozzáférhető fájlok megtarthatják a régi címkéket. Finder Használja a macOS paletták; a beállított színek és stabil azonosítók megmaradnak MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Megújítás vagy törlés egy mentett tag frissítés fájlokat talált SpotlightAz indexelt vagy nem hozzáférhető fájlok megtarthatják a régi címkéket. Finder Használja a macOS paletták; a beállított színek és stabil azonosítók megmaradnak Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Megújítás vagy törlés egy mentett tag frissítés fájlokat talált SpotlightNem indexelt vagy nem hozzáférhető fájlok megtarthatják a régi címkét. macOS A paletta.";
 "Reopen closed tab" = "Újra megnyitva zárva";
 "Reopen recently closed tab" = "Utoljára bezárt lap visszanyitása";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Alapértelmezések visszaállítása";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Újraindítás";
-"Restart MacFiles" = "Újraindítás MacFiles";
+"Restart Folders" = "Újraindítás Folders";
 "RestartNotificationText.Text" = "A Files újraindítása szükséges a nyelv beállítás érvénybe lépéséhez. Szeretné most újraindítani?";
 "Restore" = "Visszaállítás";
 "Restore All Items" = "Összes elem visszaállítása";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "A szerver visszaad egy biztonságos vagy nem támogatott fájlnevét.";
 "The server returned an unsupported directory listing. No transfer was started." = "A szerver visszaküldte a nem támogatott címkével kapcsolatos listát. Nincs átadás kezdődött.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "A rövidítés azt jelzi, hogy %1$@A célfájl maga nem módosul.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "A slideshow megváltoztatja a desktop háttérképet, miközben MacFiles A futás újraindul, amikor aktiválódik. macOS Ellenőrizze a zár képernyő háttérképet külön.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "A slideshow megváltoztatja a desktop háttérképet, miközben Folders A futás újraindul, amikor aktiválódik. macOS Ellenőrizze a zár képernyő háttérképet külön.";
 "The specified item name is invalid" = "A megadott név érvénytelen";
 "The system script could not be compiled." = "A rendszer kéziratát nem lehetett összeállítani.";
 "The system script could not be created." = "A rendszer kézikönyvét nem lehetett létrehozni.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Használja a másolatot vagy a kivonatot az archív tartalmak átadásához.";
 "Use DPI settings of the main monitor" = "A főmonitor DPI beállításainak használata";
 "Use Files as Open File Dialog" = "A Files használata Open File Dialog";
-"Use MacFiles" = "Használat MacFiles";
-"Use MacFiles for folder URLs?" = "Használat MacFiles Az URL-ek a fájlokhoz?";
-"Use MacFiles for folder URLs…" = "Használat MacFiles A fájl URL-jei...";
+"Use Folders" = "Használat Folders";
+"Use Folders for folder URLs?" = "Használat Folders Az URL-ek a fájlokhoz?";
+"Use Folders for folder URLs…" = "Használat Folders A fájl URL-jei...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Rendszerbeállítás használata";
 "UseSystemSetting" = "Rendszerbeállítás használata";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Érvényes ettől:";
 "ValidTo" = "Érvényes eddig:";
 "Value" = "érték";
-"Verified host keys saved for MacFiles." = "Ellenőrzött tárhely kulcsok mentett MacFiles.";
+"Verified host keys saved for Folders." = "Ellenőrzött tárhely kulcsok mentett Folders.";
 "Version" = "Verzió";
 "Version:" = "Verzió:";
 "Vertical" = "Függőleges";

@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Atualização .";
 "AbortMergeAndSwitch" = "Abortar e mudar para '{0}'";
 "About" = "Sobre";
-"About MacFiles" = "Sobre MacFiles";
+"About Folders" = "Sobre Folders";
 "Accent color (hex)" = "A cor do acento (hex)";
 "Access" = "Acesso";
 "Access Denied" = "Acesso Negado";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Aplicar o proprietário/grupo...";
 "Apply this action to all conflicting items" = "Aplicar esta ação a todos os itens em conflito";
 "ApplyToAllConflictingItems" = "Aplicar esta ação a todos os itens em conflito";
-"Approve MacFiles in Login Items in System Settings." = "Aprovação MacFiles em Log Items em Settings do Sistema.";
+"Approve Folders in Login Items in System Settings." = "Aprovação Folders em Log Items em Settings do Sistema.";
 "Archive" = "Arquivo";
 "Archive attempts to write through a link or file: %1$@" = "Arquivos tentam escrever através de um link ou arquivo: %1$@";
 "Archive contains an unsafe path: %1$@" = "O arquivo contém um caminho inseguro: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Imagem de fundo";
 "Background image and status" = "Imagem de fundo e status";
 "Background image opacity" = "Imagem de fundo opacidade";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "O modo de fundo mantém o ícone da barra de menu disponível para que você possa reabrir MacFiles Ou deixá-lo de fora.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "O modo de fundo mantém o ícone da barra de menu disponível para que você possa reabrir Folders Ou deixá-lo de fora.";
 "Background preset" = "Predefinição de fundo";
 "BackgroundColor" = "Cor de fundo";
 "BackgroundImage" = "Imagem de fundo";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Não podia abrir este arquivo";
 "Couldn’t open this location" = "Não podia abrir esta localização";
 "Couldn’t resolve alias" = "Não consegui resolver o alias";
-"Couldn’t restart MacFiles" = "Não podia reiniciar MacFiles";
+"Couldn’t restart Folders" = "Não podia reiniciar Folders";
 "Create" = "Criar";
 "Create 7z archive" = "Criar arquivo 7z";
 "Create Library" = "Criar Biblioteca";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Abrir arquivo de configurações no seu editor padrão";
 "EditTags" = "Editar etiquetas";
 "EditTagsGroupDescription" = "Adicionar ou remover tags de arquivo";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "As alterações de propriedade requerem permissão de sistema existente; MacFiles Não se eleva.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "As alterações de propriedade requerem permissão de sistema existente; Folders Não se eleva.";
 "Eject" = "Ejetar";
 "EjectNotificationBody" = "O dispositivo agora pode ser removido com segurança do computador.";
 "EjectNotificationErrorDialogBody" = "Este dispositivo está em uso. Feche todos os programas, janelas ou guias que possam estar usando o dispositivo e tente novamente.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Agrupar em ordem decrescente";
 "GroupItemsCount_Plural" = "{0} itens";
 "GroupItemsCount_Singular" = "{0} item";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git operações podem usar um token de acesso GitHub armazenado em seu macOS Keychain. Escolha os repositorios e permissões ao criar o token. Git A autenticação permanece em uso quando não MacFiles Contas são salvas.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git operações podem usar um token de acesso GitHub armazenado em seu macOS Keychain. Escolha os repositorios e permissões ao criar o token. Git A autenticação permanece em uso quando não Folders Contas são salvas.";
 "Hard Link" = "Link duro";
 "Hash value" = "Valor de hash";
 "HashValue" = "Valor de hash";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Itens fixados";
 "JumpListRecentGroupHeader" = "Recente";
 "KB" = "KB";
-"Keep MacFiles open" = "Mantenha MacFiles Abrir";
+"Keep Folders open" = "Mantenha Folders Abrir";
 "Keep both" = "Mantenha os dois";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Mantenha ambos cria nomes numerados. substituir mova versões anteriores para Trash e suporta Undo. Folhas são substituídas como um todo.";
 "Keep running after closing windows" = "Continue a correr após fechar as janelas";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiseleção";
 "Music" = "Música";
 "Mute" = "Silenciar";
-"My MacFiles theme" = "Meu MacFiles Tema";
+"My Folders theme" = "Meu Folders Tema";
 "My library" = "Minha Biblioteca";
 "My search" = "Minha busca";
 "Name" = "Nome:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Abrir janela de propriedades do Explorador de Arquivos";
 "Open Files on Windows startup" = "Executar o Files na inicialização do Windows";
 "Open Login Items settings" = "Acesso ao login Items";
-"Open MacFiles" = "Abrir MacFiles";
+"Open Folders" = "Abrir Folders";
 "Open Release Notes" = "Abrir notas da versão";
 "Open Storage Sense" = "Abrir Sensor de armazenamento";
 "Open System Settings for iCloud" = "Configurações de sistema abertas para iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientação";
 "Original folder" = "Pasta original";
 "Original location" = "Localização original";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "As localizações originais são lembradas para itens excluídos por MacFilesincluindo em todos os lançamentos.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "As localizações originais são lembradas para itens excluídos por Foldersincluindo em todos os lançamentos.";
 "Original name" = "Nome original";
 "Original path" = "Caminho original";
 "Original path column" = "Coluna de caminho original";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Acesso rápido";
 "QuickAccess" = "Acesso rápido";
 "Quit" = "Sair";
-"Quit MacFiles" = "Sair MacFiles";
+"Quit Folders" = "Sair Folders";
 "RAM Disk Drive" = "Unidade de Disco RAM";
 "Rate us" = "Avalie-nos";
 "RateUs" = "Avalie-nos";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Renomear";
 "Renaming" = "Renovação";
 "Renaming items" = "Reprodução de itens";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Renovar ou apagar um arquivo de atualizações de tag salvo encontrado por SpotlightOs arquivos não indexados ou inacessíveis podem manter a tag antiga. Finder Use o macOS paleta; cores personalizadas e IDs estáveis são mantidos por MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Renovar ou apagar um arquivo de atualizações de tag salvo encontrado por SpotlightOs arquivos não indexados ou inacessíveis podem manter a tag antiga. Finder Use o macOS paleta; cores personalizadas e IDs estáveis são mantidos por Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Renovar ou apagar um arquivo de atualizações de tag salvo encontrado por Spotlight.Os arquivos não indexados ou inacessíveis podem manter a tag antiga. macOS Palete de Palete.";
 "Reopen closed tab" = "Reabre o tab fechado";
 "Reopen recently closed tab" = "Reabrir aba fechada recentemente";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Restaurar padrões";
 "Resize columns to fit their content" = "Redimensionar colunas para ajustar ao seu conteúdo";
 "Restart" = "Reiniciar";
-"Restart MacFiles" = "Reiniciar MacFiles";
+"Restart Folders" = "Reiniciar Folders";
 "RestartNotificationText.Text" = "O aplicativo precisa ser reiniciado a fim de aplicar estas configurações, você gostaria de reiniciar o aplicativo?";
 "Restore" = "Restaurar";
 "Restore All Items" = "Restaurar todos os itens";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "O servidor devolveu um nome de arquivo inseguro ou não suportado.";
 "The server returned an unsupported directory listing. No transfer was started." = "O servidor devolveu uma lista de diretórios não suportada.Não foi iniciada nenhuma transferência.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "O curto prazo irá indicar que %1$@O arquivo alvo em si não é modificado.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "O slideshow muda o papel de parede do desktop enquanto MacFiles O lançamento está em andamento. retorna ao lançamento quando ativado. macOS Controle o papel de parede da tela de fechamento separadamente.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "O slideshow muda o papel de parede do desktop enquanto Folders O lançamento está em andamento. retorna ao lançamento quando ativado. macOS Controle o papel de parede da tela de fechamento separadamente.";
 "The specified item name is invalid" = "O nome do item especificado é inválido";
 "The system script could not be compiled." = "O script do sistema não pode ser compilado.";
 "The system script could not be created." = "O script do sistema não poderia ser criado.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Use Copia ou Extração para transferir conteúdo de arquivo.";
 "Use DPI settings of the main monitor" = "Usar as configurações de DPI do monitor principal";
 "Use Files as Open File Dialog" = "Usar o Files como diálogo para Abrir Arquivos";
-"Use MacFiles" = "Uso MacFiles";
-"Use MacFiles for folder URLs?" = "Uso MacFiles Para os URLs?";
-"Use MacFiles for folder URLs…" = "Uso MacFiles Para os URLs...";
+"Use Folders" = "Uso Folders";
+"Use Folders for folder URLs?" = "Uso Folders Para os URLs?";
+"Use Folders for folder URLs…" = "Uso Folders Para os URLs...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Usar configuração do sistema";
 "UseSystemSetting" = "Usar configuração do sistema";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Válido de:";
 "ValidTo" = "Válido até:";
 "Value" = "Valor";
-"Verified host keys saved for MacFiles." = "As chaves de hospedagem verificadas foram salvas para MacFiles.";
+"Verified host keys saved for Folders." = "As chaves de hospedagem verificadas foram salvas para Folders.";
 "Version" = "Versão";
 "Version:" = "Versão:";
 "Vertical" = "Vertical";

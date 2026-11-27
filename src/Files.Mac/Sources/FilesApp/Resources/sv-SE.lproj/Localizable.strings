@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Uppdaterad .";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "Om";
-"About MacFiles" = "Om MacFiles";
+"About Folders" = "Om Folders";
 "Accent color (hex)" = "Accentfärg (hex)";
 "Access" = "Åtkomst";
 "Access Denied" = "Åtkomst nekad";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Ansöka ägare / grupp ...";
 "Apply this action to all conflicting items" = "Tillämpa denna åtgärd på alla objekt i konflikt";
 "ApplyToAllConflictingItems" = "Tillämpa denna åtgärd på alla objekt i konflikt";
-"Approve MacFiles in Login Items in System Settings." = "godkänna MacFiles i Login objekt i Systeminställningar.";
+"Approve Folders in Login Items in System Settings." = "godkänna Folders i Login objekt i Systeminställningar.";
 "Archive" = "Arkiv";
 "Archive attempts to write through a link or file: %1$@" = "Arkiv försöker skriva genom en länk eller fil: %1$@";
 "Archive contains an unsafe path: %1$@" = "Arkiv innehåller en osäker väg: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Bakgrundsbild";
 "Background image and status" = "Bakgrundsbild och status";
 "Background image opacity" = "Bakgrundsbild opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Bakgrundsläget håller ikonen på menyfältet tillgänglig så att du kan öppna om MacFiles Eller sluta det.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Bakgrundsläget håller ikonen på menyfältet tillgänglig så att du kan öppna om Folders Eller sluta det.";
 "Background preset" = "Bakgrundsförteckning";
 "BackgroundColor" = "Bakgrundsfärg";
 "BackgroundImage" = "Bakgrundsbild";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Kan inte öppna den här filen";
 "Couldn’t open this location" = "Kan inte öppna denna plats";
 "Couldn’t resolve alias" = "Kan inte lösa alias";
-"Couldn’t restart MacFiles" = "Kan inte starta om MacFiles";
+"Couldn’t restart Folders" = "Kan inte starta om Folders";
 "Create" = "Skapa";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Skapa bibliotek";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "Redigera taggar";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Redigeringar gäller endast för denna punkt. Äganderätt kräver befintlig systemgodkännande; MacFiles Det höjer inte sig själv.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Redigeringar gäller endast för denna punkt. Äganderätt kräver befintlig systemgodkännande; Folders Det höjer inte sig själv.";
 "Eject" = "Mata ut";
 "EjectNotificationBody" = "Enheten kan nu säkert tas bort från datorn.";
 "EjectNotificationErrorDialogBody" = "Enheten används för närvarande. Stäng alla program, fönster eller flikar som kan använda enheten och försök sedan igen.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Gruppera i fallande ordning";
 "GroupItemsCount_Plural" = "{0} objekt";
 "GroupItemsCount_Singular" = "{0} objekt";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git Operationer kan använda en GitHub-åtkomst token som lagras i din macOS Keychain. Välj lagrings- och tillstånd när du skapar token. Git autentiseringen förblir i bruk när den inte MacFiles Kontot räddas.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git Operationer kan använda en GitHub-åtkomst token som lagras i din macOS Keychain. Välj lagrings- och tillstånd när du skapar token. Git autentiseringen förblir i bruk när den inte Folders Kontot räddas.";
 "Hard Link" = "Hård länk";
 "Hash value" = "Hashvärde";
 "HashValue" = "Hashvärde";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Fästa objekt";
 "JumpListRecentGroupHeader" = "Senaste";
 "KB" = "KB";
-"Keep MacFiles open" = "Håll MacFiles Öppna";
+"Keep Folders open" = "Håll Folders Öppna";
 "Keep both" = "Håll båda";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Håll båda skapar numrerade namn. Ersätt flyttar tidigare versioner till Trash och stöder Undo. Folders ersätts som helhet.";
 "Keep running after closing windows" = "Fortsätt köra efter att du stänger fönstren";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Markera flera";
 "Music" = "Musik";
 "Mute" = "Tysta";
-"My MacFiles theme" = "min MacFiles Tema";
+"My Folders theme" = "min Folders Tema";
 "My library" = "Min bibliotek";
 "My search" = "Min sökning";
 "Name" = "Namn:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Öppna Files vid Windowsstart";
 "Open Login Items settings" = "Öppna Login-inställningar";
-"Open MacFiles" = "Öppna MacFiles";
+"Open Folders" = "Öppna Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Öppna Storage Sense";
 "Open System Settings for iCloud" = "Öppna systeminställningar för iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientering";
 "Original folder" = "Ursprunglig mapp";
 "Original location" = "ursprunglig plats";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "ursprungliga platser minns för objekt som raderas av MacFilesInklusive i alla lanseringar.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "ursprungliga platser minns för objekt som raderas av FoldersInklusive i alla lanseringar.";
 "Original name" = "Originalnamn";
 "Original path" = "Ursprunglig sökväg";
 "Original path column" = "Ursprunglig sökvägskolumn";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Snabbåtkomst";
 "QuickAccess" = "Snabbåtkomst";
 "Quit" = "Avsluta";
-"Quit MacFiles" = "Avsluta MacFiles";
+"Quit Folders" = "Avsluta Folders";
 "RAM Disk Drive" = "RAM-diskenhet";
 "Rate us" = "Betygsätt oss";
 "RateUs" = "Betygsätt oss";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Byt namn";
 "Renaming" = "Renovering";
 "Renaming items" = "Renoverade föremål";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Renovering eller radering av en sparad tag uppdateringar filer som hittats av SpotlightOindexerade eller otillgängliga filer kan behålla den gamla taggen. Finder Använd den macOS palett; anpassade färger och stabila ID-nummer bevaras av MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Renovering eller radering av en sparad tag uppdateringar filer som hittats av SpotlightOindexerade eller otillgängliga filer kan behålla den gamla taggen. Finder Använd den macOS palett; anpassade färger och stabila ID-nummer bevaras av Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Renovering eller radering av en sparad tag uppdateringar filer som hittats av SpotlightOindexerade eller oförgängliga filer kan behålla den gamla taggen. macOS och palett.";
 "Reopen closed tab" = "Återuppta stängd tab";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Starta om";
-"Restart MacFiles" = "Starta om MacFiles";
+"Restart Folders" = "Starta om Folders";
 "RestartNotificationText.Text" = "Appen måste startas om för att tillämpa språkinställningen. Vill du starta om appen?";
 "Restore" = "Återställ";
 "Restore All Items" = "Återställ alla objekt";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Serveren returnerade ett osäkert eller okänd filnamn.";
 "The server returned an unsupported directory listing. No transfer was started." = "Serveren returnerade en okänd kataloglista. ingen överföring startades.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Förkortningen kommer att indikera %1$@Målfilen i sig ändras inte.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow ändrar skrivbordsfönstret medan MacFiles körs. Det startar igen när det är aktiverat. macOS kontrollerar låsskärm tapet separat.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow ändrar skrivbordsfönstret medan Folders körs. Det startar igen när det är aktiverat. macOS kontrollerar låsskärm tapet separat.";
 "The specified item name is invalid" = "Det specificerade objektnamnet är ogiltigt";
 "The system script could not be compiled." = "Systemskriptet kunde inte sammanställas.";
 "The system script could not be created." = "Systemskriptet kunde inte skapas.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Använd Kopiera eller Extract för att överföra arkivinnehåll.";
 "Use DPI settings of the main monitor" = "Använd DPI-inställningar för huvudskärmen";
 "Use Files as Open File Dialog" = "Använd Files för att öppna fildialoger";
-"Use MacFiles" = "Användning MacFiles";
-"Use MacFiles for folder URLs?" = "Användning MacFiles För filer url?";
-"Use MacFiles for folder URLs…" = "Användning MacFiles För filer med URL-adresser...";
+"Use Folders" = "Användning Folders";
+"Use Folders for folder URLs?" = "Användning Folders För filer url?";
+"Use Folders for folder URLs…" = "Användning Folders För filer med URL-adresser...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Använd systeminställning";
 "UseSystemSetting" = "Använd systeminställning";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Giltig från:";
 "ValidTo" = "Giltig till:";
 "Value" = "värde";
-"Verified host keys saved for MacFiles." = "Verificerade värdnycklar sparas för MacFiles.";
+"Verified host keys saved for Folders." = "Verificerade värdnycklar sparas för Folders.";
 "Version" = "Version";
 "Version:" = "Version:";
 "Vertical" = "Vertikal";

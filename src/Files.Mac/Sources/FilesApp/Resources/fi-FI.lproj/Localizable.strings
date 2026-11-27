@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Päivitetään";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "Tietoja";
-"About MacFiles" = "Tietoja MacFiles";
+"About Folders" = "Tietoja Folders";
 "Accent color (hex)" = "Väri värit (hex)";
 "Access" = "Käyttöoikeus";
 "Access Denied" = "Käyttö estetty";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Hakemuksen omistaja/ryhmä";
 "Apply this action to all conflicting items" = "Käytä tätä toimintoa kaikkiin ristiriitaisiin kohteisiin";
 "ApplyToAllConflictingItems" = "Käytä tätä toimintoa kaikkiin ristiriitaisiin kohteisiin";
-"Approve MacFiles in Login Items in System Settings." = "Hyväksyntä MacFiles Login kohteet järjestelmän asetuksissa.";
+"Approve Folders in Login Items in System Settings." = "Hyväksyntä Folders Login kohteet järjestelmän asetuksissa.";
 "Archive" = "Arkisto";
 "Archive attempts to write through a link or file: %1$@" = "Arkisto yrittää kirjoittaa linkin tai tiedoston kautta: %1$@";
 "Archive contains an unsafe path: %1$@" = "Arkisto sisältää epävarman tien: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Taustakuva";
 "Background image and status" = "Taustakuva ja tilanne";
 "Background image opacity" = "Taustakuva opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Tausta-tila pitää valikon sarjan ikonin käytettävissä, jotta voit avata uudelleen MacFiles Tai lopeta se.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Tausta-tila pitää valikon sarjan ikonin käytettävissä, jotta voit avata uudelleen Folders Tai lopeta se.";
 "Background preset" = "Taustakehitys Preset";
 "BackgroundColor" = "Taustan väri";
 "BackgroundImage" = "Taustakuva";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "En voinut avata tätä tiedostoa";
 "Couldn’t open this location" = "Tätä paikkaa ei voi avata";
 "Couldn’t resolve alias" = "Elias ei voi ratkaista";
-"Couldn’t restart MacFiles" = "En voinut käynnistää uudelleen MacFiles";
+"Couldn’t restart Folders" = "En voinut käynnistää uudelleen Folders";
 "Create" = "Luo";
 "Create 7z archive" = "Luo 7z-arkisto";
 "Create Library" = "Luo kirjasto";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Avaa asetustiedosto oletuseditorissa";
 "EditTags" = "Muokkaa tunnisteita";
 "EditTagsGroupDescription" = "Lisää tai poista tiedostotunnisteita";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Muunnokset koskevat vain tätä kohtaa. omistuksen muutokset edellyttävät olemassa olevaa järjestelmän lupaa; MacFiles Se ei korosta itseään.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Muunnokset koskevat vain tätä kohtaa. omistuksen muutokset edellyttävät olemassa olevaa järjestelmän lupaa; Folders Se ei korosta itseään.";
 "Eject" = "Poista levy";
 "EjectNotificationBody" = "Laite voidaan nyt turvallisesti irrottaa tietokoneesta.";
 "EjectNotificationErrorDialogBody" = "Tämä laite on tällä hetkellä käytössä. Sulje kaikki ohjelmat, ikkunat tai välilehdet, jotka saattavat käyttää laitetta, ja yritä sitten uudelleen.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Ryhmitä laskevaan järjestykseen";
 "GroupItemsCount_Plural" = "{0} kohdetta";
 "GroupItemsCount_Singular" = "{0} kohde";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git toiminnot voivat käyttää GitHub-sovellus token tallennettu sinun macOS Keychain. Valitse tallennukset ja luvat, kun luot token. Git Todistus pysyy käytössä, kun ei MacFiles Tilit on tallennettu.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git toiminnot voivat käyttää GitHub-sovellus token tallennettu sinun macOS Keychain. Valitse tallennukset ja luvat, kun luot token. Git Todistus pysyy käytössä, kun ei Folders Tilit on tallennettu.";
 "Hard Link" = "Kova linkki";
 "Hash value" = "Hajautusarvo";
 "HashValue" = "Hajautusarvo";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Kiinnitetyt kohteet";
 "JumpListRecentGroupHeader" = "Viimeisimmät";
 "KB" = "kt";
-"Keep MacFiles open" = "Pidä MacFiles Avaa";
+"Keep Folders open" = "Pidä Folders Avaa";
 "Keep both" = "Pidä molemmat";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Pidä molemmat luo numeroituja nimiä. korvaus siirtää aiempia versioita Trash ja tukee Undo.";
 "Keep running after closing windows" = "Jatka toimintaa ikkunoiden sulkemisen jälkeen";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Monivalinta";
 "Music" = "Musiikki";
 "Mute" = "Äänetön";
-"My MacFiles theme" = "Minun MacFiles Teema";
+"My Folders theme" = "Minun Folders Teema";
 "My library" = "Minun kirjasto";
 "My search" = "Minun etsimäni";
 "Name" = "Nimi:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Avaa Resurssienhallinnan ominaisuusikkuna";
 "Open Files on Windows startup" = "Avaa Files Windowsin käynnistyksessä";
 "Open Login Items settings" = "Avoin sisäänkäynti kohteet asetukset";
-"Open MacFiles" = "Avaa MacFiles";
+"Open Folders" = "Avaa Folders";
 "Open Release Notes" = "Avaa julkaisutiedot";
 "Open Storage Sense" = "Avaa tallennusseuranta";
 "Open System Settings for iCloud" = "Avoimet järjestelmäasetukset iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Suunta";
 "Original folder" = "Alkuperäinen kansio";
 "Original location" = "Alkuperäinen sijainti";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Alkuperäiset paikat muistetaan poistetuista kohteista MacFilesja myös kaikkialla käynnistyksessä.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Alkuperäiset paikat muistetaan poistetuista kohteista Foldersja myös kaikkialla käynnistyksessä.";
 "Original name" = "Alkuperäinen nimi";
 "Original path" = "Alkuperäinen polku";
 "Original path column" = "Alkuperäinen polku -sarake";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Pikakäyttö";
 "QuickAccess" = "Pikakäyttö";
 "Quit" = "Lopeta";
-"Quit MacFiles" = "Lopeta MacFiles";
+"Quit Folders" = "Lopeta Folders";
 "RAM Disk Drive" = "RAM-asema";
 "Rate us" = "Arvostele meidät";
 "RateUs" = "Arvostele meidät";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Nimeä uudelleen";
 "Renaming" = "Uudelleenlaatu";
 "Renaming items" = "Uudelleenlaatuisia kohteita";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Palauttaminen tai poistaminen tallennetun tag-päivitysten tiedostoja löytyi SpotlightInindexed tai inaccessible tiedostot voivat säilyttää vanhan merkinnän. Finder Käytä sitä macOS paletti; mukautetut värit ja vakaat tunnisteet säilytetään MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Palauttaminen tai poistaminen tallennetun tag-päivitysten tiedostoja löytyi SpotlightInindexed tai inaccessible tiedostot voivat säilyttää vanhan merkinnän. Finder Käytä sitä macOS paletti; mukautetut värit ja vakaat tunnisteet säilytetään Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Palauttaminen tai poistaminen tallennetun tag-päivitysten tiedostoja löytyi SpotlightUnindexed tai inaccessible tiedostot voivat säilyttää vanhan tag. macOS ja paletti.";
 "Reopen closed tab" = "Avaa uudelleen suljettu taulukko";
 "Reopen recently closed tab" = "Avaa viimeksi suljettu välilehti uudelleen";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Palauta oletukset";
 "Resize columns to fit their content" = "Muuta sarakkeiden kokoa, jotta sisältö mahtuu niihin";
 "Restart" = "Käynnistä uudelleen";
-"Restart MacFiles" = "Käynnistä uudelleen MacFiles";
+"Restart Folders" = "Käynnistä uudelleen Folders";
 "RestartNotificationText.Text" = "Sovellus on käynnistettävä uudelleen, jotta nämä asetukset voidaan ottaa käyttöön. Haluatko käynnistää sovelluksen uudelleen?";
 "Restore" = "Palauta";
 "Restore All Items" = "Palauta kaikki kohteet";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Palvelin palautti epävarman tai tuottamattoman tiedostonimen.";
 "The server returned an unsupported directory listing. No transfer was started." = "Palvelin palautti tukemattoman luettelon. ei siirtoa aloitettu.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Lyhytkesto osoittaa, että %1$@Tavoitteen tiedosto itse ei ole muutettuna.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow muuttaa työpöydän taustakuvaa kun MacFiles käynnistyy. se käynnistyy uudelleen, kun se on käytössä. macOS ohjaa lukitusnäytön taustakuva erikseen.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow muuttaa työpöydän taustakuvaa kun Folders käynnistyy. se käynnistyy uudelleen, kun se on käytössä. macOS ohjaa lukitusnäytön taustakuva erikseen.";
 "The specified item name is invalid" = "Määritetty kohteen nimi on virheellinen";
 "The system script could not be compiled." = "Järjestelmän skriptia ei voitu koota.";
 "The system script could not be created." = "Järjestelmän skriptia ei voitu luoda.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Käytä Kopioi tai poistaa arkiston sisällön siirtämiseksi.";
 "Use DPI settings of the main monitor" = "Käytä päänäytön DPI asetuksia";
 "Use Files as Open File Dialog" = "Käytä Filesia avaa tiedosto -valintaikkunana";
-"Use MacFiles" = "Käytä MacFiles";
-"Use MacFiles for folder URLs?" = "Käytä MacFiles Ja URL-osoitteiden kanssa?";
-"Use MacFiles for folder URLs…" = "Käytä MacFiles URL-osoitteiden käyttöä varten ...";
+"Use Folders" = "Käytä Folders";
+"Use Folders for folder URLs?" = "Käytä Folders Ja URL-osoitteiden kanssa?";
+"Use Folders for folder URLs…" = "Käytä Folders URL-osoitteiden käyttöä varten ...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Käytä järjestelmän asetusta";
 "UseSystemSetting" = "Käytä järjestelmän asetusta";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "Arvo";
-"Verified host keys saved for MacFiles." = "Tarkistettujen avainten säilytys MacFiles.";
+"Verified host keys saved for Folders." = "Tarkistettujen avainten säilytys Folders.";
 "Version" = "Versio";
 "Version:" = "Versio:";
 "Vertical" = "Pystysuora";

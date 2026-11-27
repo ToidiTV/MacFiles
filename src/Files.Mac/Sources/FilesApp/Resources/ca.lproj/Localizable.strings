@@ -29,7 +29,7 @@
 "ACL updated." = "ACL actualitzat .";
 "AbortMergeAndSwitch" = "Avorta la fusió i canvia a «{0}»";
 "About" = "Quant a";
-"About MacFiles" = "Quant a MacFiles";
+"About Folders" = "Quant a Folders";
 "Accent color (hex)" = "Color d’accent (hex)";
 "Access" = "Accés";
 "Access Denied" = "Accés denegat";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Sol·licitar el propietari/grup...";
 "Apply this action to all conflicting items" = "Aplica aquesta acció a tots els elements conflictius";
 "ApplyToAllConflictingItems" = "Aplica aquesta acció a tots els elements conflictius";
-"Approve MacFiles in Login Items in System Settings." = "Aprovació MacFiles En els elements de l'enllaç en les configuracions del sistema.";
+"Approve Folders in Login Items in System Settings." = "Aprovació Folders En els elements de l'enllaç en les configuracions del sistema.";
 "Archive" = "Arxiu";
 "Archive attempts to write through a link or file: %1$@" = "L'arxiu intenta escriure a través d'un enllaç o arxiu: %1$@";
 "Archive contains an unsafe path: %1$@" = "L'arxiu conté un camí insegurat: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Imatge de fons";
 "Background image and status" = "Imatge de fons i estatus";
 "Background image opacity" = "Opacitat de la imatge de fons";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "El mode de fons manté l'icona de la barra de menú disponible per poder tornar a obrir MacFiles O deixar-ho de tot.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "El mode de fons manté l'icona de la barra de menú disponible per poder tornar a obrir Folders O deixar-ho de tot.";
 "Background preset" = "Previsió de fons";
 "BackgroundColor" = "Color de fons";
 "BackgroundImage" = "Imatge de fons";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "No podia obrir aquest arxiu";
 "Couldn’t open this location" = "No podia obrir aquesta ubicació";
 "Couldn’t resolve alias" = "No es pot resoldre l'aliatge";
-"Couldn’t restart MacFiles" = "No es podia reiniciar MacFiles";
+"Couldn’t restart Folders" = "No es podia reiniciar Folders";
 "Create" = "Crea";
 "Create 7z archive" = "Crea un arxiu 7z";
 "Create Library" = "Creació de la biblioteca";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Obre el fitxer de configuració a l'editor per defecte";
 "EditTags" = "Edició d'etiquetes";
 "EditTagsGroupDescription" = "Afegeix o elimina etiquetes de fitxer";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Les modificacions només s'apliquen a aquest article. canvis de propietat requereixen l'autorització del sistema existent; MacFiles No s’eleva a si mateix.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Les modificacions només s'apliquen a aquest article. canvis de propietat requereixen l'autorització del sistema existent; Folders No s’eleva a si mateix.";
 "Eject" = "Expulsa";
 "EjectNotificationBody" = "Ara es pot treure el dispositiu de manera segura de l'ordinador.";
 "EjectNotificationErrorDialogBody" = "Aquest dispositiu està en ús actualment. Tanqueu tots els programes, finestres o pestanyes que puguin estar utilitzant el dispositiu i torneu-ho a provar.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Agrupa en ordre descendent";
 "GroupItemsCount_Plural" = "{0} elements";
 "GroupItemsCount_Singular" = "{0} element";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git les operacions poden utilitzar un token d'accés GitHub emmagatzemat en el seu macOS KeychainSeleccionar els repositori i les autoritzacions en crear el token. Git L'autenticació es manté en ús quan no MacFiles El compte està guardat.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git les operacions poden utilitzar un token d'accés GitHub emmagatzemat en el seu macOS KeychainSeleccionar els repositori i les autoritzacions en crear el token. Git L'autenticació es manté en ús quan no Folders El compte està guardat.";
 "Hard Link" = "Línxols dur";
 "Hash value" = "Valor del resum";
 "HashValue" = "Valor del resum";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Elements fixats";
 "JumpListRecentGroupHeader" = "Recent";
 "KB" = "KB";
-"Keep MacFiles open" = "Mantenir MacFiles Obre";
+"Keep Folders open" = "Mantenir Folders Obre";
 "Keep both" = "Mantenir els dos";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Mantenir tots dos crea nombrosos noms. substituir moure versions anteriors a Trash i suposa Undo.";
 "Keep running after closing windows" = "Continua treballant després de tancar les finestres";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Selecció múltiple";
 "Music" = "Música";
 "Mute" = "Silencia";
-"My MacFiles theme" = "El meu MacFiles Tema";
+"My Folders theme" = "El meu Folders Tema";
 "My library" = "La meva biblioteca";
 "My search" = "La meva recerca";
 "Name" = "Nom:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Obre la finestra de propietats de l'Explorador de fitxers";
 "Open Files on Windows startup" = "Obre Fitxers en iniciar el Windows";
 "Open Login Items settings" = "Obertura de la configuració de l'element Login";
-"Open MacFiles" = "Obre MacFiles";
+"Open Folders" = "Obre Folders";
 "Open Release Notes" = "Obre les notes de la versió";
 "Open Storage Sense" = "Obre el sensor d'emmagatzematge";
 "Open System Settings for iCloud" = "El sistema obert per iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientació";
 "Original folder" = "Carpeta original";
 "Original location" = "Lloc original";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Els llocs originals es recorden per als articles eliminats per MacFilesI també en els llançaments.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Els llocs originals es recorden per als articles eliminats per FoldersI també en els llançaments.";
 "Original name" = "Nom original";
 "Original path" = "Ruta original";
 "Original path column" = "Columna de la ruta original";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Accés ràpid";
 "QuickAccess" = "Accés ràpid";
 "Quit" = "Tanca";
-"Quit MacFiles" = "Tanca MacFiles";
+"Quit Folders" = "Tanca Folders";
 "RAM Disk Drive" = "Unitat de disc RAM";
 "Rate us" = "Puntueu-nos";
 "RateUs" = "Puntueu-nos";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Canvia el nom";
 "Renaming" = "Renovació";
 "Renaming items" = "Renovació dels objectes";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Renovació o supressió d'un fitxer d'actualitzacions d'etiquetes guardats trobats per SpotlightEls arxius no indexats o inaccessibles poden conservar l'antic etiquetatge. Finder Utilitza el macOS paleta; els colors personalitzats i els IDs estables es mantenen per MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Renovació o supressió d'un fitxer d'actualitzacions d'etiquetes guardats trobats per SpotlightEls arxius no indexats o inaccessibles poden conservar l'antic etiquetatge. Finder Utilitza el macOS paleta; els colors personalitzats i els IDs estables es mantenen per Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Renovació o supressió d'un fitxer d'actualitzacions d'etiquetes guardats trobats per Spotlight. Els arxius no indexats o inaccessibles poden conservar l'antic tag. macOS La paleta.";
 "Reopen closed tab" = "Reobrir la taula tancada";
 "Reopen recently closed tab" = "Torna a obrir la pestanya tancada recentment";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Restableix els valors per defecte";
 "Resize columns to fit their content" = "Redimensiona les columnes per adaptar-les al seu contingut";
 "Restart" = "Reinicia";
-"Restart MacFiles" = "Reinicia MacFiles";
+"Restart Folders" = "Reinicia Folders";
 "RestartNotificationText.Text" = "L'aplicació s'ha de reiniciar per poder aplicar aquesta configuració. Voleu reiniciar l'aplicació?";
 "Restore" = "Restaura";
 "Restore All Items" = "Restaura tots els elements";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "El servidor va retornar un nom de fitxer segur o no recolzat.";
 "The server returned an unsupported directory listing. No transfer was started." = "El servidor va retornar una llista de directoris no recolzada. No es va iniciar cap transferència.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "El curtmetratge s'assenyalarà que %1$@El mateix fitxer objectiu no es modifica.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "La pantalla de la pantalla canvia el fons de la taula de taula mentre MacFiles Es torna a llançar quan s'activa. macOS Controlar el fons de pantalla de tancament separat.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "La pantalla de la pantalla canvia el fons de la taula de taula mentre Folders Es torna a llançar quan s'activa. macOS Controlar el fons de pantalla de tancament separat.";
 "The specified item name is invalid" = "El nom de l'element especificat no és vàlid";
 "The system script could not be compiled." = "El guió del sistema no es podia compilar.";
 "The system script could not be created." = "El guió del sistema no es podia crear.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Utilitza Copi o Extract per transferir continguts d'arxiu.";
 "Use DPI settings of the main monitor" = "Fer servir les opcions de DPI del monitor principal";
 "Use Files as Open File Dialog" = "Utilitza Files com a diàleg d'obertura de fitxers";
-"Use MacFiles" = "Utilitzar MacFiles";
-"Use MacFiles for folder URLs?" = "Utilitzar MacFiles Per a les URLs?";
-"Use MacFiles for folder URLs…" = "Utilitzar MacFiles Per a les URL de la carpeta...";
+"Use Folders" = "Utilitzar Folders";
+"Use Folders for folder URLs?" = "Utilitzar Folders Per a les URLs?";
+"Use Folders for folder URLs…" = "Utilitzar Folders Per a les URL de la carpeta...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Utilitza la configuració del sistema";
 "UseSystemSetting" = "Utilitza la configuració del sistema";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Vàlid des de:";
 "ValidTo" = "Vàlid fins al:";
 "Value" = "Valor";
-"Verified host keys saved for MacFiles." = "Les claus d'hostal comprovades s'han salvat per MacFiles.";
+"Verified host keys saved for Folders." = "Les claus d'hostal comprovades s'han salvat per Folders.";
 "Version" = "Versió";
 "Version:" = "Versió:";
 "Vertical" = "Vertical";

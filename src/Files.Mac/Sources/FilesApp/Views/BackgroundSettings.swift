@@ -6,9 +6,9 @@ import FilesShared
 struct BackgroundAppMenu: View {
     @Environment(\.openWindow) private var openWindow
     var body: some View {
-        Button(L10n.text("Open MacFiles")) { openWindow(id: "main"); NSApp.activate(ignoringOtherApps: true) }
+        Button(L10n.text("Open Folders")) { openWindow(id: "main"); NSApp.activate(ignoringOtherApps: true) }
         Divider()
-        Button(L10n.text("Quit MacFiles")) { NSApp.terminate(nil) }
+        Button(L10n.text("Quit Folders")) { NSApp.terminate(nil) }
     }
 }
 struct BackgroundSettings: View {
@@ -21,13 +21,13 @@ struct BackgroundSettings: View {
                 do {
                     if enabled { try SMAppService.mainApp.register() } else { try SMAppService.mainApp.unregister() }
                     login = SMAppService.mainApp.status == .enabled
-                    error = SMAppService.mainApp.status == .requiresApproval ? L10n.text("Approve MacFiles in Login Items in System Settings.") : ""
+                    error = SMAppService.mainApp.status == .requiresApproval ? L10n.text("Approve Folders in Login Items in System Settings.") : ""
                 } catch { self.error = error.localizedDescription; login = SMAppService.mainApp.status == .enabled }
             }))
             Button(L10n.text("Open Login Items settings")) { SMAppService.openSystemSettingsLoginItems() }
             Toggle(L10n.text("Keep running after closing windows"), isOn: $settings.preferences.closeToBackground)
             Toggle(L10n.text("Show menu bar icon"), isOn: $settings.preferences.showMenuBarIcon).disabled(settings.preferences.closeToBackground)
-            Text(L10n.text("Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it.")).font(.caption).foregroundStyle(.secondary)
+            Text(L10n.text("Background mode keeps the menu bar icon available so you can reopen Folders or quit it.")).font(.caption).foregroundStyle(.secondary)
             if !error.isEmpty { Text(error).font(.caption).textSelection(.enabled) }
         }
     }

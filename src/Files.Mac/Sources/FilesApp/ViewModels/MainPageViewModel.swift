@@ -425,9 +425,14 @@ import FilesStorage
     func refreshAll() { for tab in tabs { tab.primary.refresh(); tab.secondary?.refresh() } }
     func reveal() { NSWorkspace.shared.activateFileViewerSelecting(activePane.selectedItems.map(\.url)) }
     func terminal(at supplied: URL? = nil) {
-        guard let url = supplied ?? activePane.location,
-              let app = NSWorkspace.shared.urlForApplication(withBundleIdentifier: "com.apple.Terminal") else { return }
-        NSWorkspace.shared.open([url], withApplicationAt: app, configuration: NSWorkspace.OpenConfiguration())
+        guard let url = supplied ?? activePane.location else { return }
+        guard let app = NSWorkspace.shared.urlForApplication(withBundleIdentifier: "com.apple.Terminal") else {
+            alert("Couldn’t open Terminal", L10n.text("Terminal is unavailable."))
+            return
+        }
+        NSWorkspace.shared.open([url], withApplicationAt: app, configuration: NSWorkspace.OpenConfiguration()) { _, error in
+            if let error { Task { @MainActor in self.alert("Couldn’t open Terminal", error.localizedDescription) } }
+        }
     }
     func quickLook() {
         if handleVirtual("quickLook") { return }

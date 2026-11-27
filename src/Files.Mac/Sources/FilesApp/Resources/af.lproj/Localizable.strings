@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Die update.";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "Oor";
-"About MacFiles" = "Oor MacFiles";
+"About Folders" = "Oor Folders";
 "Accent color (hex)" = "Die kleur (hex)";
 "Access" = "Toegang";
 "Access Denied" = "Toegang Geweier";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Die werknemer / groep ...";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "goedkeuring MacFiles in Login items in die stelsel instellings.";
+"Approve Folders in Login Items in System Settings." = "goedkeuring Folders in Login items in die stelsel instellings.";
 "Archive" = "Archief";
 "Archive attempts to write through a link or file: %1$@" = "Archief probeer om te skryf deur middel van 'n skakel of bestand: %1$@";
 "Archive contains an unsafe path: %1$@" = "Archief bevat 'n onveilig pad: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "agtergrond beeld";
 "Background image and status" = "Die beeld en status van die agtergrond";
 "Background image opacity" = "Die beeld opaciteit";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Background modus hou die menu bar-ikone beskikbaar, sodat jy weer kan open MacFiles Of verlaat dit.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Background modus hou die menu bar-ikone beskikbaar, sodat jy weer kan open Folders Of verlaat dit.";
 "Background preset" = "Oor die achtergrond";
 "BackgroundColor" = "Background color";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Ek kon nie hierdie bestand oopmaak nie.";
 "Couldn’t open this location" = "Ek kon hierdie plek nie oopmaak nie.";
 "Couldn’t resolve alias" = "Ek kan nie 'n alias oplos nie.";
-"Couldn’t restart MacFiles" = "Kan nie weer begin nie MacFiles";
+"Couldn’t restart Folders" = "Kan nie weer begin nie Folders";
 "Create" = "Skep";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Skep biblioteek";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "Redigeer lêermerkers";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Editeer geld slegs vir hierdie item. Eigentyn verander vereis bestaande stelselvergunning; MacFiles Hy verhoog nie homself nie.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Editeer geld slegs vir hierdie item. Eigentyn verander vereis bestaande stelselvergunning; Folders Hy verhoog nie homself nie.";
 "Eject" = "Ontkoppel";
 "EjectNotificationBody" = "Die toestel kan nou veilig van die rekenaar verwyder word.";
 "EjectNotificationErrorDialogBody" = "Hierdie toestel word tans gebruik. Sluit enige programme, vensters of duimgidse wat die toestel kan gebruik, en probeer dan weer.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Group in descending order";
 "GroupItemsCount_Plural" = "{0} items";
 "GroupItemsCount_Singular" = "{0} item";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git Operasies kan 'n GitHub-toegang token gebruik wat in jou macOS Keychain. Selek die repositories en toestemmings wanneer die token skep. Git Die authenticatie bly in gebruik wanneer nie MacFiles Die rekening is gered.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git Operasies kan 'n GitHub-toegang token gebruik wat in jou macOS Keychain. Selek die repositories en toestemmings wanneer die token skep. Git Die authenticatie bly in gebruik wanneer nie Folders Die rekening is gered.";
 "Hard Link" = "Harde link";
 "Hash value" = "Huts-waarde";
 "HashValue" = "Huts-waarde";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Pinned items";
 "JumpListRecentGroupHeader" = "Onlangse";
 "KB" = "KB";
-"Keep MacFiles open" = "Hou die MacFiles Maak oop";
+"Keep Folders open" = "Hou die Folders Maak oop";
 "Keep both" = "Hou beide";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Behoud beide skep getal name. vervang verplaas vorige versies na Trash en ondersteun Undo. Folders word as geheel vervang.";
 "Keep running after closing windows" = "Gaan na die sluiting van die venster";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "Musiek";
 "Mute" = "Mute";
-"My MacFiles theme" = "My MacFiles Tema";
+"My Folders theme" = "My Folders Tema";
 "My library" = "My bibliotheek";
 "My search" = "My soek";
 "Name" = "Naam";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "Open Login items instellings";
-"Open MacFiles" = "Maak oop MacFiles";
+"Open Folders" = "Maak oop Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Maak Storage Sense Oop";
 "Open System Settings for iCloud" = "Open die stelsel voor iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Oriëntasie";
 "Original folder" = "Oorspronklike omslag";
 "Original location" = "Oorspronklike plek";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Oorspronklike plekke word herinner vir items wat deur MacFilesInclusief in die hele begin.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Oorspronklike plekke word herinner vir items wat deur FoldersInclusief in die hele begin.";
 "Original name" = "Oorspronklike naam";
 "Original path" = "Oorspronklike pad";
 "Original path column" = "Oorspronklike pad kolom";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Snelle toegang";
 "QuickAccess" = "Quick access";
 "Quit" = "Quit";
-"Quit MacFiles" = "Verwyder MacFiles";
+"Quit Folders" = "Verwyder Folders";
 "RAM Disk Drive" = "RAM Skyfaandrywer";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Hernoem";
 "Renaming" = "Renameer";
 "Renaming items" = "Renameer die items";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Renameer of verwyder 'n bewaarde tag-update-bestande wat deur SpotlightOnindexed of ontoeganklike bestande kan die ou tag bewaar. Finder Gebruik die macOS palette; aangepaste kleur en stabiele ID's word bewaar deur MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Renameer of verwyder 'n bewaarde tag-update-bestande wat deur SpotlightOnindexed of ontoeganklike bestande kan die ou tag bewaar. Finder Gebruik die macOS palette; aangepaste kleur en stabiele ID's word bewaar deur Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Renameer of verwyder 'n bewaarde tag-update-bestande wat deur Spotlight. Unindexed of inaccessible files kan die ou tag bewaar. macOS die palet.";
 "Reopen closed tab" = "Open weer gesloten tab";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "weer begin MacFiles";
+"Restart Folders" = "weer begin Folders";
 "RestartNotificationText.Text" = "Die toepassing moet herbegin word om hierdie instellings toe te pas, wil jy die program herbegin?";
 "Restore" = "Restore";
 "Restore All Items" = "Restore All Items";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Die server het 'n onveilig of ongedekte filenaam teruggekeer.";
 "The server returned an unsupported directory listing. No transfer was started." = "Die server het 'n on ondersteunde direktorieliste teruggekeer. Geen transfer is begin nie.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Die kortstel sal aangee dat %1$@Die doelbestand self is nie gewijzig nie.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Die slideshow verander desktop wallpaper terwyl MacFiles Dit begin weer op die start wanneer dit geopend is. macOS die vergrendeling van die skerm wallpaper gesonder.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Die slideshow verander desktop wallpaper terwyl Folders Dit begin weer op die start wanneer dit geopend is. macOS die vergrendeling van die skerm wallpaper gesonder.";
 "The specified item name is invalid" = "The specified item name is invalid";
 "The system script could not be compiled." = "Die skrip van die stelsel kon nie samel word nie.";
 "The system script could not be created." = "Die skrip van die stelsel kon nie gemaak word nie.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Gebruik Kopieer of Ekstrak om archiefinhoud te verskaf.";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Gebruik Files as oop lêerdialoog";
-"Use MacFiles" = "Gebruik MacFiles";
-"Use MacFiles for folder URLs?" = "Gebruik MacFiles Vir die URL?";
-"Use MacFiles for folder URLs…" = "Gebruik MacFiles Vir die URL-folder ...";
+"Use Folders" = "Gebruik Folders";
+"Use Folders for folder URLs?" = "Gebruik Folders Vir die URL?";
+"Use Folders for folder URLs…" = "Gebruik Folders Vir die URL-folder ...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Use system setting";
 "UseSystemSetting" = "Use system setting";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Geldig vanaf:";
 "ValidTo" = "Geldig tot:";
 "Value" = "waarde";
-"Verified host keys saved for MacFiles." = "Gevestigde host sleutels gered vir MacFiles.";
+"Verified host keys saved for Folders." = "Gevestigde host sleutels gered vir Folders.";
 "Version" = "Weergawe";
 "Version:" = "Weergawe:";
 "Vertical" = "Vertical";

@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Ажуриран је";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "О апликацији";
-"About MacFiles" = "О апликацији MacFiles";
+"About Folders" = "О апликацији Folders";
 "Accent color (hex)" = "Цвет акцента (хекс)";
 "Access" = "Приступ";
 "Access Denied" = "Забрањен приступ";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Пријавите власника / групе ...";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "одобрење MacFiles у Логин Елементи у системским подешавањама.";
+"Approve Folders in Login Items in System Settings." = "одобрење Folders у Логин Елементи у системским подешавањама.";
 "Archive" = "Архиве";
 "Archive attempts to write through a link or file: %1$@" = "Архив покушава да пише кроз линк или датотеку: %1$@";
 "Archive contains an unsafe path: %1$@" = "Архиве садрже несигуран пут: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "позадина слика";
 "Background image and status" = "Слика и статус позадине";
 "Background image opacity" = "Оптимистична слика позадине";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "У позадини режим држи икону мени бар доступан тако да можете поново отворити MacFiles Ili ga zaustavite.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "У позадини режим држи икону мени бар доступан тако да можете поново отворити Folders Ili ga zaustavite.";
 "Background preset" = "Претходни Чланак Пресета";
 "BackgroundColor" = "Позадинска боја";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Ne mogu da otvoriš ovaj datoteku";
 "Couldn’t open this location" = "Не могу отворити ову локацију";
 "Couldn’t resolve alias" = "Ne mogu da rešim alija";
-"Couldn’t restart MacFiles" = "Ne mogu da ponovo pokrenem MacFiles";
+"Couldn’t restart Folders" = "Ne mogu da ponovo pokrenem Folders";
 "Create" = "Креирај";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Create Library";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "Измени ознаке";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Редакти се примењују само на овај став. промене власништва захтевају постојећи системски дозвола; MacFiles Ne podiže se.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Редакти се примењују само на овај став. промене власништва захтевају постојећи системски дозвола; Folders Ne podiže se.";
 "Eject" = "Екзекуција";
 "EjectNotificationBody" = "Сада можете уклонити уређај из рачунара.";
 "EjectNotificationErrorDialogBody" = "Овај уређај је тренутно у употреби. Затворите било које програме који можда користе уређај, потом покушајте поново.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Group in descending order";
 "GroupItemsCount_Plural" = "{0} датотеке";
 "GroupItemsCount_Singular" = "{0} датотека";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "ХТТПС Git операције могу користити GitHub приступ токен сачуван у вашем macOS Keychain. Изаберите репозиторије и дозволе приликом креирања токена. Git Аутентификација остаје у употреби када није MacFiles Списак је спасен.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "ХТТПС Git операције могу користити GitHub приступ токен сачуван у вашем macOS Keychain. Изаберите репозиторије и дозволе приликом креирања токена. Git Аутентификација остаје у употреби када није Folders Списак је спасен.";
 "Hard Link" = "Тешка веза";
 "Hash value" = "Hash value";
 "HashValue" = "Hash value";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Pinned items";
 "JumpListRecentGroupHeader" = "Недавно";
 "KB" = "KB";
-"Keep MacFiles open" = "Држите MacFiles Отвори";
+"Keep Folders open" = "Држите Folders Отвори";
 "Keep both" = "Држите оба";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Држите оба креира бројне имена. Замена премешта претходне верзије на Траш и подржава Ундо.";
 "Keep running after closing windows" = "Nastavite da radite posle zatvaranja prozora";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "Музика";
 "Mute" = "Mute";
-"My MacFiles theme" = "Мој MacFiles Изглед";
+"My Folders theme" = "Мој Folders Изглед";
 "My library" = "Моја библиотека";
 "My search" = "Моја претрага";
 "Name" = "Име";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "Отворени логин ставке подешавања";
-"Open MacFiles" = "Отвори MacFiles";
+"Open Folders" = "Отвори Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Отвори подешавања Storage Sense";
 "Open System Settings for iCloud" = "Отворени систем подешавања за iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Оријентација";
 "Original folder" = "Original folder";
 "Original location" = "Оригинална локација";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Оригиналне локације се запамћују за предмете који су избрисани од стране MacFilesУкључујући и на пуњењу.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Оригиналне локације се запамћују за предмете који су избрисани од стране FoldersУкључујући и на пуњењу.";
 "Original name" = "Оригинални назив";
 "Original path" = "Original path";
 "Original path column" = "Original path column";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Брзи приступ";
 "QuickAccess" = "Quick access";
 "Quit" = "Quit";
-"Quit MacFiles" = "Излазак MacFiles";
+"Quit Folders" = "Излазак Folders";
 "RAM Disk Drive" = "RAM Disk Drive";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Преименовање";
 "Renaming" = "Ренеминг";
 "Renaming items" = "Реновирање предмета";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Реновирање или уклањање сачуване таг ажурирања датотеке пронађене од стране SpotlightНеиндексирани или недоступни датотеке могу задржати стару ознаку. Finder Користите је macOS палете; прилагођене боје и стабилни ИД се задржавају од стране MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Реновирање или уклањање сачуване таг ажурирања датотеке пронађене од стране SpotlightНеиндексирани или недоступни датотеке могу задржати стару ознаку. Finder Користите је macOS палете; прилагођене боје и стабилни ИД се задржавају од стране Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Реновирање или уклањање сачуване таг ажурирања датотеке пронађене од стране SpotlightНеиндексирани или недоступни датотеке могу задржати стару ознаку. macOS Палету је";
 "Reopen closed tab" = "Поново отварање затвореног таб";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "Поново покретање MacFiles";
+"Restart Folders" = "Поново покретање Folders";
 "RestartNotificationText.Text" = "Потребно је поново покренути програм како бисте применили ова подешавања. Да ли желите да поново покренете програм?";
 "Restore" = "Restore";
 "Restore All Items" = "Restore All Items";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Сервер је вратио несигурно или неподржено име датотеке.";
 "The server returned an unsupported directory listing. No transfer was started." = "Сервер је вратио неподржан листу директоријума. није почео пренос.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Краткост ће указивати на %1$@Сама циљна датотека се не мења.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow menja desktop pozadinu dok MacFiles Поново се покреће када је у стању. macOS Контролише позадину за закључак екрана одвојено.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow menja desktop pozadinu dok Folders Поново се покреће када је у стању. macOS Контролише позадину за закључак екрана одвојено.";
 "The specified item name is invalid" = "The specified item name is invalid";
 "The system script could not be compiled." = "Системски сценарио се не може саставити.";
 "The system script could not be created." = "Системски сценарио се није могао створити.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Користите копирање или екстракт да бисте пренели архивни садржај.";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Use Files as Open File Dialog";
-"Use MacFiles" = "Употреба MacFiles";
-"Use MacFiles for folder URLs?" = "Употреба MacFiles За URL фасцикла?";
-"Use MacFiles for folder URLs…" = "Употреба MacFiles За URL фасцикле ...";
+"Use Folders" = "Употреба Folders";
+"Use Folders for folder URLs?" = "Употреба Folders За URL фасцикла?";
+"Use Folders for folder URLs…" = "Употреба Folders За URL фасцикле ...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Користи системска подешавања";
 "UseSystemSetting" = "Користи системска подешавања";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "Вредност";
-"Verified host keys saved for MacFiles." = "Верификовани хостинг кључеви спасени за MacFiles.";
+"Verified host keys saved for Folders." = "Верификовани хостинг кључеви спасени за Folders.";
 "Version" = "Верзија";
 "Version:" = "Верзија:";
 "Vertical" = "Vertical";

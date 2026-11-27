@@ -1,0 +1,34 @@
+.stats {max-width:1120px;font-variant-numeric:tabular-nums}
+.stats header {padding-block:18px;border-bottom:1px solid var(--rule)}
+.stats main {padding:clamp(28px,5vw,64px) 0 44px}
+.stats h1 {font-size:clamp(2.2rem,5vw,4rem);margin:0;line-height:1.06}
+.stats h2 {font-size:clamp(1.25rem,2.2vw,1.65rem);line-height:1.25;margin:0}
+.stats-heading,.stats-controls {display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.stats-heading a, .stats summary {color:var(--blue)}
+.stats section {margin:30px 0 0;padding-top:24px;border-top:1px solid var(--rule)}
+.stats-controls>div {display:flex;gap:12px;flex-wrap:wrap}
+.stats label {display:grid;gap:3px;font-size:.8rem;color:var(--muted)}
+.stats select,.stats #retry {font:inherit;color:var(--ink);background:white;border:1px solid #a2adbd;border-radius:6px;padding:7px}
+.stats p {color:var(--muted);margin:8px 0 16px}
+.stats #stats-status:empty {display:none}
+.stats #plot svg {display:block;width:100%;overflow:visible}
+.stats svg text {fill:var(--muted);font:12px system-ui}
+.stats .gridline {stroke:var(--rule)}
+.stats .area {fill:#e2eafa}
+.stats .trendline {stroke:var(--blue);fill:none;stroke-width:2.4}
+.stats .point {fill:var(--blue)}
+.stats summary {cursor:pointer;padding:8px 0;width:fit-content}
+.stats table {width:100%;border-collapse:collapse;font-size:.9rem}
+.stats td,.stats th {border-bottom:1px solid var(--rule);padding:8px 0;text-align:right}
+.stats td:first-child,.stats th:first-child {text-align:left}
+.stats .breakdowns {display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.stats .source {display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;margin:12px 0;font-size:.9rem}
+.stats progress {grid-column:1/-1;appearance:none;width:100%;height:6px;border:0;border-radius:4px;background:#dde4ee;overflow:hidden}
+.stats progress::-webkit-progress-bar {background:#dde4ee}
+.stats progress::-webkit-progress-value {background:var(--blue)}
+.stats progress::-moz-progress-bar {background:var(--blue)}
+.stats dl {display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stats dt {color:var(--muted);font-size:.85rem}
+.stats dd {margin:0;font-size:1.75rem;font-weight:600}
+.stats .stats-note {font-size:.82rem}
+@media(max-width:700px){.stats .breakdowns{display:block}.stats dl{grid-template-columns:repeat(2,1fr)}.stats-controls{align-items:start}.stats .brand{font-size:1rem}}

@@ -19,7 +19,7 @@ struct SettingsCategory: Identifiable {
             "Folders": ["Browsing", "Smooth scrolling", "File information", "Size units", "Confirmations", "Confirm moving files to Trash", "Natural language search", "Libraries"],
             "Developer tools": ["IDE", "GitHub account"],
             "Advanced": ["Filename extensions", "Launch at login", "Thumbnails", "Show thumbnails", "macOS integration", "File operations"],
-            "Tags": ["Tags", "Manage tags", "Tag name"], "About": ["About MacFiles"]
+            "Tags": ["Tags", "Manage tags", "Tag name"], "About": ["About Folders"]
         ]
         return sections[category, default: []].contains(section)
     }

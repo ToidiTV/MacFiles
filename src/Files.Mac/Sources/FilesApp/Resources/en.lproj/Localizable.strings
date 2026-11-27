@@ -29,7 +29,7 @@
 "ACL updated." = "ACL updated.";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "About";
-"About MacFiles" = "About MacFiles";
+"About Folders" = "About Folders";
 "Accent color (hex)" = "Accent color (hex)";
 "Access" = "Access";
 "Access Denied" = "Access Denied";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Apply owner/group…";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "Approve MacFiles in Login Items in System Settings.";
+"Approve Folders in Login Items in System Settings." = "Approve Folders in Login Items in System Settings.";
 "Archive" = "Archive";
 "Archive attempts to write through a link or file: %1$@" = "Archive attempts to write through a link or file: %1$@";
 "Archive contains an unsafe path: %1$@" = "Archive contains an unsafe path: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Background image";
 "Background image and status" = "Background image and status";
 "Background image opacity" = "Background image opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Background mode keeps the menu bar icon available so you can reopen Folders or quit it.";
 "Background preset" = "Background preset";
 "BackgroundColor" = "Background color";
 "BackgroundImage" = "Background image";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Couldn’t open this file";
 "Couldn’t open this location" = "Couldn’t open this location";
 "Couldn’t resolve alias" = "Couldn’t resolve alias";
-"Couldn’t restart MacFiles" = "Couldn’t restart MacFiles";
+"Couldn’t restart Folders" = "Couldn’t restart Folders";
 "Create" = "Create";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Create Library";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "Edit tags";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself.";
 "Eject" = "Eject";
 "EjectNotificationBody" = "The device can now be safely removed from the computer.";
 "EjectNotificationErrorDialogBody" = "This device is currently in use. Close any programs, windows or tabs that might be using the device, and then try again.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Group in descending order";
 "GroupItemsCount_Plural" = "{0} items";
 "GroupItemsCount_Singular" = "{0} item";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved.";
 "Hard Link" = "Hard Link";
 "Hash value" = "Hash value";
 "HashValue" = "Hash value";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Pinned items";
 "JumpListRecentGroupHeader" = "Recent";
 "KB" = "KB";
-"Keep MacFiles open" = "Keep MacFiles open";
+"Keep Folders open" = "Keep Folders open";
 "Keep both" = "Keep both";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole.";
 "Keep running after closing windows" = "Keep running after closing windows";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "Music";
 "Mute" = "Mute";
-"My MacFiles theme" = "My MacFiles theme";
+"My Folders theme" = "My Folders theme";
 "My library" = "My library";
 "My search" = "My search";
 "Name" = "Name";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Open File Explorer properties window";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "Open Login Items settings";
-"Open MacFiles" = "Open MacFiles";
+"Open Folders" = "Open Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "Open Storage Sense";
 "Open System Settings for iCloud" = "Open System Settings for iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientation";
 "Original folder" = "Original folder";
 "Original location" = "Original location";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Original locations are remembered for items deleted by MacFiles, including across launches.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Original locations are remembered for items deleted by Folders, including across launches.";
 "Original name" = "Original name";
 "Original path" = "Original path";
 "Original path column" = "Original path column";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Quick access";
 "QuickAccess" = "Quick access";
 "Quit" = "Quit";
-"Quit MacFiles" = "Quit MacFiles";
+"Quit Folders" = "Quit Folders";
 "RAM Disk Drive" = "RAM Disk Drive";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Rename…";
 "Renaming" = "Renaming";
 "Renaming items" = "Renaming items";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette.";
 "Reopen closed tab" = "Reopen closed tab";
 "Reopen recently closed tab" = "Reopen recently closed tab";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "Restart MacFiles";
+"Restart Folders" = "Restart Folders";
 "RestartNotificationText.Text" = "The application needs to be restarted in order to apply these settings, would you like to restart the app?";
 "Restore" = "Restore";
 "Restore All Items" = "Restore All Items";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "The server returned an unsafe or unsupported filename.";
 "The server returned an unsupported directory listing. No transfer was started." = "The server returned an unsupported directory listing. No transfer was started.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "The shortcut will point to %1$@. The target file itself is not modified.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately.";
 "The specified item name is invalid" = "The specified item name is invalid";
 "The system script could not be compiled." = "The system script could not be compiled.";
 "The system script could not be created." = "The system script could not be created.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Use Copy or Extract to transfer archive contents.";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Use Files as Open File Dialog";
-"Use MacFiles" = "Use MacFiles";
-"Use MacFiles for folder URLs?" = "Use MacFiles for folder URLs?";
-"Use MacFiles for folder URLs…" = "Use MacFiles for folder URLs…";
+"Use Folders" = "Use Folders";
+"Use Folders for folder URLs?" = "Use Folders for folder URLs?";
+"Use Folders for folder URLs…" = "Use Folders for folder URLs…";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Use system setting";
 "UseSystemSetting" = "Use system setting";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid from:";
 "ValidTo" = "Valid to:";
 "Value" = "Value";
-"Verified host keys saved for MacFiles." = "Verified host keys saved for MacFiles.";
+"Verified host keys saved for Folders." = "Verified host keys saved for Folders.";
 "Version" = "Version";
 "Version:" = "Version:";
 "Vertical" = "Vertical";
@@ -3416,7 +3416,7 @@
 "Show .app" = "Show .app";
 "Add extension" = "Add extension";
 "The previous folder viewer is no longer installed." = "The previous folder viewer is no longer installed.";
-"In Finder, select a folder and choose Services → Open in MacFiles." = "In Finder, select a folder and choose Services → Open in MacFiles.";
+"In Finder, select a folder and choose Services → Open in Folders." = "In Finder, select a folder and choose Services → Open in Folders.";
 "Touch" = "Touch";
 "Touch selection" = "Touch selection";
 "Keep previous selection between finger drags" = "Keep previous selection between finger drags";
@@ -3429,8 +3429,14 @@
 "Selected files only" = "Selected files only";
 "Short" = "Short";
 "Long" = "Long";
-"Copy MacFiles folder link" = "Copy MacFiles folder link";
-"macOS declined the folder viewer change. Use Copy MacFiles folder link in Settings to open this folder directly in MacFiles." = "macOS declined the folder viewer change. Use Copy MacFiles folder link in Settings to open this folder directly in MacFiles.";
-"Use MacFiles for Show in Finder" = "Use MacFiles for Show in Finder";
+"Copy Folders folder link" = "Copy Folders folder link";
+"macOS declined the folder viewer change. Use Copy Folders folder link in Settings to open this folder directly in Folders." = "macOS declined the folder viewer change. Use Copy Folders folder link in Settings to open this folder directly in Folders.";
+"Use Folders for Show in Finder" = "Use Folders for Show in Finder";
 "macOS could not save the file viewer preference." = "macOS could not save the file viewer preference.";
-"Applies to apps that consult the macOS file viewer preference. Reopen those apps after changing it. For a folder in Finder, choose Services → Open in MacFiles." = "Applies to apps that consult the macOS file viewer preference. Reopen those apps after changing it. For a folder in Finder, choose Services → Open in MacFiles.";
+"Applies to apps that consult the macOS file viewer preference. Reopen those apps after changing it. For a folder in Finder, choose Services → Open in Folders." = "Applies to apps that consult the macOS file viewer preference. Reopen those apps after changing it. For a folder in Finder, choose Services → Open in Folders.";
+"Edit address · ⌘L. Type /t to open Terminal here, or /t cd <folder path>." = "Edit address · ⌘L. Type /t to open Terminal here, or /t cd <folder path>.";
+"Use /t or /t cd <folder path>." = "Use /t or /t cd <folder path>.";
+"Enter a local folder path after /t cd." = "Enter a local folder path after /t cd.";
+"Couldn’t open Terminal" = "Couldn’t open Terminal";
+"Terminal is unavailable." = "Terminal is unavailable.";
+"Choose a folder." = "Choose a folder.";

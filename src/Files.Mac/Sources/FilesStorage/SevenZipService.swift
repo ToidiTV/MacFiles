@@ -4,8 +4,15 @@ import FilesShared
 public enum SevenZipService {
     public static var executable: URL {
         let bundled = Bundle.main.bundleURL.appendingPathComponent("Contents/Resources/Tools/7zz")
-        if FileManager.default.isExecutableFile(atPath: bundled.path) { return bundled }
-        return URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Tools/7zz")
+        if Bundle.main.bundleURL.pathExtension == "app" || FileManager.default.isExecutableFile(atPath: bundled.path) { return bundled }
+        let testBundle = Bundle.allBundles.first { $0.bundleURL.pathExtension == "xctest" }
+        var directory = (testBundle ?? Bundle.main).bundleURL.standardizedFileURL
+        while directory.path != "/" && !directory.path.isEmpty {
+            let candidate = directory.appendingPathComponent("Tools/7zz")
+            if FileManager.default.isExecutableFile(atPath: candidate.path) { return candidate }
+            directory = directory.deletingLastPathComponent()
+        }
+        return bundled
     }
     private static func input(_ password: String) throws -> Data? {
         guard !password.contains("\n"), !password.contains("\r"), !password.contains("\0") else { throw ArchiveFailure("Archive passwords cannot contain line breaks or NUL characters.") }

@@ -29,7 +29,7 @@
 "ACL updated." = "ACL Aktualizováno";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "O aplikaci";
-"About MacFiles" = "O aplikaci MacFiles";
+"About Folders" = "O aplikaci Folders";
 "Accent color (hex)" = "Akcentní barva (hex)";
 "Access" = "Přístup";
 "Access Denied" = "Přístup odepřen";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Vlastník / skupina ...";
 "Apply this action to all conflicting items" = "Použít tuto akci na všechny konfliktní položky";
 "ApplyToAllConflictingItems" = "Použít tuto akci na všechny konfliktní položky";
-"Approve MacFiles in Login Items in System Settings." = "schválení MacFiles v Login položky v nastavení systému.";
+"Approve Folders in Login Items in System Settings." = "schválení Folders v Login položky v nastavení systému.";
 "Archive" = "Archivy";
 "Archive attempts to write through a link or file: %1$@" = "Archivy se snaží psát prostřednictvím odkazu nebo souboru: %1$@";
 "Archive contains an unsafe path: %1$@" = "Archiv obsahuje nejistou cestu: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Obrázek pozadí";
 "Background image and status" = "Pozadí image a status";
 "Background image opacity" = "Opacita obrazu pozadí";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "V režimu pozadí je ikona menu k dispozici, takže můžete znovu otevřít MacFiles Nebo ji přestat.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "V režimu pozadí je ikona menu k dispozici, takže můžete znovu otevřít Folders Nebo ji přestat.";
 "Background preset" = "Předpověď pozadí";
 "BackgroundColor" = "Barva pozadí";
 "BackgroundImage" = "Obrázek pozadí";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Nemohla jsem tento soubor otevřít";
 "Couldn’t open this location" = "Nemohla by se otevřít tato lokalita";
 "Couldn’t resolve alias" = "Nemohlo by se vypořádat s alias";
-"Couldn’t restart MacFiles" = "Nemohlo by se restartovat MacFiles";
+"Couldn’t restart Folders" = "Nemohlo by se restartovat Folders";
 "Create" = "Vytvořit";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "Vytvořit Knihovnu";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Otevřít soubor s nastavením ve výchozím editoru";
 "EditTags" = "Upravit štítky";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Změny vlastnictví vyžadují stávající systémové povolení; MacFiles Nenechá se zvýšit.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Změny vlastnictví vyžadují stávající systémové povolení; Folders Nenechá se zvýšit.";
 "Eject" = "Odpojit";
 "EjectNotificationBody" = "Zařízení může být nyní bezpečně odebráno z počítače.";
 "EjectNotificationErrorDialogBody" = "Zařízení je v současné době používáno. Zavřete všechny programy, okna nebo karty které mohou používat zařízení, poté to zkuste znovu.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Seskupit sestupně";
 "GroupItemsCount_Plural" = "{0} položky";
 "GroupItemsCount_Singular" = "{0} položka";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git operace mohou používat token přístupu GitHub uložený ve vašem macOS Keychain.Vybírejte záložky a povolení při vytváření tokenu. Git Využívá se autentifikace, pokud není MacFiles Účet je zachráněn.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git operace mohou používat token přístupu GitHub uložený ve vašem macOS Keychain.Vybírejte záložky a povolení při vytváření tokenu. Git Využívá se autentifikace, pokud není Folders Účet je zachráněn.";
 "Hard Link" = "tvrdý link";
 "Hash value" = "Hodnota haše";
 "HashValue" = "Hodnota haše";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Připnuté položky";
 "JumpListRecentGroupHeader" = "Nedávné";
 "KB" = "KB";
-"Keep MacFiles open" = "Držte MacFiles Otevřít";
+"Keep Folders open" = "Držte Folders Otevřít";
 "Keep both" = "Udržujte oba";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Udržujte obě vytváří číselné jména. nahrazení přemístí předchozí verze na Trash a podporuje Undo.";
 "Keep running after closing windows" = "Pokračujte v provozu po zavření oken";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Vícenásobný výběr";
 "Music" = "Hudba";
 "Mute" = "Mute";
-"My MacFiles theme" = "Můj MacFiles Motiv";
+"My Folders theme" = "Můj Folders Motiv";
 "My library" = "Moje knihovna";
 "My search" = "Moje vyhledávání";
 "Name" = "Název:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Otevřít okno vlastností Průzkumníka souborů";
 "Open Files on Windows startup" = "Otevřít aplikaci Files při spuštění systému Windows";
 "Open Login Items settings" = "Otevřete nastavení položek Login";
-"Open MacFiles" = "Otevřít MacFiles";
+"Open Folders" = "Otevřít Folders";
 "Open Release Notes" = "Zobrazit poznámky k vydání";
 "Open Storage Sense" = "Otevřít úložiště";
 "Open System Settings for iCloud" = "Otevřené nastavení systému pro iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientace";
 "Original folder" = "Původní složka";
 "Original location" = "Původní umístění";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Původní místa jsou zapamatovány pro položky, které byly odstraněny MacFilesA to i v průběhu startů.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Původní místa jsou zapamatovány pro položky, které byly odstraněny FoldersA to i v průběhu startů.";
 "Original name" = "Originální název";
 "Original path" = "Původní cesta";
 "Original path column" = "Původní sloupce cesty";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Rychlý přístup";
 "QuickAccess" = "Rychlý přístup";
 "Quit" = "Odejít";
-"Quit MacFiles" = "Odejít MacFiles";
+"Quit Folders" = "Odejít Folders";
 "RAM Disk Drive" = "RAM disk";
 "Rate us" = "Ohodnoťte nás";
 "RateUs" = "Ohodnoťte nás";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Přejmenovat";
 "Renaming" = "renomované";
 "Renaming items" = "Renovace položek";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Zrušení nebo odstranění uložených souborů aktualizací tag nalezených SpotlightNeindexované nebo nedostupné soubory mohou uchovávat starou značku. Finder Používá se macOS paleta; nastavené barvy a stabilní ID jsou zachovány MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Zrušení nebo odstranění uložených souborů aktualizací tag nalezených SpotlightNeindexované nebo nedostupné soubory mohou uchovávat starou značku. Finder Používá se macOS paleta; nastavené barvy a stabilní ID jsou zachovány Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Zrušení nebo odstranění uložených souborů aktualizací tag nalezených Spotlight. Unindexované nebo nedostupné soubory mohou uchovávat starou značku. macOS A paleta.";
 "Reopen closed tab" = "Znovu otevřít zavřené tabulky";
 "Reopen recently closed tab" = "Znovu otevřít nedávno zavřenou kartu";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restartovat";
-"Restart MacFiles" = "Restartovat MacFiles";
+"Restart Folders" = "Restartovat Folders";
 "RestartNotificationText.Text" = "Aplikace musí být restartována, aby se uplatnila tato nastavení, chcete aplikaci restartovat?";
 "Restore" = "Obnovit";
 "Restore All Items" = "Obnovit všechny položky";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Server vrátil nejistý nebo nepodporovaný název souboru.";
 "The server returned an unsupported directory listing. No transfer was started." = "Server vrátil nepodporovaný seznam adresáře. žádný převod nebyl zahájen.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Zkratka bude ukazovat na %1$@Samotný cílový soubor není upraven.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow mění desktop tapetu při MacFiles je v provozu. obnovuje spuštění, když je aktivován. macOS Ovládá pozadí obrazovky odděleně.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Slideshow mění desktop tapetu při Folders je v provozu. obnovuje spuštění, když je aktivován. macOS Ovládá pozadí obrazovky odděleně.";
 "The specified item name is invalid" = "Zadaný název položky je neplatný";
 "The system script could not be compiled." = "Systémový skript nelze sestavit.";
 "The system script could not be created." = "Systémový skript nelze vytvořit.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Použijte kopírování nebo extrahování k přenosu obsahu archivu.";
 "Use DPI settings of the main monitor" = "Použít nastavení DPI hlavního monitoru";
 "Use Files as Open File Dialog" = "Použít Files v dialogu otevření souboru";
-"Use MacFiles" = "Použití MacFiles";
-"Use MacFiles for folder URLs?" = "Použití MacFiles Pro mapy URL?";
-"Use MacFiles for folder URLs…" = "Použití MacFiles Pro mapy URL...";
+"Use Folders" = "Použití Folders";
+"Use Folders for folder URLs?" = "Použití Folders Pro mapy URL?";
+"Use Folders for folder URLs…" = "Použití Folders Pro mapy URL...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Použít systémové nastavení";
 "UseSystemSetting" = "Použít systémové nastavení";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Platné od:";
 "ValidTo" = "Platné do:";
 "Value" = "hodnota";
-"Verified host keys saved for MacFiles." = "ověřené hostovací klíče jsou uloženy pro MacFiles.";
+"Verified host keys saved for Folders." = "ověřené hostovací klíče jsou uloženy pro Folders.";
 "Version" = "Verze";
 "Version:" = "Verze:";
 "Vertical" = "Vertikálně";

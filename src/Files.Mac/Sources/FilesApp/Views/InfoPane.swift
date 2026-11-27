@@ -87,6 +87,8 @@ struct SettingsView: View {
     @ObservedObject var model: MainPageViewModel
     var onClose: () -> Void
     @State private var preferMacFiles = RevealViewerPreference.shared.viewer == RevealViewerPreference.shared.appID
+    @ObservedObject private var updates = AppUpdates.shared
+    @AppStorage("releaseSite") private var releaseSite = ""
     @State private var category = "General"
     @State private var search = ""
     private func matches(_ keys: [String]) -> Bool { search.isEmpty ? SettingsCategory.contains(keys.first ?? "", in: category) : keys.contains { L10n.text($0).localizedStandardContains(search) } }
@@ -153,7 +155,7 @@ struct SettingsView: View {
                     Button(L10n.text("Create library…")) { createLibrary() }
                 }
                 }
-                if matches(["Language", "App language (restart to apply)", "System", "Restart MacFiles"]) {
+                if matches(["Language", "App language (restart to apply)", "System", "Restart Folders"]) {
                 Section(L10n.text("Language")) {
                     Picker(L10n.text("App language (restart to apply)"), selection: $settings.language) {
                         Text(L10n.text("System")).tag("System")
@@ -161,7 +163,7 @@ struct SettingsView: View {
                             Text(Locale.current.localizedString(forIdentifier: code) ?? code).tag(code)
                         }
                     }
-                    Button(L10n.text("Restart MacFiles")) { restart() }
+                    Button(L10n.text("Restart Folders")) { restart() }
                 }
                 }
                 if matches(["Browsing", "Show hidden files", "Show dotfiles", "List folders before files", "Restore tabs at launch"]) {
@@ -192,20 +194,20 @@ struct SettingsView: View {
                 if matches(["Filename extensions", "Show .app", "Add extension", "ShowFileExtensions"]) {
                     ExtensionVisibilitySettings()
                 }
-                if matches(["macOS integration", "Copy MacFiles folder link", "Use MacFiles for Show in Finder", "Restore previous folder viewer", "Finder's desktop and other apps' Open/Save dialogs remain managed by macOS."]) {
+                if matches(["macOS integration", "Copy Folders folder link", "Use Folders for Show in Finder", "Restore previous folder viewer", "Finder's desktop and other apps' Open/Save dialogs remain managed by macOS."]) {
                 Section(L10n.text("macOS integration")) {
-                    Button(L10n.text("Copy MacFiles folder link")) {
+                    Button(L10n.text("Copy Folders folder link")) {
                         guard let folder = model.activePane.operationDirectory, let link = FolderHandler.link(for: folder) else { return }
                         NSPasteboard.general.clearContents()
                         NSPasteboard.general.setString(link.absoluteString, forType: .string)
                     }.disabled(model.activePane.isVirtual || model.activePane.operationDirectory == nil)
-                    Toggle(L10n.text("Use MacFiles for Show in Finder"), isOn: Binding(get: { preferMacFiles }, set: { enabled in
+                    Toggle(L10n.text("Use Folders for Show in Finder"), isOn: Binding(get: { preferMacFiles }, set: { enabled in
                         let preference = RevealViewerPreference.shared
                         let saved = preference.setEnabled(enabled)
                         preferMacFiles = preference.viewer == preference.appID
                         if !saved { model.alert("Couldn’t change the folder viewer", L10n.text("macOS could not save the file viewer preference.")) }
                     })).onAppear { preferMacFiles = RevealViewerPreference.shared.viewer == RevealViewerPreference.shared.appID }
-                    Text(L10n.text("Applies to apps that consult the macOS file viewer preference. Reopen those apps after changing it. For a folder in Finder, choose Services → Open in MacFiles.")).font(.caption).foregroundStyle(.secondary)
+                    Text(L10n.text("Applies to apps that consult the macOS file viewer preference. Reopen those apps after changing it. For a folder in Finder, choose Services → Open in Folders.")).font(.caption).foregroundStyle(.secondary)
                     if FolderHandler.hasLegacyAssociation {
                         Button(L10n.text("Restore previous folder viewer")) { FolderHandler.restore() }
                     }
@@ -217,11 +219,17 @@ struct SettingsView: View {
                         .font(ExplorerFont.font(size: 12)).foregroundStyle(.secondary)
                 }
                 }
-                if matches(["About MacFiles", "Based on the Files Community explorer’s shell, MVVM, command, and storage architecture. Built with Swift, AppKit, and SwiftUI.", "Reset pinned folders"]) {
-                Section(L10n.text("About MacFiles")) {
+                if matches(["About Folders", "Report a Bug…", "Check for Updates…", "Release website", "Based on the Files Community explorer’s shell, MVVM, command, and storage architecture. Built with Swift, AppKit, and SwiftUI.", "Reset pinned folders"]) {
+                Section(L10n.text("About Folders")) {
                     Text(L10n.text("Based on the Files Community explorer’s shell, MVVM, command, and storage architecture. Built with Swift, AppKit, and SwiftUI."))
                         .font(ExplorerFont.font(size: 12)).foregroundStyle(.secondary)
                     Text((Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "Development") + " · " + ProcessInfo.processInfo.operatingSystemVersionString).font(.caption).textSelection(.enabled)
+                    if AppUpdates.packagedSite.isEmpty {
+                        TextField(L10n.text("Release website"), text: $releaseSite, prompt: Text("https://…"))
+                    }
+                    Button(L10n.text("Report a Bug…")) { AppReports.bug() }
+                    Button(L10n.text(updates.checking ? "Checking for updates…" : "Check for Updates…")) { updates.check() }
+                        .disabled(updates.checking)
                     HStack {
                         Button(L10n.text("Copy app version")) { copyAbout(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "Development") }
                         Button(L10n.text("Copy macOS version")) { copyAbout(ProcessInfo.processInfo.operatingSystemVersionString) }
@@ -275,7 +283,7 @@ struct SettingsView: View {
         let configuration = NSWorkspace.OpenConfiguration(); configuration.createsNewApplicationInstance = true
         NSWorkspace.shared.openApplication(at: Bundle.main.bundleURL, configuration: configuration) { application, error in
             Task { @MainActor in
-                if let error { let alert = NSAlert(); alert.messageText = L10n.text("Couldn’t restart MacFiles"); alert.informativeText = error.localizedDescription; alert.runModal() }
+                if let error { let alert = NSAlert(); alert.messageText = L10n.text("Couldn’t restart Folders"); alert.informativeText = error.localizedDescription; alert.runModal() }
                 else if application != nil { NSApp.terminate(nil) }
             }
         }

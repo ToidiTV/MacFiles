@@ -29,7 +29,7 @@
 "ACL updated." = "ACL actualizată .";
 "AbortMergeAndSwitch" = "Renunțați la îmbinare și comutați la „{0}”";
 "About" = "Despre";
-"About MacFiles" = "Despre MacFiles";
+"About Folders" = "Despre Folders";
 "Accent color (hex)" = "Culoare de accent (hex)";
 "Access" = "Acces";
 "Access Denied" = "Acces respins";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "Aplică proprietarul/grupul...";
 "Apply this action to all conflicting items" = "Aplicați această acțiune tuturor elementelor contradictorii";
 "ApplyToAllConflictingItems" = "Aplicați această acțiune tuturor elementelor contradictorii";
-"Approve MacFiles in Login Items in System Settings." = "aprobarea MacFiles în elementele de conectare în setările sistemului.";
+"Approve Folders in Login Items in System Settings." = "aprobarea Folders în elementele de conectare în setările sistemului.";
 "Archive" = "Arhivare";
 "Archive attempts to write through a link or file: %1$@" = "Arhiva încearcă să scrie printr-un link sau fișier: %1$@";
 "Archive contains an unsafe path: %1$@" = "Arhiva conține o cale nesigură: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "Imagine de fundal";
 "Background image and status" = "Imaginea de fundal și starea";
 "Background image opacity" = "Imaginea de fundal opacitate";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "Modul de fundal păstrează iconul barului de meniu disponibil, astfel încât să puteți deschide din nou MacFiles sau să renunțe la ea.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "Modul de fundal păstrează iconul barului de meniu disponibil, astfel încât să puteți deschide din nou Folders sau să renunțe la ea.";
 "Background preset" = "Cuvânt cheie Precedent";
 "BackgroundColor" = "Culoare de fundal";
 "BackgroundImage" = "Imagine de fundal";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "Nu puteam deschide acest fișier";
 "Couldn’t open this location" = "Nu se poate deschide această locație";
 "Couldn’t resolve alias" = "Nu se poate rezolva alias";
-"Couldn’t restart MacFiles" = "Nu se poate reîncepe MacFiles";
+"Couldn’t restart Folders" = "Nu se poate reîncepe Folders";
 "Create" = "Creare";
 "Create 7z archive" = "Creare arhivă 7z";
 "Create Library" = "Creare Bibliotecă";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Deschideți fișierul de setări în editorul dvs. implicit";
 "EditTags" = "Editare etichete";
 "EditTagsGroupDescription" = "Adăugare sau ștergere etichete fișiere";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "Modificările de proprietate necesită permisiunea existentă a sistemului; MacFiles Nu se ridică pe sine.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "Modificările de proprietate necesită permisiunea existentă a sistemului; Folders Nu se ridică pe sine.";
 "Eject" = "Scoatere";
 "EjectNotificationBody" = "Dispozitivul poate fi acum scos în siguranță din calculator.";
 "EjectNotificationErrorDialogBody" = "Acest dispozitiv este în prezent în uz. Închideți orice programe, ferestre sau file care ar putea utiliza dispozitivul și apoi încercați din nou.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Grupare în ordine descrescătoare";
 "GroupItemsCount_Plural" = "{0} elemente";
 "GroupItemsCount_Singular" = "{0} element";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git operațiunile pot folosi un token de acces GitHub stocat în macOS KeychainAlegeți repositoriile și permisiunile atunci când creați tokenul. Git autentificarea rămâne în utilizare atunci când nu MacFiles Contul este salvat.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git operațiunile pot folosi un token de acces GitHub stocat în macOS KeychainAlegeți repositoriile și permisiunile atunci când creați tokenul. Git autentificarea rămâne în utilizare atunci când nu Folders Contul este salvat.";
 "Hard Link" = "Link greu";
 "Hash value" = "Valoare hash";
 "HashValue" = "Valoare hash";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Elemente fixate";
 "JumpListRecentGroupHeader" = "Recente";
 "KB" = "KB";
-"Keep MacFiles open" = "păstrați MacFiles Deschidere";
+"Keep Folders open" = "păstrați Folders Deschidere";
 "Keep both" = "Păstraţi amândoi";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "Înlocuiește se deplasează versiunile anterioare la Trash și susține Undo.";
 "Keep running after closing windows" = "Continuați să rulați după închiderea ferestrelor";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Selectare multiplă";
 "Music" = "Muzică";
 "Mute" = "Amuțire";
-"My MacFiles theme" = "pentru mine MacFiles Temă";
+"My Folders theme" = "pentru mine Folders Temă";
 "My library" = "Biblioteca mea";
 "My search" = "Căutarea mea";
 "Name" = "Nume:";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "Deschideți fereastra proprietăți Explorer";
 "Open Files on Windows startup" = "Deschideți Files la pornirea Windows";
 "Open Login Items settings" = "Setări de elementele de login deschise";
-"Open MacFiles" = "Deschidere MacFiles";
+"Open Folders" = "Deschidere Folders";
 "Open Release Notes" = "Deschideți Notele de Lansare";
 "Open Storage Sense" = "Deschidere Stocare inteligentă";
 "Open System Settings for iCloud" = "Setări de sistem pentru iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "Orientare";
 "Original folder" = "Folder original";
 "Original location" = "Localizare originală";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "Locurile originale sunt amintite pentru elementele șterse de MacFilesInclusiv in toate lansatiile.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "Locurile originale sunt amintite pentru elementele șterse de FoldersInclusiv in toate lansatiile.";
 "Original name" = "Numele original";
 "Original path" = "Calea originală";
 "Original path column" = "Coloană cale originală";
@@ -2218,7 +2218,7 @@
 "Quick access" = "Acces rapid";
 "QuickAccess" = "Acces rapid";
 "Quit" = "Ieșire";
-"Quit MacFiles" = "Ieșire MacFiles";
+"Quit Folders" = "Ieșire Folders";
 "RAM Disk Drive" = "Unitate disc RAM";
 "Rate us" = "Acordați-ne o recenzie";
 "RateUs" = "Acordați-ne o recenzie";
@@ -2319,7 +2319,7 @@
 "Rename…" = "Redenumire";
 "Renaming" = "Renumirea";
 "Renaming items" = "Răspundeți articole";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "Renamarea sau ștergerea fișierelor de actualizare a etichetelor salvate găsite prin SpotlightFișierele neindexate sau inaccesibile pot păstra vechea etichetă. Finder Foloseşte-l pe macOS palete; culorile personalizate și ID-urile stabile sunt păstrate de MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "Renamarea sau ștergerea fișierelor de actualizare a etichetelor salvate găsite prin SpotlightFișierele neindexate sau inaccesibile pot păstra vechea etichetă. Finder Foloseşte-l pe macOS palete; culorile personalizate și ID-urile stabile sunt păstrate de Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "Renamarea sau ștergerea fișierelor de actualizare a etichetelor salvate găsite prin Spotlight. fișierele neindexate sau inaccesibile pot păstra vechea etichetă. macOS şi paletă";
 "Reopen closed tab" = "Reapare tab închisă";
 "Reopen recently closed tab" = "Redeschideți fila închisă recent";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Resetare la valori implicite";
 "Resize columns to fit their content" = "Redimensionează coloanele pentru a se potrivi cu conținutul lor";
 "Restart" = "Repornire";
-"Restart MacFiles" = "Repornire MacFiles";
+"Restart Folders" = "Repornire Folders";
 "RestartNotificationText.Text" = "Aplicația trebuie să repornească pentru a aplica aceste setări, doriți să reporniți aplicația?";
 "Restore" = "Restaurare";
 "Restore All Items" = "Restaurați toate elementele";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "Serverul a returnat un nume de fișier nesiguranți sau nesuportat.";
 "The server returned an unsupported directory listing. No transfer was started." = "Serverul a returnat o listă de directorii neînsoțită. nu s-a început niciun transfer.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "Scurtul va indica %1$@Fișierul țintă în sine nu este modificat.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Scenariul slideshow schimbă tapetul desktop în timp ce MacFiles Se reînnoiește la lansare atunci când este activat. macOS Controlul de pe ecranul de blocare este separat.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "Scenariul slideshow schimbă tapetul desktop în timp ce Folders Se reînnoiește la lansare atunci când este activat. macOS Controlul de pe ecranul de blocare este separat.";
 "The specified item name is invalid" = "Numele elementului specificat nu este valid";
 "The system script could not be compiled." = "Scenariul sistemului nu poate fi compilat.";
 "The system script could not be created." = "Scenariul sistemului nu a putut fi creat.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "Utilizați Copie sau Extract pentru a transfera conținutul de arhivă.";
 "Use DPI settings of the main monitor" = "Utilizare setări DPI ale monitorului principal";
 "Use Files as Open File Dialog" = "Utilizați Files ca dialog de deschidere fișiere";
-"Use MacFiles" = "Utilizarea MacFiles";
-"Use MacFiles for folder URLs?" = "Utilizarea MacFiles Pentru URL-uri de folder?";
-"Use MacFiles for folder URLs…" = "Utilizarea MacFiles Pentru URL-urile de folder...";
+"Use Folders" = "Utilizarea Folders";
+"Use Folders for folder URLs?" = "Utilizarea Folders Pentru URL-uri de folder?";
+"Use Folders for folder URLs…" = "Utilizarea Folders Pentru URL-urile de folder...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "Utilizați setările de sistem";
 "UseSystemSetting" = "Utilizați setările de sistem";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "Valid de la:";
 "ValidTo" = "Valid la:";
 "Value" = "Valoare";
-"Verified host keys saved for MacFiles." = "cheile de găzduire verificate salvate pentru MacFiles.";
+"Verified host keys saved for Folders." = "cheile de găzduire verificate salvate pentru Folders.";
 "Version" = "Versiune";
 "Version:" = "Versiune:";
 "Vertical" = "Vertical";

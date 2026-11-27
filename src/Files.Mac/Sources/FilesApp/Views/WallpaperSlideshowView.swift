@@ -36,7 +36,7 @@ struct WallpaperSlideshowView: View {
     @ObservedObject private var slideshow = WallpaperSlideshow.shared
     var body: some View {
         VStack(spacing: 14) {
-            Text(L10n.text("The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately.")).font(.caption)
+            Text(L10n.text("The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately.")).font(.caption)
             List(slideshow.paths, id: \.self) { path in HStack { Text(URL(fileURLWithPath: path).lastPathComponent); Spacer(); Button(L10n.text("Remove")) { slideshow.stop(); slideshow.paths.removeAll { $0 == path } } } }
             HStack {
                 Button(L10n.text("Add images…")) { choose() }

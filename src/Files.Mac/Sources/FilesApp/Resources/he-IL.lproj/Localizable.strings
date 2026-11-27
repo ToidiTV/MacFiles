@@ -29,7 +29,7 @@
 "ACL updated." = "ACL עדכון →";
 "AbortMergeAndSwitch" = "Abort merge and switch to '{0}'";
 "About" = "אודות";
-"About MacFiles" = "אודות MacFiles";
+"About Folders" = "אודות Folders";
 "Accent color (hex)" = "צבע הדגש (hex)";
 "Access" = "גישה";
 "Access Denied" = "הגישה נדחתה";
@@ -140,7 +140,7 @@
 "Apply owner/group…" = "בקשה לבעלים / קבוצה";
 "Apply this action to all conflicting items" = "Apply this action to all conflicting items";
 "ApplyToAllConflictingItems" = "Apply this action to all conflicting items";
-"Approve MacFiles in Login Items in System Settings." = "אישור MacFiles ב- Login Items ב- Settings של המערכת.";
+"Approve Folders in Login Items in System Settings." = "אישור Folders ב- Login Items ב- Settings של המערכת.";
 "Archive" = "Archive";
 "Archive attempts to write through a link or file: %1$@" = "ארכיון מנסה לכתוב באמצעות קישור או קובץ: %1$@";
 "Archive contains an unsafe path: %1$@" = "ארכיון הכתבות על מסלול לא בטוח: %1$@";
@@ -221,7 +221,7 @@
 "Background image" = "תמונת רקע";
 "Background image and status" = "תמונת רקע ומצב";
 "Background image opacity" = "תמונת רקע Opacity";
-"Background mode keeps the menu bar icon available so you can reopen MacFiles or quit it." = "מצב רקע שומר את האייקון בר המנה זמין כך שתוכל לפתוח מחדש MacFiles או להפסיק את זה.";
+"Background mode keeps the menu bar icon available so you can reopen Folders or quit it." = "מצב רקע שומר את האייקון בר המנה זמין כך שתוכל לפתוח מחדש Folders או להפסיק את זה.";
 "Background preset" = "רקע מראש";
 "BackgroundColor" = "צבע רקע";
 "BackgroundImage" = "תמונת רקע";
@@ -636,7 +636,7 @@
 "Couldn’t open this file" = "לא יכולתי לפתוח את הקובץ הזה";
 "Couldn’t open this location" = "לא יכולתי לפתוח את המקום הזה.";
 "Couldn’t resolve alias" = "לא יכולתי לפתור את אליס";
-"Couldn’t restart MacFiles" = "לא יכולתי להתחיל מחדש MacFiles";
+"Couldn’t restart Folders" = "לא יכולתי להתחיל מחדש Folders";
 "Create" = "‏‏צור";
 "Create 7z archive" = "Create 7z archive";
 "Create Library" = "‏‏צור ספריה";
@@ -922,7 +922,7 @@
 "EditSettingsFileDescription" = "Open settings file in your default editor";
 "EditTags" = "ערוך תגיות";
 "EditTagsGroupDescription" = "Add or remove file tags";
-"Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself." = "שינויים בבעלות דורשים אישור מערכת קיימת; MacFiles הוא לא מגדיל את עצמו.";
+"Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself." = "שינויים בבעלות דורשים אישור מערכת קיימת; Folders הוא לא מגדיל את עצמו.";
 "Eject" = "הוצא";
 "EjectNotificationBody" = "כעת ניתן להסיר את ההתקן בבטחה ממחשב זה";
 "EjectNotificationErrorDialogBody" = "ההתקן נמצא בשימוש. אנא סגור את כל התוכנות, חולונות או חלוניות שעשויים לעשות שימוש בהתקן ואז נסה שוב.";
@@ -1295,7 +1295,7 @@
 "GroupInDescendingOrder" = "Group in descending order";
 "GroupItemsCount_Plural" = "{0} פריטים";
 "GroupItemsCount_Singular" = "פריט {0}";
-"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no MacFiles account is saved." = "HTTPS Git פעולות יכולות להשתמש ב- GitHub גישה טוקן מאוחסן ב macOS Keychainבחר את המאגרים והרשאות בעת יצירת הטוקן. Git אימות נשאר בשימוש כאשר לא MacFiles החשבון נשמר.";
+"HTTPS Git operations can use a GitHub access token stored in your macOS Keychain. Choose the repositories and permissions when creating the token. Existing Git authentication remains in use when no Folders account is saved." = "HTTPS Git פעולות יכולות להשתמש ב- GitHub גישה טוקן מאוחסן ב macOS Keychainבחר את המאגרים והרשאות בעת יצירת הטוקן. Git אימות נשאר בשימוש כאשר לא Folders החשבון נשמר.";
 "Hard Link" = "קישור קשה";
 "Hash value" = "Hash value";
 "HashValue" = "Hash value";
@@ -1463,7 +1463,7 @@
 "JumpListPinnedGroupHeader" = "Pinned items";
 "JumpListRecentGroupHeader" = "לאחרונה";
 "KB" = "KB";
-"Keep MacFiles open" = "שמור MacFiles פתח";
+"Keep Folders open" = "שמור Folders פתח";
 "Keep both" = "שמרו על שניהם";
 "Keep both creates numbered names. Replace moves previous versions to Trash and supports Undo. Folders are replaced as a whole." = "שמור שניהם יוצרים שמות מספרים. החלפת העברת גרסאות קודמות ל- Trash ותומכת Undo.";
 "Keep running after closing windows" = "להמשיך לרוץ לאחר סגירת החלונות";
@@ -1695,7 +1695,7 @@
 "Multiselect" = "Multiselect";
 "Music" = "מוסיקה";
 "Mute" = "Mute";
-"My MacFiles theme" = "שלי MacFiles ערכת עיצוב";
+"My Folders theme" = "שלי Folders ערכת עיצוב";
 "My library" = "הספרייה שלי";
 "My search" = "החיפוש שלי";
 "Name" = "שם";
@@ -1842,7 +1842,7 @@
 "Open File Explorer properties window" = "פתח את המאפיינים של File Explorer בWindow";
 "Open Files on Windows startup" = "Open Files on Windows startup";
 "Open Login Items settings" = "פתיחת פריטים Login";
-"Open MacFiles" = "פתח MacFiles";
+"Open Folders" = "פתח Folders";
 "Open Release Notes" = "Open Release Notes";
 "Open Storage Sense" = "פתח את Storage Sense";
 "Open System Settings for iCloud" = "הגדרות מערכת פתוחה עבור iCloud";
@@ -1969,7 +1969,7 @@
 "Orientation" = "כיוון";
 "Original folder" = "תיקייה מקורית";
 "Original location" = "מיקום מקורי";
-"Original locations are remembered for items deleted by MacFiles, including across launches." = "מקומות מקוריים נזכרים עבור פריטים שנמחקו על ידי MacFilesכולל בכל תחנות הפתיחה.";
+"Original locations are remembered for items deleted by Folders, including across launches." = "מקומות מקוריים נזכרים עבור פריטים שנמחקו על ידי Foldersכולל בכל תחנות הפתיחה.";
 "Original name" = "שם מקורי";
 "Original path" = "מיקום מקורי";
 "Original path column" = "Original path column";
@@ -2218,7 +2218,7 @@
 "Quick access" = "גישה נוחה";
 "QuickAccess" = "גישה נוחה";
 "Quit" = "Quit";
-"Quit MacFiles" = "הסרת MacFiles";
+"Quit Folders" = "הסרת Folders";
 "RAM Disk Drive" = "כונן דיסק RAM";
 "Rate us" = "Rate us";
 "RateUs" = "Rate us";
@@ -2319,7 +2319,7 @@
 "Rename…" = "שנה שם";
 "Renaming" = "מחדש";
 "Renaming items" = "פריטים מחדש";
-"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles." = "לשחזר או למחוק קובץ עדכון תגית שנמצא על ידי Spotlightקבצים שאינם מדויקים או בלתי נגישים עשויים לשמור על התווית הישנה. Finder השתמשו ב macOS פלט; צבעים מותאמים אישית ו-IDים יציבים נשמרים על ידי MacFiles.";
+"Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders." = "לשחזר או למחוק קובץ עדכון תגית שנמצא על ידי Spotlightקבצים שאינם מדויקים או בלתי נגישים עשויים לשמור על התווית הישנה. Finder השתמשו ב macOS פלט; צבעים מותאמים אישית ו-IDים יציבים נשמרים על ידי Folders.";
 "Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Tag colors use the macOS palette." = "לשחזר או למחוק קובץ עדכון תגית שנמצא על ידי Spotlightקבצים שאינם מדויקים או בלתי נגישים עשויים לשמור על התגית הישנה. macOS פלטפורמה";
 "Reopen closed tab" = "פתח מחדש את התגית סגור";
 "Reopen recently closed tab" = "פתח מחדש את הכרטיסייה האחרונה";
@@ -2351,7 +2351,7 @@
 "ResetDefaults" = "Reset defaults";
 "Resize columns to fit their content" = "Resize columns to fit their content";
 "Restart" = "Restart";
-"Restart MacFiles" = "התחל מחדש MacFiles";
+"Restart Folders" = "התחל מחדש Folders";
 "RestartNotificationText.Text" = "על מנת להחיל הגדרות שפה יש להפעיל את האפליקציה מחדש, האם ברצונך לבצע זאת כעת?";
 "Restore" = "שחזר";
 "Restore All Items" = "Restore All Items";
@@ -3040,7 +3040,7 @@
 "The server returned an unsafe or unsupported filename." = "השרת החזיר שם קובץ לא בטוח או לא נתמך.";
 "The server returned an unsupported directory listing. No transfer was started." = "השרת החזיר רשימה של תיקיות שאינה נתמכת.אין העברה החלה.";
 "The shortcut will point to %1$@. The target file itself is not modified." = "הקצרה תדגיש את %1$@הקובץ היעד עצמו אינו משתנה.";
-"The slideshow changes desktop wallpaper while MacFiles is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "הצגת ה-slideshow משתנה טפט שולחן העבודה בעוד MacFiles הוא פועל מחדש כאשר הוא מופעל. macOS הוא שולט בנפרד על טפט מסך המנעול.";
+"The slideshow changes desktop wallpaper while Folders is running. It resumes at launch when enabled. macOS controls the lock screen wallpaper separately." = "הצגת ה-slideshow משתנה טפט שולחן העבודה בעוד Folders הוא פועל מחדש כאשר הוא מופעל. macOS הוא שולט בנפרד על טפט מסך המנעול.";
 "The specified item name is invalid" = "The specified item name is invalid";
 "The system script could not be compiled." = "לא ניתן היה להכין את התסריט.";
 "The system script could not be created." = "לא ניתן היה ליצור את התסריט.";
@@ -3260,9 +3260,9 @@
 "Use Copy or Extract to transfer archive contents." = "השתמשו ב-Copy או Extract כדי להעביר את תוכן הארכיון.";
 "Use DPI settings of the main monitor" = "Use DPI settings of the main monitor";
 "Use Files as Open File Dialog" = "Use Files as Open File Dialog";
-"Use MacFiles" = "שימוש MacFiles";
-"Use MacFiles for folder URLs?" = "שימוש MacFiles על פלטפורמות URL?";
-"Use MacFiles for folder URLs…" = "שימוש MacFiles עבור קובץ URL...";
+"Use Folders" = "שימוש Folders";
+"Use Folders for folder URLs?" = "שימוש Folders על פלטפורמות URL?";
+"Use Folders for folder URLs…" = "שימוש Folders עבור קובץ URL...";
 "Use natural language search" = "Use natural language search";
 "Use system setting" = "השתמש בהגדרות מערכת";
 "UseSystemSetting" = "השתמש בהגדרות מערכת";
@@ -3281,7 +3281,7 @@
 "ValidFrom" = "תקף מ:";
 "ValidTo" = "תקף ל:";
 "Value" = "ערך";
-"Verified host keys saved for MacFiles." = "מפתחות אחסון מאובטחים נשמרו עבור MacFiles.";
+"Verified host keys saved for Folders." = "מפתחות אחסון מאובטחים נשמרו עבור Folders.";
 "Version" = "גירסה";
 "Version:" = "גרסה:";
 "Vertical" = "Vertical";

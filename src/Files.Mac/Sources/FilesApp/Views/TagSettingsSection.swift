@@ -14,7 +14,7 @@ struct TagSettingsSection: View {
     private let colors: [(String, Color)] = [("None", .secondary), ("Gray", .gray), ("Green", .green), ("Purple", .purple), ("Blue", .blue), ("Yellow", .yellow), ("Red", .red), ("Orange", .orange)]
     var body: some View {
         Section(L10n.text("Manage tags")) {
-            Text(L10n.text("Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by MacFiles.")).font(.caption).foregroundStyle(.secondary)
+            Text(L10n.text("Renaming or deleting a saved tag updates files found by Spotlight. Unindexed or inaccessible files may retain the old tag. Finder uses the macOS palette; custom colors and stable IDs are retained by Folders.")).font(.caption).foregroundStyle(.secondary)
             ForEach(settings.namedTags) { tag in
                 HStack {
                     Circle().fill(tag.customHex.flatMap(Palette.color) ?? colors[tag.color].1).frame(width: 10, height: 10)

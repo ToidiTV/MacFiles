@@ -239,21 +239,27 @@ struct NavigationBar: View {
                         Button { pane.query = ""; searching = false; searchFocused = false; pane.refresh() } label: { Image(systemName: "xmark").frame(width: 30, height: 30).contentShape(Rectangle()) }.buttonStyle(.plain).help(L10n.text("Clear"))
                     } else if editing {
                         TextField(L10n.text("Folder path"), text: $path).textFieldStyle(.plain).focused($addressFocused)
-                            .onSubmit { if pane.isVirtual { if !pane.navigateVirtualPath(path) { model.alert("Couldn’t open this location", path) } } else { model.openPath(path, pane: pane) }; editing = false }
+                            .onSubmit { submitAddress() }
                             .onExitCommand { editing = false }
                     } else {
-                        ScrollView(.horizontal, showsIndicators: false) {
-                            HStack(spacing: 7) {
-                                if pane.location == nil && !pane.isVirtual { Text(L10n.text("Home")) }
-                                ForEach(crumbs, id: \.self) { url in
-                                    if url == crumbs.first { Image(systemName: "chevron.right").font(ExplorerFont.font(size: 9)).foregroundStyle(.tertiary) }
-                                    Button(url.path == "/" ? (pane.isVirtual ? pane.title : "Macintosh HD") : url.lastPathComponent) { if pane.isVirtual { pane.navigateVirtualPath(url.path) } else { pane.navigate(url) } }.buttonStyle(.plain)
-                                    BreadcrumbFolders(pane: pane, url: url)
-                                }
-                            }.font(ExplorerFont.font(size: 12)).fixedSize()
-                        }
+                        GeometryReader { space in
+                            ScrollView(.horizontal, showsIndicators: false) {
+                                HStack(spacing: 7) {
+                                    if pane.location == nil && !pane.isVirtual { Text(L10n.text("Home")) }
+                                    ForEach(crumbs, id: \.self) { url in
+                                        if url == crumbs.first { Image(systemName: "chevron.right").font(ExplorerFont.font(size: 9)).foregroundStyle(.tertiary) }
+                                        Button(url.path == "/" ? (pane.isVirtual ? pane.title : "Macintosh HD") : url.lastPathComponent) { if url == crumbs.last { beginEditing() } else if pane.isVirtual { pane.navigateVirtualPath(url.path) } else { pane.navigate(url) } }.buttonStyle(.plain)
+                                        BreadcrumbFolders(pane: pane, url: url)
+                                    }
+                                    Color.clear.frame(minWidth: 2).frame(height: 36)
+                                        .contentShape(Rectangle()).onTapGesture { beginEditing() }
+                                        .accessibilityHidden(true)
+                                }.font(ExplorerFont.font(size: 12))
+                                    .frame(minWidth: space.size.width, alignment: .leading)
+                            }
+                        }.frame(height: 36)
                         Button { beginEditing() } label: { Image(systemName: "chevron.right.to.line").font(ExplorerFont.font(size: 12)).foregroundStyle(.tertiary).frame(width: 30, height: 30).contentShape(Rectangle()) }
-                            .buttonStyle(.plain).help(L10n.text("Edit address · ⌘L"))
+                            .buttonStyle(.plain).help(L10n.text("Edit address · ⌘L. Type /t to open Terminal here, or /t cd <folder path>."))
                     }
                     if !searching && pane.query.isEmpty {
                         Divider().frame(height: 20)
@@ -278,6 +284,40 @@ struct NavigationBar: View {
         .onChange(of: pane.navigationPath) { editing = false; searching = false }
         .onChange(of: pane.isVirtual) { editing = false; searching = false }
     }
+    private func submitAddress() {
+        editing = false
+        let input = path.trimmingCharacters(in: .newlines)
+        guard !input.isEmpty else { return }
+        let currentFolder = pane.isVirtual ? nil : pane.location ?? FileManager.default.homeDirectoryForCurrentUser
+        do {
+            if let directory = try TerminalAddressCommand.destination(for: input, currentFolder: currentFolder) {
+                model.terminal(at: directory)
+                return
+            }
+        } catch {
+            model.alert("Couldn’t open Terminal", error.localizedDescription)
+            return
+        }
+        if input.lowercased().hasPrefix("macfiles://") {
+            if let link = URL(string: input), let folder = FolderHandler.folder(from: link) { pane.navigate(folder) }
+            else { model.alert("Couldn’t open this location", input) }
+        } else if input.lowercased().hasPrefix("file://") {
+            guard let url = URL(string: input), url.isFileURL, url.host == nil || url.host == "" || url.host?.lowercased() == "localhost" else {
+                model.alert("Couldn’t open this location", input)
+                return
+            }
+            if pane.isVirtual {
+                guard (try? url.resourceValues(forKeys: [.isDirectoryKey]).isDirectory) == true else {
+                    model.alert("Couldn’t open this location", input)
+                    return
+                }
+                pane.navigate(url)
+            } else { model.openPath(url.path, pane: pane) }
+        } else if pane.isVirtual {
+            if !pane.navigateVirtualPath(input) { model.alert("Couldn’t open this location", input) }
+        } else { model.openPath(input, pane: pane) }
+    }
+
     private func beginSearch() {
         searching = true; editing = false
         DispatchQueue.main.async { searchFocused = true }

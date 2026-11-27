@@ -216,7 +216,7 @@ struct NetworkBrowserView: View {
                 let alert = NSAlert(); alert.messageText = L10n.text("Trust this SSH server?")
                 alert.informativeText = L10n.text("Compare these SHA-256 fingerprints with your server administrator before trusting \(host):\(port).\n\n") + proposal.fingerprints
                 alert.addButton(withTitle: L10n.text("Cancel")); alert.addButton(withTitle: L10n.text("Trust verified fingerprints"))
-                if alert.runModal() == .alertSecondButtonReturn { try SSHHostService.trust(proposal); message = "Verified host keys saved for MacFiles." }
+                if alert.runModal() == .alertSecondButtonReturn { try SSHHostService.trust(proposal); message = "Verified host keys saved for Folders." }
             } catch { if !Task.isCancelled { message = error.localizedDescription } }
         }
     }

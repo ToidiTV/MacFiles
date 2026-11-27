@@ -18,7 +18,7 @@ struct AccessSetupView: View {
             HStack(spacing: 14) {
                 Image(systemName: "folder.badge.gearshape").font(.system(size: 32)).foregroundStyle(Palette.accent)
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("Welcome to MacFiles").font(.system(size: 23, weight: .semibold))
+                    Text("Welcome to Folders").font(.system(size: 23, weight: .semibold))
                     Text("Choose the file access you want to allow.").foregroundStyle(.secondary)
                 }
             }.padding(24)
@@ -49,13 +49,13 @@ struct AccessSetupView: View {
                         VStack(alignment: .leading, spacing: 10) {
                             Label("Full Disk Access · optional", systemImage: "externaldrive.badge.checkmark").font(.headline)
                             Text("For protected locations, macOS may require Full Disk Access. This can expose private data belonging to other apps. Grant it only if you need to browse those locations.").font(.callout).foregroundStyle(.secondary)
-                            Text("Open Privacy & Security → Full Disk Access, add MacFiles, and turn it on. macOS may ask you to quit and reopen the app.").font(.callout)
+                            Text("Open Privacy & Security → Full Disk Access, add Folders, and turn it on. macOS may ask you to quit and reopen the app.").font(.callout)
                             HStack {
                                 Button("Open Privacy Settings") {
                                     guard let url = URL(string: "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles") else { return }
                                     if !NSWorkspace.shared.open(url) { NSWorkspace.shared.open(URL(fileURLWithPath: "/System/Applications/System Settings.app")) }
                                 }
-                                Button("Show MacFiles in Finder") { NSWorkspace.shared.activateFileViewerSelecting([Bundle.main.bundleURL]) }
+                                Button("Show Folders in Finder") { NSWorkspace.shared.activateFileViewerSelecting([Bundle.main.bundleURL]) }
                             }
                             Text("This screen does not claim or automatically verify Full Disk Access. Return here and check the folder you need.").font(.caption).foregroundStyle(.secondary)
                         }

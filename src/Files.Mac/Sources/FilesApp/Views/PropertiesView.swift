@@ -71,7 +71,7 @@ struct PropertiesView: View {
                 Text(L10n.text("Access control list — native macOS syntax")).font(.subheadline)
                 TextEditor(text: $text).font(ExplorerFont.font(size: 11, design: .monospaced)).border(.quaternary)
                 HStack { Button(L10n.text("Reload")) { load() }; Button(L10n.text("Export ACL…")) { exportACL() }; Spacer(); Button(L10n.text("Apply ACL…")) { applyACL() }.disabled(text == originalACL || busy) }
-                Text(L10n.text("Edits apply to this item only. Ownership changes require existing system permission; MacFiles does not elevate itself.")).font(.caption).foregroundStyle(.secondary)
+                Text(L10n.text("Edits apply to this item only. Ownership changes require existing system permission; Folders does not elevate itself.")).font(.caption).foregroundStyle(.secondary)
             } else { Text(L10n.text("Choose one item to edit ownership or ACLs.")); Button(L10n.text("Edit POSIX permissions for selection")) { model.tool = ToolRequest(kind: .permissions, urls: urls, directory: request.directory) } }
         case "Customization":
             if single {

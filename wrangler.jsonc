@@ -1,0 +1,22 @@
+{
+  "name": "mac-folders",
+  "pages_build_output_dir": "./website",
+  "compatibility_date": "2026-11-01",
+  "env": {
+    "production": {
+      "d1_databases": [
+        {
+          "binding": "RELEASE_METRICS",
+          "database_name": "folders-data",
+          "database_id": "c15000b0-b9c5-4892-bea3-b5bd2c739f90"
+        }
+      ],
+      "r2_buckets": [
+        {
+          "binding": "RELEASES",
+          "bucket_name": "folders-releases"
+        }
+      ]
+    }
+  }
+}
